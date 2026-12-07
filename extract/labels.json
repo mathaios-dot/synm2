@@ -1,0 +1,53 @@
+{
+  "_source": "Read from the public filters on https://creativesunite.eu/synm/ on 2026-12-04. The Contribute form (login needed) has not been mapped yet; its labels may differ. Short labels are what items.json uses; 'display' is the text SYNM shows.",
+  "why_money": {
+    "Structural operations": "To finance my structural operations",
+    "Project": "To realise a project",
+    "Research and development": "To research and develop new ideas",
+    "Bridging a funding gap": "To bridge a period when I have to wait for money",
+    "Long-term investment": "To make a long-term investment",
+    "Mobility": "For mobility purposes",
+    "Skills development": "To develop skills"
+  },
+  "who": {
+    "Self-employed": "A self-employed person",
+    "For-profit": "A for-profit organisation",
+    "Non-profit": "A non-profit organisation"
+  },
+  "phase": {
+    "Vision or start-up": "Vision or start-up",
+    "Growing": "A growing organisation",
+    "Established": "An established organisation"
+  },
+  "country": [
+    "All Countries", "Austria", "Belgium", "Bulgaria", "Croatia", "Cyprus", "Czech Republic", "Denmark",
+    "Estonia", "Finland", "France", "Germany", "Greece", "Hungary", "Ireland, Republic of (EIRE)", "Italy",
+    "Latvia", "Lithuania", "Luxembourg", "Malta", "Netherlands", "Poland", "Portugal", "Romania", "Slovakia",
+    "Slovenia", "Spain", "Sweden", "Ukraine"
+  ],
+  "sector": [
+    "All CCS", "Cross-sectoral", "Cultural Heritage & Museums", "Music", "Performing Arts", "Festivals",
+    "Visual Arts", "Literature & Books", "Media & Press", "Audiovisual - Film, TV & Radio",
+    "Video Games & Multi-media", "Design & Fashion", "Artistic Crafts", "Architecture"
+  ],
+  "activity_type": [
+    "Community event", "Exchange", "Fair/ Exhibition/ Festival", "Lessons", "Mobility", "Residency", "Seminar",
+    "Summer camp", "Training", "Tour", "Workshop", "Research Fellowship", "Funding scheme",
+    "Invitation to tender", "Mentorship"
+  ],
+  "status": ["Expiring soon", "Available", "Expired", "Expected"],
+  "keywords": [
+    "Arts", "Agriculture", "AI", "Architecture", "Audio-visual arts", "Bio-art", "Bio-science", "Biology",
+    "CCI's", "Crafts", "Circular economy", "Curatorial and cross-disciplinary work", "Data science", "Design",
+    "Design writing", "Digital approaches", "Digital arts and new media", "Digital fabrication",
+    "Digital media arts", "DIT practices", "DIY biotechnology", "DIY practices", "Education", "Engineering",
+    "Enterpreneurship", "Environment", "Textile and fashion design", "Film", "Healthcare", "Illustration", "IT",
+    "Jewellery", "Machine learning", "Media performance", "Open medicine", "Open-source practices",
+    "Performing arts", "Photography", "Printmaking", "Research", "Robotics", "Science", "STEAM", "Sculpting",
+    "Technology", "Textiles", "Visual arts", "Wearables", "Music", "Literature", "Contemporary art",
+    "Virtual media art", "New media", "Theatre", "Urban development", "Landscape and urban planning",
+    "Plastic arts", "Applied arts", "Cultural Heritage", "Trandisciplinary art practices", "Digital arts",
+    "Fashion design", "Interdisciplinary art practices", "Precious Plastics", "Food"
+  ],
+  "amount_slider_max_eur": 30000
+}

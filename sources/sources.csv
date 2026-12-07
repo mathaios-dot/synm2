@@ -1,0 +1,86 @@
+name,url,source_type,feed_url,language,countries_covered,sectors_covered,activity_types,fetch_method,fetch_status,http_code,last_checked,robots_allowed,notes
+SHARPE 2027 – Apply to Play,https://sharpe.sk/artist-application/,single_call,,en,Slovakia,Music,Fair/ Exhibition/ Festival,html,ok,200,2026-12-04,yes,seed
+Athens Music Week 2027 showcase,https://athensmusicweek.gr/news/athens-music-week-2027-open-call-for-showcase-artists,single_call,,en,Greece,Music,Fair/ Exhibition/ Festival,html,ok,200,2026-12-04,yes,seed
+SAC Curatorial Residency 2027,https://callforcurators.com/call/sac-international-curatorial-residency-program-2027/,single_call,,en,Spain,Visual Arts,Residency,html,ok,200,2026-12-04,yes,seed; parent site is a listing
+Mophradat Art Time – Performance,https://mophradat.org/program/art-time-residencies/performance/,single_call,,en,Belgium,Performing Arts,Residency,html,ok,200,2026-12-04,yes,seed
+Emmanuel College AIR,https://www.ecartistresidency.com/apply,single_call,,en,,Visual Arts,Residency,html,ok,200,2026-12-04,yes,seed; outside SYNM countries (US)
+Cove Park Awarded Residencies 2027–28,https://covepark.org/awarded-residencies-2027-2028/,single_call,,en,,All CCS,Residency,manual,403/blocked,403,2026-12-04,yes,seed; outside SYNM countries (UK)
+Circostrada BOUNCE 2027,https://www.circostrada.org/en/actions/bounce-professional-development-programme-1,single_call,,en,Portugal,Performing Arts,Mentorship,html,ok,200,2026-12-04,yes,seed
+Sado Island Galaxy Art Festival 2027,https://sado-art.com/en/news/4499/,single_call,,en,,Visual Arts,Fair/ Exhibition/ Festival,html,ok,200,2026-12-04,yes,seed; outside SYNM countries (Japan)
+CN D research & heritage in dance,https://www.cnd.fr/en/aide-la-recherche-et-au-patrimoine-en-danse-funding-programme,single_call,,en,France,Performing Arts,Funding scheme,html,ok,200,2026-12-04,yes,seed
+NART artistic research fellowship,https://www.nart.ee/en/open-call-tallinn-university-artistic-research-fellowship-at-nart/,single_call,,en,Estonia,All CCS,Research Fellowship,html,ok,200,2026-12-04,yes,seed
+Rijksakademie Residency 2028,https://rijksakademie.nl/en/residency-apply/apply,single_call,,en,Netherlands,Visual Arts,Residency,html,ok,200,2026-12-04,yes,seed
+EU-COM-E Open Arts call,https://circularmuseum.eu/eu-com-e-open-arts-call/,single_call,,en,Germany; France; Italy,Visual Arts,Funding scheme,html,ok,200,2026-12-04,yes,seed
+EIT Culture & Creativity – Resilience Roadmaps,https://eit-culture-creativity.eu/your-opportunities/calls-funding/resilience-roadmaps,single_call,,en,All Countries,All CCS,Funding scheme,html,ok,200,2026-12-04,yes,seed
+On the Move – news and calls,https://on-the-move.org/news,listing,https://on-the-move.org/feed/,en,All Countries,All CCS,Mobility; Residency; Funding scheme,rss,ok,200,2026-12-04,yes,aggregator: cultural mobility calls
+TransArtists – calls,https://www.transartists.org/en/calls,listing,,en,All Countries,All CCS,Residency,html,ok,200,2026-12-04,yes,aggregator: residencies (DutchCulture)
+Res Artis – open calls,https://resartis.org/open-calls/,listing,https://resartis.org/feed/,en,All Countries,All CCS,Residency,rss,ok,200,2026-12-04,yes,aggregator: residencies
+Call For Curators,https://callforcurators.com/,listing,https://callforcurators.com/feed/,en,All Countries,Visual Arts,Residency; Research Fellowship,rss,ok,200,2026-12-04,yes,aggregator
+ArtConnect – opportunities,https://www.artconnect.com/opportunities,listing,,en,All Countries,Visual Arts,Residency; Funding scheme,html,ok,200,2026-12-04,yes,aggregator
+e-flux announcements,https://www.e-flux.com/announcements/,listing,,en,All Countries,Visual Arts,Residency; Research Fellowship,manual,CAPTCHA,200,2026-12-04,yes,aggregator: mixed announcements (many exhibitions)
+Creative Europe – calls,https://culture.ec.europa.eu/calls,listing,,en,All Countries,All CCS,Funding scheme,manual,JS-only,200,2026-12-04,yes,EU programme
+EU Funding & Tenders portal,https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/calls-for-proposals,api,,en,All Countries,All CCS,Funding scheme; Invitation to tender,manual,JS-only,200,2026-12-04,yes,EU portal; JavaScript application with a public search API
+Culture Moves Europe,https://culture.ec.europa.eu/creative-europe/creative-europe-culture-strand/culture-moves-europe,single_call,,en,All Countries,All CCS,Mobility,html,ok,200,2026-12-04,yes,EU mobility scheme
+EIT Culture & Creativity – calls,https://eit-culture-creativity.eu/your-opportunities/calls-funding/,listing,,en,All Countries,All CCS,Funding scheme; Training,html,ok,200,2026-12-04,yes,EU
+Creatives Unite – news,https://creativesunite.eu/,listing,,en,All Countries,All CCS,Funding scheme,html,ok,200,2026-12-04,yes,the SYNM platform's own news (avoid re-posting its own items)
+fundsforNGOs – arts and culture,https://www2.fundsforngos.org/category/arts-culture/,listing,,en,All Countries,All CCS,Funding scheme,manual,403/blocked,403,2026-12-04,yes,aggregator: grants (many outside Europe)
+IETM – news,https://www.ietm.org/en/news,listing,,en,All Countries,Performing Arts,Funding scheme; Mobility,html,ok,200,2026-12-04,yes,network: contemporary performing arts
+Circostrada – news,https://www.circostrada.org/en/news,listing,,en,All Countries,Performing Arts,Mentorship; Residency,html,ok,200,2026-12-04,yes,network: circus and street arts
+European Music Council – news,https://www.emc-imc.org/,listing,,en,All Countries,Music,Funding scheme; Training,html,ok,200,2026-12-04,yes,network: music
+Trans Europe Halles – news,https://teh.net/news/,listing,,en,All Countries,Cross-sectoral,Funding scheme; Training,manual,JS-only,200,2026-12-04,yes,network: cultural centres
+ELIA – news,https://elia-artschools.org/news,listing,,en,All Countries,Cross-sectoral,Training; Research Fellowship,manual,403/blocked,403,2026-12-04,yes,network: arts education
+Culture Action Europe – news,https://cultureactioneurope.org/news/,listing,https://cultureactioneurope.org/news/feed/,en,All Countries,All CCS,Funding scheme,rss,ok,200,2026-12-04,yes,network: cultural policy
+NEMO – news,https://www.ne-mo.org/news,listing,,en,All Countries,Cultural Heritage & Museums,Training; Funding scheme,html,ok,200,2026-12-04,yes,network: museums
+Europa Nostra – news,https://www.europanostra.org/news/,listing,https://www.europanostra.org/feed/,en,All Countries,Cultural Heritage & Museums,Funding scheme,rss,ok,200,2026-12-04,yes,network: heritage
+European Dancehouse Network – news,https://www.ednetwork.eu/news,listing,,en,All Countries,Performing Arts,Residency; Mobility,html,ok,200,2026-12-04,yes,network: dance
+Perform Europe,https://performeurope.eu/,listing,https://performeurope.eu/feed/,en,All Countries,Performing Arts,Tour; Funding scheme,rss,ok,200,2026-12-04,yes,EU-funded touring scheme
+S+T+ARTS – opportunities,https://starts.eu/,listing,https://starts.eu/feed/,en,All Countries,Cross-sectoral,Residency; Funding scheme,rss,ok,200,2026-12-04,yes,art + science + technology
+European Cultural Foundation,https://culturalfoundation.eu/,listing,https://culturalfoundation.eu/feed/,en,All Countries,All CCS,Funding scheme,rss,ok,200,2026-12-04,yes,foundation
+Liveurope,https://liveurope.eu/,listing,,en,All Countries,Music,Tour,manual,JS-only,200,2026-12-04,yes,music venues platform
+Keychange,https://www.keychange.eu/,listing,https://www.keychange.eu/home-1?format=rss,en,All Countries,Music,Training; Mentorship,rss,ok,200,2026-12-04,yes,music: gender balance programme
+Future Architecture Platform,https://futurearchitectureplatform.org/,listing,,en,All Countries,Architecture,Fair/ Exhibition/ Festival,html,ok,200,2026-12-04,yes,architecture
+Eurimages,https://www.coe.int/en/web/eurimages,listing,,en,All Countries,"Audiovisual - Film, TV & Radio",Funding scheme,html,ok,200,2026-12-04,yes,film co-production fund (Council of Europe)
+Nordic Culture Point,https://www.nordicculturepoint.org/en/,listing,,en,Denmark; Finland; Sweden,All CCS,Funding scheme; Mobility,manual,other,,2026-12-04,yes,Nordic-Baltic mobility
+Visegrad Fund – grants,https://www.visegradfund.org/apply/grants/,listing,,en,Czech Republic; Hungary; Poland; Slovakia,All CCS,Funding scheme; Residency,html,ok,200,2026-12-04,yes,regional fund
+Prince Claus Fund,https://princeclausfund.org/,listing,,en,All Countries,All CCS,Funding scheme,html,ok,200,2026-12-04,yes,foundation (global)
+Pro Helvetia – calls,https://prohelvetia.ch/en/,listing,https://prohelvetia.ch/en/feed/,en,All Countries,All CCS,Funding scheme; Residency,rss,ok,200,2026-12-04,yes,Swiss arts council
+Onassis Stegi – open calls,https://www.onassis.org/open-calls,listing,,en,Greece,All CCS,Funding scheme; Residency,manual,403/blocked,403,2026-12-04,yes,Greece
+NEON Foundation,https://neon.org.gr/en/,listing,https://neon.org.gr/en/feed/,en,Greece,Visual Arts,Funding scheme,rss,ok,200,2026-12-04,yes,Greece
+Mondriaan Fonds,https://www.mondriaanfonds.nl/en/,listing,,en,Netherlands,Visual Arts; Cultural Heritage & Museums,Funding scheme,html,ok,200,2026-12-04,yes,Netherlands
+DutchCulture – news,https://dutchculture.nl/en/news,listing,,en,Netherlands,All CCS,Mobility; Funding scheme,html,ok,200,2026-12-04,yes,Netherlands
+Kunstenpunt / Flanders Arts Institute,https://www.kunsten.be/en/,listing,,en,Belgium,All CCS,Mobility,html,ok,200,2026-12-04,yes,Belgium (Flanders)
+Kultur:LX – Arts Council Luxembourg,https://www.kulturlx.lu/en/,listing,https://www.kulturlx.lu/feed/,en,Luxembourg,All CCS,Funding scheme; Mobility,rss,ok,200,2026-12-04,yes,Luxembourg
+Arts Council of Ireland – funding,https://www.artscouncil.ie/funding/,listing,https://artscouncil.ie/feed/,en,"Ireland, Republic of (EIRE)",All CCS,Funding scheme,rss,ok,200,2026-12-04,yes,Ireland
+Culture Ireland,https://www.cultureireland.ie/,listing,,en,"Ireland, Republic of (EIRE)",All CCS,Mobility; Tour,manual,403/blocked,403,2026-12-04,yes,Ireland: international presentation
+Arts Council Malta – funds,https://artscouncilmalta.gov.mt/funds/,listing,,en,Malta,All CCS,Funding scheme,manual,403/blocked,403,2026-12-04,yes,Malta
+Kone Foundation,https://koneensaatio.fi/en/,listing,https://koneensaatio.fi/en/etusivu/feed/,en,Finland,All CCS,Funding scheme; Residency,rss,ok,200,2026-12-04,yes,Finland
+Frame Contemporary Art Finland,https://frame-finland.fi/en/,listing,https://frame-finland.fi/feed/,en,Finland,Visual Arts,Funding scheme; Mobility,rss,ok,200,2026-12-04,yes,Finland
+Danish Arts Foundation,https://www.kunst.dk/english,listing,,en,Denmark,All CCS,Funding scheme,manual,JS-only,200,2026-12-04,yes,Denmark
+Swedish Arts Grants Committee,https://www.konstnarsnamnden.se/in-english/,listing,,en,Sweden,All CCS,Funding scheme; Residency,manual,404,404,2026-12-04,yes,Sweden
+Estonian Cultural Endowment,https://www.kulka.ee/en,listing,,en,Estonia,All CCS,Funding scheme,html,ok,200,2026-12-04,yes,Estonia
+State Culture Capital Foundation (Latvia),https://www.kkf.lv/en,listing,,en,Latvia,All CCS,Funding scheme,html,ok,200,2026-12-04,yes,Latvia
+Lithuanian Council for Culture,https://www.ltkt.lt/en/,listing,,en,Lithuania,All CCS,Funding scheme,html,ok,200,2026-12-04,yes,Lithuania
+Adam Mickiewicz Institute,https://iam.pl/en,listing,,en,Poland,All CCS,Funding scheme; Mobility,html,ok,200,2026-12-04,yes,Poland
+Czech Arts Institute,https://www.idu.cz/en,listing,,en,Czech Republic,All CCS,Mobility,html,ok,200,2026-12-04,yes,Czech Republic
+Slovak Arts Council,https://www.fpu.sk/en/,listing,,en,Slovakia,All CCS,Funding scheme,html,ok,200,2026-12-04,yes,Slovakia
+Kultura Nova Foundation,https://kulturanova.hr/eng,listing,,en,Croatia,All CCS,Funding scheme,html,ok,200,2026-12-04,yes,Croatia
+Romanian Cultural Fund (AFCN),https://www.afcn.ro/,listing,,ro,Romania,All CCS,Funding scheme,html,ok,200,2026-12-04,yes,Romania (Romanian)
+National Culture Fund Bulgaria,https://ncf.bg/en,listing,,en,Bulgaria,All CCS,Funding scheme,html,ok,200,2026-12-04,yes,Bulgaria
+Ukrainian Cultural Foundation,https://ucf.in.ua/en,listing,,en,Ukraine,All CCS,Funding scheme,manual,CAPTCHA,200,2026-12-04,yes,Ukraine
+Ukrainian Institute,https://ui.org.ua/en/,listing,,en,Ukraine,All CCS,Funding scheme; Mobility,manual,JS-only,200,2026-12-04,yes,Ukraine
+Acción Cultural Española (AC/E),https://www.accioncultural.es/en,listing,,en,Spain,All CCS,Mobility,html,ok,200,2026-12-04,yes,Spain
+DGArtes Portugal,https://www.dgartes.gov.pt/en,listing,,en,Portugal,All CCS,Funding scheme,html,ok,200,2026-12-04,yes,Portugal
+Italian Council,https://www.italiancouncil.beniculturali.it/,listing,,it,Italy,Visual Arts,Funding scheme,manual,other,,2026-12-04,yes,Italy (Italian)
+Institut français – calls,https://www.institutfrancais.com/en,listing,,en,France,All CCS,Residency; Mobility,html,ok,200,2026-12-04,yes,France
+Goethe-Institut – funding,https://www.goethe.de/en/kul/foe.html,listing,,en,Germany,All CCS,Funding scheme; Residency,manual,403/blocked,403,2026-12-04,yes,Germany
+Cyprus Deputy Ministry of Culture – announcements,https://www.culture.gov.cy/,listing,,el,Cyprus,All CCS,Funding scheme,manual,robots-disallowed,,2026-12-04,no,Cyprus (Greek)
+Austrian Cultural Forum / BMKOES – grants,https://www.bmkoes.gv.at/en.html,listing,,en,Austria,All CCS,Funding scheme,html,ok,200,2026-12-04,yes,Austria
+Music Export Poland,https://musicexportpoland.pl/en/,listing,,en,Poland,Music,Mobility; Tour,manual,other,,2026-12-04,yes,music export office
+Music Finland,https://musicfinland.fi/en,listing,,en,Finland,Music,Mobility; Funding scheme,html,ok,200,2026-12-04,yes,music export office
+Music Estonia,https://www.musicestonia.eu/,listing,,en,Estonia,Music,Mobility,html,ok,200,2026-12-04,yes,music export office
+Literature Across Frontiers,https://www.lit-across-frontiers.org/,listing,https://www.lit-across-frontiers.org/feed/,en,All Countries,Literature & Books,Residency; Mobility,rss,ok,200,2026-12-04,yes,literature
+TRADUKI,https://www.traduki.eu/,listing,https://traduki.eu/feed/,en,All Countries,Literature & Books,Funding scheme; Residency,rss,ok,200,2026-12-04,yes,literature translation network
+European Games Developer Federation,https://www.egdf.eu/,listing,https://www.egdf.eu/feed/,en,All Countries,Video Games & Multi-media,Funding scheme,rss,ok,200,2026-12-04,yes,games
+Europe Beyond Access,https://www.europebeyondaccess.com/,listing,https://www.europebeyondaccess.com/feed/,en,All Countries,Performing Arts,Funding scheme,rss,ok,200,2026-12-04,yes,disability-led arts
+Anna Lindh Foundation,https://www.annalindhfoundation.org/,listing,,en,All Countries,All CCS,Funding scheme,manual,other,503,2026-12-04,yes,Euro-Mediterranean
+Ars Electronica – open calls,https://ars.electronica.art/,listing,https://ars.electronica.art/feed/,en,Austria,Cross-sectoral,Fair/ Exhibition/ Festival,rss,ok,200,2026-12-04,yes,media art

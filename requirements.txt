@@ -1,0 +1,6 @@
+beautifulsoup4>=4.12
+feedparser>=6.0
+# only for provider = "anthropic":
+anthropic>=0.80
+# optional, only for `verify_sources.py --headless`:
+# playwright>=1.45

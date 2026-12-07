@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SYNM form filler: install the button</title>
+<style>
+  body { margin: 0; padding: 24px; background: #f5f5f4; font: 16px/1.5 Arial, Helvetica, sans-serif; color: #1c1917; }
+  main { max-width: 680px; margin: 0 auto; background: #fff; padding: 28px; border-radius: 8px; }
+  h1 { font-size: 24px; margin: 0 0 8px; }
+  h2 { font-size: 18px; margin: 28px 0 8px; }
+  ol li { margin: 8px 0; }
+  .drag { display: inline-block; padding: 10px 18px; background: #b45309; color: #fff; border-radius: 6px;
+          font-weight: bold; text-decoration: none; cursor: grab; }
+  .note { background: #fef3c7; padding: 10px 14px; border-radius: 6px; font-size: 14px; }
+  kbd { border: 1px solid #a8a29e; border-bottom-width: 2px; border-radius: 4px; padding: 0 5px; font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <p style="text-align:right;font-size:14px;margin:0;"><a href="odigos.html">Οδηγός στα ελληνικά</a></p>
+  <h1>SYNM form filler</h1>
+  <p>A button for your bookmarks bar. On the Creatives Unite <b>Contribute</b> page it shows the list of
+  opportunities waiting to be posted, and fills the form from the one you pick. <b>It never clicks Submit.</b>
+  You check everything and submit yourself. It needs no extension and no administrator rights.</p>
+
+  <h2>1. Show your bookmarks bar</h2>
+  <p>Press <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>B</kbd> (Mac: <kbd>⌘</kbd> + <kbd>Shift</kbd> + <kbd>B</kbd>).
+  A bar appears under the address bar.</p>
+
+  <h2>2. Drag this button onto the bar</h2>
+  <p><a class="drag" id="bm" href="#">SYNM filler</a></p>
+  <p>Click and hold the orange button, drag it up onto the bookmarks bar, and let go. Clicking it here does nothing.</p>
+  <p class="note">If dragging doesn't work: right-click the bookmarks bar, choose <b>Add page…</b> (Chrome/Edge) or
+  <b>Add Bookmark…</b> (Firefox). Name it <b>SYNM filler</b>, and paste the text below into the URL field.<br>
+  <textarea id="code" rows="3" style="width:100%;margin-top:8px;font:12px monospace;" readonly></textarea>
+  <button type="button" id="copy">Copy</button></p>
+
+  <h2>3. Use it</h2>
+  <ol>
+    <li>Log in to <a href="https://creativesunite.eu/login.php">creativesunite.eu</a> as usual.</li>
+    <li>Open the <b>Contribute</b> page (the form for adding an opportunity).</li>
+    <li>Click <b>SYNM filler</b> on your bookmarks bar. A box opens in the bottom-right corner with the items to post.</li>
+    <li>On an item, click <b>Fill form</b>. The fields it filled are outlined in orange.</li>
+    <li>Check every orange field against the item's source page (the <b>open source page</b> link). Fix anything
+        that is wrong, fill what is empty, and add any image or file yourself.</li>
+    <li>Click the site's own <b>Submit</b> button.</li>
+    <li>Back in the box, click <b>Mark as posted</b> so that item does not show again (this is remembered in this browser only).</li>
+  </ol>
+  <p class="note">Items with a yellow <b>Check</b> note need extra care: for example a date that conflicts, or a
+  call based outside SYNM's countries. Decide whether to post them at all.</p>
+</main>
+<script>
+  var here = location.href.replace(/[^/]*$/, '');
+  var code = "javascript:(function(){var s=document.createElement('script');s.src='" + here +
+    "synm-filler.js?t='+Date.now();document.body.appendChild(s);})();";
+  document.getElementById('bm').href = code;
+  document.getElementById('code').value = code;
+  document.getElementById('bm').onclick = function (e) { e.preventDefault(); alert('Drag this button onto your bookmarks bar instead of clicking it.'); };
+  document.getElementById('copy').onclick = function () { navigator.clipboard.writeText(code); this.textContent = 'Copied'; };
+</script>
+</body>
+</html>

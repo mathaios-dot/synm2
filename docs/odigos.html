@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Οδηγός: το εργαλείο ευκαιριών SYNM</title>
+<style>
+  :root { --ink:#1c1917; --muted:#57534e; --line:#e7e5e4; --bg:#f5f5f4; --accent:#b45309; --note:#fef3c7; --ok:#15803d; --bad:#b91c1c; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.6 Arial, Helvetica, sans-serif; }
+  main { max-width: 820px; margin: 0 auto; background:#fff; padding: 32px 36px 48px; }
+  h1 { font-size: 30px; line-height:1.2; margin: 0 0 6px; }
+  h2 { font-size: 24px; margin: 44px 0 10px; padding-top: 14px; border-top: 3px solid var(--accent); }
+  h3 { font-size: 19px; margin: 30px 0 8px; }
+  p, li { max-width: 72ch; }
+  li { margin: 6px 0; }
+  a { color: #1d4ed8; }
+  .sub { color: var(--muted); font-style: italic; margin: 0 0 20px; }
+  .toc { background: var(--bg); border-radius: 8px; padding: 14px 20px; }
+  .toc ol { margin: 6px 0; }
+  .note { background: var(--note); border-left: 4px solid var(--accent); padding: 10px 14px; border-radius: 4px; margin: 14px 0; }
+  .ok { color: var(--ok); font-weight: bold; }
+  .bad { color: var(--bad); font-weight: bold; }
+  .btn { display:inline-block; padding: 0 7px; border: 1px solid #a8a29e; border-bottom-width: 2px; border-radius: 5px;
+         background: #fafaf9; font-weight: bold; font-size: 15px; }
+  code { background: var(--bg); padding: 1px 5px; border-radius: 4px; font-size: 15px; word-break: break-all; }
+  .tablewrap { overflow-x: auto; margin: 12px 0; }
+  table { border-collapse: collapse; width: 100%; min-width: 560px; font-size: 15px; }
+  th, td { border: 1px solid var(--line); padding: 8px 10px; vertical-align: top; text-align: left; }
+  th { background: var(--bg); }
+  .tag { display:inline-block; padding: 0 6px; border-radius: 3px; font-size: 13px; font-weight: bold; }
+  .faq dt { font-weight: bold; margin-top: 18px; }
+  .faq dd { margin: 4px 0 0 0; }
+  #me { font-weight: bold; }
+  @media (max-width: 600px) { main { padding: 20px 16px; } table { font-size: 14px; } }
+  @media print { body { background:#fff; } main { padding: 0; } h2 { break-before: page; } }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Οδηγός: το εργαλείο ευκαιριών SYNM</h1>
+<p class="sub">Για ανθρώπους που δεν γράφουν κώδικα.</p>
+
+<h2 id="ti-kanei" style="border:0;margin-top:20px;">Τι κάνει</h2>
+<p>Κάθε πρωί το εργαλείο επισκέπτεται περίπου 85 ιστοσελίδες που δημοσιεύουν ευκαιρίες για καλλιτέχνες και
+πολιτιστικούς φορείς: ανοιχτές προσκλήσεις, residencies (φιλοξενίες καλλιτεχνών), επιχορηγήσεις, προγράμματα
+mentoring και εκπαίδευσης. Σημειώνει τι είναι <b>καινούργιο ή άλλαξε</b> από την προηγούμενη μέρα και γράφει μια
+σύντομη περίληψη για κάθε ευκαιρία. Έπειτα:</p>
+<ul>
+  <li>σας στέλνει <b>email</b> με τη λίστα (και ένα υπολογιστικό φύλλο συνημμένο),</li>
+  <li>στέλνει μια σύντομη <b>ειδοποίηση στο κινητό</b> σας,</li>
+  <li>βάζει την ίδια λίστα σε <b>δική σας ιστοσελίδα</b>.</li>
+</ul>
+<p>Στη συνέχεια εσείς αναρτάτε όσες επιλέξετε στον κατάλογο
+<a href="https://creativesunite.eu/synm/">SYNM</a> του Creatives Unite. Ένα <b>κουμπί στον browser σας</b>
+συμπληρώνει τη φόρμα του SYNM για εσάς. <b>Πάντα εσείς ελέγχετε τα στοιχεία και πατάτε Submit</b>:
+το εργαλείο δεν αναρτά ποτέ τίποτα μόνο του.</p>
+
+<div class="note"><b>Τίποτα δεν τρέχει στον υπολογιστή σας.</b> Το εργαλείο βρίσκεται στο GitHub (μια δωρεάν
+υπηρεσία για αποθήκευση και εκτέλεση τέτοιων εργαλείων), και οι υπολογιστές του GitHub το τρέχουν κάθε πρωί.
+Χρειάζεστε μόνο έναν browser, έναν λογαριασμό email και, αν θέλετε, ένα κινητό.</div>
+
+<div class="toc">
+  <b>Ο οδηγός έχει τρία μέρη:</b>
+  <ol>
+    <li><a href="#meros1">Η εγκατάσταση, μία φορά</a> (περίπου 30-40 λεπτά).</li>
+    <li><a href="#meros2">Η καθημερινή ρουτίνα</a> (περίπου 2 λεπτά ανά ευκαιρία).</li>
+    <li><a href="#meros3">Προβλήματα και ερωτήσεις</a>.</li>
+  </ol>
+</div>
+
+<p>Σε αυτόν τον οδηγό, το <code>ΟΝΟΜΑ</code> σημαίνει το όνομα χρήστη σας στο GitHub. Αν το όνομα χρήστη σας
+είναι <code>maria-arts</code>, η ιστοσελίδα σας θα είναι <code>https://maria-arts.github.io/SYNM/</code>.
+<span id="me"></span></p>
+
+<p>Τα κουμπιά του GitHub είναι στα αγγλικά. Σε αυτόν τον οδηγό εμφανίζονται έτσι: <span class="btn">Settings</span>.</p>
+
+<!-- ================================================================== -->
+<h2 id="meros1">Μέρος 1. Η εγκατάσταση, μία φορά</h2>
+<p>Αποκτάτε <b>το δικό σας αντίγραφο</b> του εργαλείου στο GitHub, με δικό σας email, δικά σας κλειδιά και δική
+σας ιστοσελίδα. Δεν εμπλέκονται λογαριασμοί κανενός άλλου, και δεν μπορείτε να χαλάσετε το πρωτότυπο.</p>
+
+<h3>Βήμα 1. Φτιάξτε δωρεάν λογαριασμό στο GitHub</h3>
+<ol>
+  <li>Πηγαίνετε στο <a href="https://github.com/signup">github.com/signup</a> και ακολουθήστε τα βήματα
+      (email, κωδικός, όνομα χρήστη).</li>
+  <li>Σημειώστε το <b>όνομα χρήστη</b> σας: γίνεται μέρος της διεύθυνσης της ιστοσελίδας σας.</li>
+</ol>
+
+<h3>Βήμα 2. Φτιάξτε το δικό σας αντίγραφο του εργαλείου</h3>
+<ol>
+  <li>Ενώ είστε συνδεδεμένοι, ανοίξτε το <a href="https://github.com/talws/SYNM">github.com/talws/SYNM</a>.</li>
+  <li>Πατήστε το πράσινο κουμπί <span class="btn">Use this template</span> (πάνω δεξιά) και μετά
+      <span class="btn">Create a new repository</span>.</li>
+  <li>Συμπληρώστε τη φόρμα:
+    <ul>
+      <li><b>Owner</b>: εσείς,</li>
+      <li><b>Repository name</b>: <code>SYNM</code>,</li>
+      <li>επιλέξτε <b>Public</b>. Έτσι οι καθημερινές εκτελέσεις και η ιστοσελίδα μένουν δωρεάν. Ό,τι περιέχει
+          είναι δημόσιες πληροφορίες για δημόσιες προσκλήσεις, και οι κωδικοί σας δεν αποθηκεύονται ποτέ εκεί
+          (δείτε το βήμα 3).</li>
+    </ul>
+  </li>
+  <li>Πατήστε <span class="btn">Create repository</span>. Σε λίγα δευτερόλεπτα βρίσκεστε στο αντίγραφό σας, στη
+      διεύθυνση <code>https://github.com/ΟΝΟΜΑ/SYNM</code>.</li>
+</ol>
+<p>Από εδώ και πέρα, κάθε βήμα γίνεται <b>στο δικό σας αντίγραφο</b>.</p>
+
+<h3>Βήμα 3. Δώστε στο εργαλείο τα «κλειδιά» του (Secrets)</h3>
+<p>Το εργαλείο χρειάζεται μερικά κλειδιά και κωδικούς για να λειτουργήσει. Το GitHub τα φυλάει ως
+<b>Secrets</b>: κανείς δεν μπορεί να τα ξαναδιαβάσει, ούτε καν εσείς, και δεν εμφανίζονται ποτέ στο αντίγραφο
+ή στην ιστοσελίδα.</p>
+<p>Για να προσθέσετε ένα:</p>
+<ol>
+  <li>Στο αντίγραφό σας, πατήστε <span class="btn">Settings</span> (στο πάνω μενού· σε μικρή οθόνη ίσως
+      βρίσκεται κάτω από το <span class="btn">…</span>).</li>
+  <li>Στο αριστερό μενού, πατήστε <span class="btn">Secrets and variables</span> και μετά
+      <span class="btn">Actions</span>.</li>
+  <li>Πατήστε το πράσινο κουμπί <span class="btn">New repository secret</span>.</li>
+  <li>Γράψτε το <b>Name</b> ακριβώς όπως φαίνεται παρακάτω (κεφαλαία λατινικά, με κάτω παύλες), επικολλήστε
+      την τιμή στο <b>Secret</b> και πατήστε <span class="btn">Add secret</span>. Επαναλάβετε για κάθε γραμμή.</li>
+</ol>
+
+<div class="tablewrap"><table>
+  <tr><th>Name</th><th>Τι επικολλάτε</th><th>Από πού το παίρνετε</th></tr>
+  <tr><td><code>DEEPSEEK_API_KEY</code></td><td>Το κλειδί για την τεχνητή νοημοσύνη που γράφει τις περιλήψεις</td>
+      <td>Φτιάξτε λογαριασμό στο <a href="https://platform.deepseek.com">platform.deepseek.com</a>.
+      Πηγαίνετε στο <span class="btn">API keys</span>, μετά <span class="btn">Create new API key</span>, και
+      αντιγράψτε το. Βάλτε λίγα ευρώ υπόλοιπο στο <span class="btn">Top up</span>: μία μέρα κοστίζει περίπου
+      1-2 λεπτά του ευρώ.</td></tr>
+  <tr><td><code>SMTP_HOST</code></td><td><code>smtp.gmail.com</code></td><td>(το email στέλνεται από λογαριασμό Gmail)</td></tr>
+  <tr><td><code>SMTP_PORT</code></td><td><code>465</code></td><td></td></tr>
+  <tr><td><code>SMTP_USER</code></td><td>Η διεύθυνση Gmail που θα στέλνει το καθημερινό email</td>
+      <td>Καλύτερα: φτιάξτε νέο λογαριασμό Gmail μόνο για αυτό το εργαλείο.</td></tr>
+  <tr><td><code>SMTP_PASSWORD</code></td><td>Έναν <b>κωδικό εφαρμογής</b> Gmail (16 γράμματα), <b>όχι</b> τον
+      κανονικό κωδικό του Gmail</td>
+      <td>Συνδεθείτε σε εκείνο το Gmail και ενεργοποιήστε την <b>Επαλήθευση σε 2 βήματα</b> (Λογαριασμός Google,
+      μετά <b>Ασφάλεια</b>). Έπειτα ανοίξτε το
+      <a href="https://myaccount.google.com/apppasswords">myaccount.google.com/apppasswords</a>, γράψτε το όνομα
+      «SYNM», πατήστε <b>Δημιουργία</b> και αντιγράψτε τα 16 γράμματα.</td></tr>
+  <tr><td><code>MAIL_TO</code></td><td>Ποιος λαμβάνει το καθημερινό email</td>
+      <td>Τη δική σας διεύθυνση, ή περισσότερες χωρισμένες με κόμμα.</td></tr>
+  <tr><td><code>NTFY_TOPIC</code></td><td>Ένα όνομα που επινοείτε, για τις ειδοποιήσεις στο κινητό</td>
+      <td>Επινοήστε κάτι μακρύ και δύσκολο να μαντευτεί, π.χ. <code>synm-k7q2x9w4</code>. Όποιος το ξέρει μπορεί
+      να διαβάσει τις ειδοποιήσεις.</td></tr>
+</table></div>
+<p>Οι γραμμές για το email και το κινητό είναι προαιρετικές: χωρίς αυτές το εργαλείο τρέχει κανονικά και
+ενημερώνει την ιστοσελίδα.</p>
+
+<h3>Βήμα 4. Ενεργοποιήστε την ιστοσελίδα σας</h3>
+<ol>
+  <li>Στο αντίγραφό σας: <span class="btn">Settings</span>, μετά <span class="btn">Pages</span> (αριστερό μενού).</li>
+  <li>Στο <b>Build and deployment</b>, ορίστε το <b>Source</b> σε <span class="btn">GitHub Actions</span>.
+      Αποθηκεύεται μόνο του.</li>
+</ol>
+
+<h3>Βήμα 5. Ειδοποιήσεις στο κινητό (προαιρετικό)</h3>
+<ol>
+  <li>Εγκαταστήστε τη δωρεάν εφαρμογή <b>ntfy</b>
+      (<a href="https://play.google.com/store/apps/details?id=io.heckel.ntfy">Android</a> ή
+      <a href="https://apps.apple.com/app/ntfy/id1625396347">iPhone</a>).</li>
+  <li>Πατήστε το <span class="btn">+</span> (subscribe to topic) και γράψτε ακριβώς το όνομα που διαλέξατε για το
+      <code>NTFY_TOPIC</code>.</li>
+</ol>
+<p>Η πρωινή σύνοψη έρχεται εκεί. Αν κάτι πάει στραβά, λαμβάνετε ειδοποίηση με την ένδειξη «failed».</p>
+
+<h3>Βήμα 6. Η πρώτη εκτέλεση</h3>
+<ol>
+  <li>Στο αντίγραφό σας, πατήστε <span class="btn">Actions</span> (πάνω μενού).
+    <ul><li>Αν δείτε πράσινο κουμπί όπως <span class="btn">I understand my workflows, go ahead and enable them</span>,
+        πατήστε το.</li></ul></li>
+  <li>Αριστερά, πατήστε <span class="btn">Daily SYNM run</span>.</li>
+  <li>Δεξιά, πατήστε <span class="btn">Run workflow</span> και μετά το πράσινο <span class="btn">Run workflow</span>
+      στο μικρό παράθυρο.</li>
+  <li>Περιμένετε. Η πρώτη εκτέλεση διαβάζει όλες τις ιστοσελίδες και κρατά περίπου 15-40 λεπτά· ανανεώνετε τη
+      σελίδα πού και πού.
+    <ul>
+      <li><span class="ok">Πράσινο ✓</span> σημαίνει ότι πέτυχε: το email φτάνει, και η ιστοσελίδα σας είναι στο
+          <code>https://ΟΝΟΜΑ.github.io/SYNM/</code>.</li>
+      <li><span class="bad">Κόκκινο ✗</span> σημαίνει ότι απέτυχε (δείτε το <a href="#meros3">Μέρος 3</a>).</li>
+    </ul>
+  </li>
+</ol>
+<p>Από εκεί και πέρα τρέχει <b>μόνο του κάθε πρωί γύρω στις 07:00 ώρα Κεντρικής Ευρώπης (08:00 ώρα Ελλάδας)</b>,
+και μία φορά την εβδομάδα ξαναελέγχει ποιες ιστοσελίδες απαντούν. Δεν χρειάζεται να κάνετε τίποτα. Κάθε εκτέλεση
+διαβάζει έως 120 σελίδες, οπότε τις πρώτες μέρες η λίστα γεμίζει σταδιακά· μετά διαβάζονται μόνο οι καινούργιες
+και όσες άλλαξαν.</p>
+
+<h3>Βήμα 7. Εγκαταστήστε το κουμπί «SYNM filler» (κάθε άτομο που αναρτά)</h3>
+<ol>
+  <li>Στον browser που χρησιμοποιείτε για το Creatives Unite, ανοίξτε το
+      <code>https://ΟΝΟΜΑ.github.io/SYNM/install.html</code>.</li>
+  <li>Ακολουθήστε τα τρία βήματα εκείνης της σελίδας: εμφανίστε τη γραμμή σελιδοδεικτών και σύρετε πάνω της το
+      πορτοκαλί κουμπί.</li>
+</ol>
+<p>Το κουμπί <b>δεν χρειάζεται επέκταση, εγκατάσταση ή δικαιώματα διαχειριστή</b>, οπότε δουλεύει και στους
+περισσότερους υπολογιστές εργασίας. Μπορούν να το χρησιμοποιούν πολλά άτομα· το καθένα το βάζει στον δικό του
+browser.</p>
+
+<h3>Βήμα 8 (μία φορά, συνιστάται). Βοηθήστε το κουμπί να μάθει τη φόρμα</h3>
+<p>Το εργαλείο δεν έχει δει ακόμη τη φόρμα Contribute του SYNM, γιατί χρειάζεται σύνδεση. Γι' αυτό το κουμπί
+μαντεύει πού μπαίνουν ο τίτλος, η προθεσμία και οι σύνδεσμοι. Για να γίνει ακριβές:</p>
+<ol>
+  <li>Συνδεθείτε στο Creatives Unite και ανοίξτε τη σελίδα Contribute.</li>
+  <li>Πατήστε <b>SYNM filler</b> και μετά <span class="btn">Map this form</span> στο πάνω μέρος του πλαισίου.
+      Αντιγράφεται μια λίστα με τα πεδία της φόρμας (μόνο τα ονόματά τους, τίποτα από όσα πληκτρολογήσατε).</li>
+  <li>Επικολλήστε τη σε ένα email προς όποιον συντηρεί το εργαλείο.</li>
+</ol>
+
+<!-- ================================================================== -->
+<h2 id="meros2">Μέρος 2. Κάθε μέρα: από την ειδοποίηση στο SYNM</h2>
+
+<h3>1. Διαβάστε την ειδοποίηση ή το email</h3>
+<p>Η ειδοποίηση στο κινητό γράφει κάτι σαν <i>«SYNM digest 2026-12-05: 4 new or changed. 4 new or changed,
+2 expiring soon, 31 open in total.»</i> (4 νέες ή αλλαγμένες, 2 λήγουν σύντομα, 31 ανοιχτές συνολικά).
+Πατήστε την για να ανοίξει η ιστοσελίδα σας.</p>
+<p>Το email έχει την ίδια λίστα. Πρώτα εμφανίζονται οι ευκαιρίες που είναι
+<span class="tag" style="background:#fde68a;">NEW</span> (νέες) ή
+<span class="tag" style="background:#bfdbfe;">CHANGED</span> (άλλαξαν), και μετά όλες οι υπόλοιπες που είναι
+ακόμη ανοιχτές, κατά σειρά προθεσμίας. Για κάθε ευκαιρία βλέπετε:</p>
+<ul>
+  <li>την <b>κατάσταση</b>:
+    <ul>
+      <li><i>Available</i> (ανοιχτή),</li>
+      <li><i>Expiring soon</i> (η προθεσμία λήγει μέσα σε 14 μέρες),</li>
+      <li><i>Expected</i> (δεν έχει ανοίξει ακόμη),</li>
+      <li><i>Check date</i> (δεν βρέθηκε προθεσμία),</li>
+    </ul>
+  </li>
+  <li>τον τίτλο, τον διοργανωτή, τον τόπο και μια περίληψη 1-2 προτάσεων,</li>
+  <li>τις κατηγορίες του SYNM ήδη επιλεγμένες (τομέας, είδος δραστηριότητας, ποιος μπορεί να υποβάλει κ.λπ.),</li>
+  <li>τα χρήματα: το ποσό σε ευρώ αν αναφέρεται, και μια σημείωση με τις λεπτομέρειες,</li>
+  <li>ένα κίτρινο πλαίσιο <b>Check:</b> όταν κάτι χρειάζεται τη δική σας κρίση. Για παράδειγμα:
+    <ul>
+      <li>οι ημερομηνίες στη σελίδα δεν συμφωνούν,</li>
+      <li>η πρόσκληση είναι εκτός των χωρών του SYNM (π.χ. Ηνωμένο Βασίλειο, ΗΠΑ, Ιαπωνία),</li>
+      <li>το ποσό ξεπερνά το όριο των 30.000 € του SYNM,</li>
+      <li>η σελίδα δεν μπόρεσε να διαβαστεί και τα στοιχεία ήρθαν από αλλού.</li>
+    </ul>
+  </li>
+</ul>
+<div class="note">Αποφασίστε ποιες θα αναρτήσετε. Οι περιλήψεις γράφονται από υπολογιστή, γι' αυτό <b>ανοίγετε
+πάντα τη σελίδα της ίδιας της ευκαιρίας</b> (πατώντας τον τίτλο) και ελέγχετε τα βασικά: προθεσμία, ποιος μπορεί
+να υποβάλει, ποσό.</div>
+
+<h3>2. Αναρτήστε μια ευκαιρία με το κουμπί «SYNM filler»</h3>
+<ol>
+  <li>Συνδεθείτε στο <a href="https://creativesunite.eu/login.php">creativesunite.eu</a> όπως πάντα.</li>
+  <li>Ανοίξτε τη σελίδα <b>Contribute</b>, τη φόρμα για προσθήκη ευκαιρίας.</li>
+  <li>Πατήστε <b>SYNM filler</b> στη γραμμή σελιδοδεικτών. Ανοίγει ένα πλαίσιο κάτω δεξιά με τις ευκαιρίες που
+      περιμένουν ανάρτηση.</li>
+  <li>Σε αυτήν που θέλετε, πατήστε <span class="btn">Fill form</span>. Κάθε πεδίο που συμπλήρωσε αποκτά
+      <b style="color:#b45309;">πορτοκαλί περίγραμμα</b>.</li>
+  <li>Περάστε τη φόρμα από πάνω ως κάτω:
+    <ul>
+      <li>ελέγξτε κάθε πορτοκαλί πεδίο και διορθώστε ό,τι είναι λάθος,</li>
+      <li>συμπληρώστε όσα πεδία έμειναν κενά (το πλαίσιο σας λέει ποια δεν μπόρεσε να συμπληρώσει),</li>
+      <li>προσθέστε μόνοι σας εικόνα ή αρχείο αν τα ζητά η φόρμα.</li>
+    </ul>
+  </li>
+  <li>Πατήστε το κουμπί <b>Submit</b> της ίδιας της ιστοσελίδας.</li>
+  <li>Πίσω στο πλαίσιο, πατήστε <span class="btn">Mark as posted</span>. Η ευκαιρία δεν θα ξαναεμφανιστεί σε αυτόν
+      τον browser.</li>
+</ol>
+<p>Δεν θέλετε να αναρτήσετε κάποια; Απλώς αγνοήστε την, ή πατήστε <span class="btn">Mark as posted</span> για να
+κρυφτεί.</p>
+<p><b>Δεν έχετε το κουμπί;</b> Μπορείτε πάντα να αναρτήσετε με το χέρι: αντιγράψτε κάθε στοιχείο από το email
+στη φόρμα.</p>
+
+<!-- ================================================================== -->
+<h2 id="meros3">Μέρος 3. Προβλήματα και ερωτήσεις</h2>
+<dl class="faq">
+  <dt>Δεν ήρθε email σήμερα το πρωί.</dt>
+  <dd>Ανοίξτε το αντίγραφό σας στο GitHub και πατήστε <span class="btn">Actions</span>.
+    <ul>
+      <li><span class="bad">Κόκκινο ✗</span> στη σημερινή εκτέλεση σημαίνει ότι απέτυχε: πατήστε το για να δείτε
+          πού. Θα πρέπει να έχετε λάβει και ειδοποίηση στο κινητό.</li>
+      <li><span class="ok">Πράσινο ✓</span> σημαίνει ότι η εκτέλεση πέτυχε και πρέπει να ελέγξετε τις ρυθμίσεις
+          email (Μέρος 1, βήμα 3). Η συχνότερη αιτία είναι ότι μπήκε ο κανονικός κωδικός του Gmail αντί για
+          κωδικό εφαρμογής.</li>
+    </ul>
+  </dd>
+
+  <dt>Η ειδοποίηση λέει «SYNM run failed».</dt>
+  <dd>Συνήθως τελείωσε το υπόλοιπο στο κλειδί της τεχνητής νοημοσύνης, ή το GitHub είχε κάποιο προσωρινό πρόβλημα.
+    <ol>
+      <li>Ελέγξτε το υπόλοιπό σας στο DeepSeek.</li>
+      <li>Τρέξτε το ξανά: <span class="btn">Actions</span>, μετά <span class="btn">Daily SYNM run</span>, μετά
+          <span class="btn">Run workflow</span>.</li>
+    </ol>
+  </dd>
+
+  <dt>Το κουμπί λέει «Could not load the list of items».</dt>
+  <dd>Η ιστοσελίδα σας δεν έχει δημοσιευτεί ακόμη (Μέρος 1, βήματα 4 και 6), ή δεν υπάρχει σύνδεση στο
+    internet. Τότε το πλαίσιο σας ζητά να επικολλήσετε τη λίστα: ανοίξτε το
+    <code>https://ΟΝΟΜΑ.github.io/SYNM/items.json</code>, επιλέξτε τα πάντα (<code>Ctrl+A</code>), αντιγράψτε
+    (<code>Ctrl+C</code>) και επικολλήστε.</dd>
+
+  <dt>Το κουμπί λέει «No form on this page».</dt>
+  <dd>Δεν βρίσκεστε στη σελίδα Contribute. Συνδεθείτε, ανοίξτε το Contribute και πατήστε ξανά το κουμπί.</dd>
+
+  <dt>Το κουμπί συμπλήρωσε κάτι λάθος.</dt>
+  <dd>Διορθώστε το με το χέρι πριν πατήσετε Submit. Η αυτόματη συμπλήρωση είναι μόνο αφετηρία. Αν το ίδιο πεδίο
+    βγαίνει πάντα λάθος, χρησιμοποιήστε το <span class="btn">Map this form</span> (Μέρος 1, βήμα 8).</dd>
+
+  <dt>Μια ευκαιρία είναι εκτός Ευρώπης. Να την αναρτήσω;</dt>
+  <dd>Είναι δική σας απόφαση. Το εργαλείο κρατά τέτοιες προσκλήσεις αλλά τις σημειώνει με Check. Μερικές είναι
+    ανοιχτές σε Ευρωπαίους καλλιτέχνες (π.χ. ένα residency στην Ιαπωνία)· άλλες είναι μόνο για ανθρώπους από
+    μια συγκεκριμένη περιοχή.</dd>
+
+  <dt>Κάποιες ιστοσελίδες αναφέρονται ως «could not be read».</dt>
+  <dd>Κάποιοι ιστότοποι μπλοκάρουν τους αυτόματους επισκέπτες. Το εργαλείο το σέβεται και δεν παρακάμπτει το
+    μπλοκάρισμα. Το τέλος κάθε email τους απαριθμεί, και το αρχείο <b>sources/unresponsive.md</b> στο αντίγραφό
+    σας εξηγεί τον καθένα. Ελέγχετε αυτούς τους ιστότοπους με το χέρι πού και πού, ή γραφτείτε στα newsletter τους.</dd>
+
+  <dt>Πώς προσθέτω ή αφαιρώ μια ιστοσελίδα;</dt>
+  <dd>
+    <ol>
+      <li>Στο αντίγραφό σας, ανοίξτε τον φάκελο <b>sources</b> και μετά το αρχείο <b>candidates.csv</b>.</li>
+      <li>Πατήστε το εικονίδιο με το μολύβι (<span class="btn">Edit this file</span>).</li>
+      <li>Προσθέστε μια γραμμή στην ίδια μορφή με τις άλλες (όνομα, διεύθυνση, και <code>listing</code> για σελίδα
+          που απαριθμεί πολλές προσκλήσεις ή <code>single_call</code> για μία πρόσκληση). Ή σβήστε μια γραμμή.</li>
+      <li>Πατήστε <span class="btn">Commit changes</span> και ξανά <span class="btn">Commit changes</span>.</li>
+    </ol>
+    Ο εβδομαδιαίος έλεγχος, κάθε Δευτέρα, την παίρνει υπόψη. Για να ισχύσει αμέσως: <span class="btn">Actions</span>,
+    μετά <span class="btn">Check sources</span>, μετά <span class="btn">Run workflow</span>.
+  </dd>
+
+  <dt>Πώς το σταματώ;</dt>
+  <dd>Στο αντίγραφό σας: <span class="btn">Actions</span>, μετά <span class="btn">Daily SYNM run</span>, μετά το
+    κουμπί <span class="btn">…</span> (πάνω δεξιά), μετά <span class="btn">Disable workflow</span>. Κάντε το ίδιο για
+    το <span class="btn">Check sources</span>. Το ξαναενεργοποιείτε με τον ίδιο τρόπο.</dd>
+
+  <dt>Θα παίρνει το αντίγραφό μου τις βελτιώσεις του πρωτοτύπου;</dt>
+  <dd>Όχι αυτόματα: το αντίγραφό σας είναι ανεξάρτητο. Όταν ο συντηρητής ανακοινώσει μια βελτίωση, μπορεί να σας
+    πει ποια αρχεία να αντικαταστήσετε, ή μπορείτε να φτιάξετε νέο αντίγραφο και να ξαναβάλετε τα Secrets (περίπου
+    10 λεπτά).</dd>
+
+  <dt>Πόσο κοστίζει;</dt>
+  <dd>
+    <ul>
+      <li>GitHub: τίποτα (δημόσιο αντίγραφο).</li>
+      <li>Email και ειδοποιήσεις στο κινητό: τίποτα.</li>
+      <li>Οι περιλήψεις με τεχνητή νοημοσύνη: περίπου 1-2 λεπτά του ευρώ την ημέρα με το DeepSeek (λίγο
+          περισσότερο τις πρώτες μέρες).</li>
+    </ul>
+  </dd>
+
+  <dt>Υπάρχει κάτι ιδιωτικό στην ιστοσελίδα;</dt>
+  <dd>Όχι. Δείχνει μόνο δημόσιες πληροφορίες για δημόσιες προσκλήσεις. Τα κλειδιά και οι κωδικοί σας μένουν στα
+    Secrets του GitHub και δεν εμφανίζονται ποτέ. Να θυμάστε ότι <b>όλοι μπορούν να δουν το αντίγραφό σας και την
+    ιστοσελίδα σας</b>.</dd>
+</dl>
+
+</main>
+<script>
+  // On someone's own GitHub Pages site, put their user name in place of ΟΝΟΜΑ.
+  (function () {
+    var m = location.hostname.match(/^([^.]+)\.github\.io$/);
+    if (!m) return;
+    var name = m[1];
+    document.getElementById('me').textContent = 'Εδώ, το ΟΝΟΜΑ σας είναι: ' + name + '.';
+    var walker = document.createTreeWalker(document.querySelector('main'), NodeFilter.SHOW_TEXT);
+    var n;
+    while ((n = walker.nextNode())) {
+      if (n.parentNode.id !== 'me' && n.nodeValue.indexOf('ΟΝΟΜΑ') >= 0 && n.parentNode.tagName === 'CODE') {
+        n.nodeValue = n.nodeValue.split('ΟΝΟΜΑ').join(name);
+      }
+    }
+  })();
+</script>
+</body>
+</html>
