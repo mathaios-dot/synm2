@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-08",
+  "started": "2026-12-08T07:11:32+00:00",
+  "provider": "deepseek",
+  "sources": 85,
+  "pages_fetched": 192,
+  "new": 119,
+  "changed": 0,
+  "unchanged": 13,
+  "failures": [
+    {
+      "url": "https://www.coe.int/en/web/eurimages",
+      "source": "Eurimages",
+      "failure": "403/blocked",
+      "http_code": 403,
+      "detail": "HTTP 403"
+    },
+    {
+      "url": "https://www.kulturlx.lu/rainy-days-un-focus-sur-la-scene-musicale-contemporaine-luxembourgeoise/",
+      "source": "Kultur:LX – Arts Council Luxembourg",
+      "failure": "403/blocked",
+      "http_code": 403,
+      "detail": "HTTP 403"
+    },
+    {
+      "url": "https://www.kulturlx.lu/eurosonic-lance-la-saison-des-festivals-2027-avec-sheebaba-et-jambal-x-kenai-shogun/",
+      "source": "Kultur:LX – Arts Council Luxembourg",
+      "failure": "403/blocked",
+      "http_code": 403,
+      "detail": "HTTP 403"
+    },
+    {
+      "url": "https://www.kulturlx.lu/focus-spectacle-vivant-trois-jours-de-rencontres-de-decouvertes-et-de-nouvelles-perspectives/",
+      "source": "Kultur:LX – Arts Council Luxembourg",
+      "failure": "403/blocked",
+      "http_code": 403,
+      "detail": "HTTP 403"
+    },
+    {
+      "url": "https://www.kulturlx.lu/focus-photographie-regards-croises-sur-une-scene-en-mouvement/",
+      "source": "Kultur:LX – Arts Council Luxembourg",
+      "failure": "403/blocked",
+      "http_code": 403,
+      "detail": "HTTP 403"
+    },
+    {
+      "url": "https://www.kulturlx.lu/ana-anton-et-jules-pean-laureat-e-s-de-la-bourse-prototypage-2027/",
+      "source": "Kultur:LX – Arts Council Luxembourg",
+      "failure": "403/blocked",
+      "http_code": 403,
+      "detail": "HTTP 403"
+    },
+    {
+      "url": "https://www.kulturlx.lu/cucina-povera-catherine-lorent-et-trystero-laureat-e-s-2027-du-global-project-grant/",
+      "source": "Kultur:LX – Arts Council Luxembourg",
+      "failure": "403/blocked",
+      "http_code": 403,
+      "detail": "HTTP 403"
+    },
+    {
+      "url": "https://www.kulturlx.lu/le-jazz-luxembourgeois-a-lhonneur-a-strasbourg-avec-propulsion-jazz-live-2026/",
+      "source": "Kultur:LX – Arts Council Luxembourg",
+      "failure": "403/blocked",
+      "http_code": 403,
+      "detail": "HTTP 403"
+    },
+    {
+      "url": "https://www.kulturlx.lu/une-delegation-luxembourgeoise-au-marche-des-imaginaires-numeriques-chroniques-2026/",
+      "source": "Kultur:LX – Arts Council Luxembourg",
+      "failure": "403/blocked",
+      "http_code": 403,
+      "detail": "HTTP 403"
+    },
+    {
+      "url": "https://www.kulturlx.lu/brognon-rollin-laureat-du-prix-marcel-duchamp-2026/",
+      "source": "Kultur:LX – Arts Council Luxembourg",
+      "failure": "403/blocked",
+      "http_code": 403,
+      "detail": "HTTP 403"
+    }
+  ],
+  "extraction_errors": [],
+  "manual": [
+    {
+      "name": "Cove Park Awarded Residencies 2027–28",
+      "url": "https://covepark.org/awarded-residencies-2027-2028/",
+      "notes": "seed; outside SYNM countries (UK)"
+    },
+    {
+      "name": "e-flux announcements",
+      "url": "https://www.e-flux.com/announcements/",
+      "notes": "aggregator: mixed announcements (many exhibitions)"
+    },
+    {
+      "name": "Creative Europe – calls",
+      "url": "https://culture.ec.europa.eu/calls",
+      "notes": "EU programme"
+    },
+    {
+      "name": "EU Funding & Tenders portal",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/calls-for-proposals",
+      "notes": "EU portal; JavaScript application with a public search API"
+    },
+    {
+      "name": "fundsforNGOs – arts and culture",
+      "url": "https://www2.fundsforngos.org/category/arts-culture/",
+      "notes": "aggregator: grants (many outside Europe)"
+    },
+    {
+      "name": "Trans Europe Halles – news",
+      "url": "https://teh.net/news/",
+      "notes": "network: cultural centres"
+    },
+    {
+      "name": "ELIA – news",
+      "url": "https://elia-artschools.org/news",
+      "notes": "network: arts education"
+    },
+    {
+      "name": "Liveurope",
+      "url": "https://liveurope.eu/",
+      "notes": "music venues platform"
+    },
+    {
+      "name": "Nordic Culture Point",
+      "url": "https://www.nordicculturepoint.org/en/",
+      "notes": "Nordic-Baltic mobility"
+    },
+    {
+      "name": "Onassis Stegi – open calls",
+      "url": "https://www.onassis.org/open-calls",
+      "notes": "Greece"
+    },
+    {
+      "name": "Culture Ireland",
+      "url": "https://www.cultureireland.ie/",
+      "notes": "Ireland: international presentation"
+    },
+    {
+      "name": "Arts Council Malta – funds",
+      "url": "https://artscouncilmalta.gov.mt/funds/",
+      "notes": "Malta"
+    },
+    {
+      "name": "Danish Arts Foundation",
+      "url": "https://www.kunst.dk/english",
+      "notes": "Denmark"
+    },
+    {
+      "name": "Swedish Arts Grants Committee",
+      "url": "https://www.konstnarsnamnden.se/in-english/",
+      "notes": "Sweden"
+    },
+    {
+      "name": "Ukrainian Cultural Foundation",
+      "url": "https://ucf.in.ua/en",
+      "notes": "Ukraine"
+    },
+    {
+      "name": "Ukrainian Institute",
+      "url": "https://ui.org.ua/en/",
+      "notes": "Ukraine"
+    },
+    {
+      "name": "Italian Council",
+      "url": "https://www.italiancouncil.beniculturali.it/",
+      "notes": "Italy (Italian)"
+    },
+    {
+      "name": "Goethe-Institut – funding",
+      "url": "https://www.goethe.de/en/kul/foe.html",
+      "notes": "Germany"
+    },
+    {
+      "name": "Cyprus Deputy Ministry of Culture – announcements",
+      "url": "https://www.culture.gov.cy/",
+      "notes": "Cyprus (Greek)"
+    },
+    {
+      "name": "Music Export Poland",
+      "url": "https://musicexportpoland.pl/en/",
+      "notes": "music export office"
+    },
+    {
+      "name": "Anna Lindh Foundation",
+      "url": "https://www.annalindhfoundation.org/",
+      "notes": "Euro-Mediterranean"
+    }
+  ],
+  "finished": "2026-12-08T07:22:38+00:00",
+  "llm_calls": 120,
+  "input_tokens": 398085,
+  "output_tokens": 39119,
+  "estimated_cost_usd": 0.1279
+}
