@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-11",
+  "started": "2026-12-11T07:41:31+00:00",
+  "provider": "deepseek",
+  "sources": 85,
+  "pages_fetched": 106,
+  "new": 40,
+  "changed": 2,
+  "unchanged": 11,
+  "failures": [
+    {
+      "url": "https://www.coe.int/en/web/eurimages",
+      "source": "Eurimages",
+      "failure": "403/blocked",
+      "http_code": 403,
+      "detail": "HTTP 403"
+    },
+    {
+      "url": "https://www.accioncultural.es/en/residencias-2027",
+      "source": "Acción Cultural Española (AC/E)",
+      "failure": "404",
+      "http_code": 404,
+      "detail": "HTTP 404"
+    },
+    {
+      "url": "https://www.accioncultural.es/es/residencia-artistica-en-wiels-contemporary-art-centre-bruselas-2026",
+      "source": "Acción Cultural Española (AC/E)",
+      "failure": "JS-only",
+      "http_code": 200,
+      "detail": "page has almost no text without JavaScript"
+    }
+  ],
+  "extraction_errors": [],
+  "manual": [
+    {
+      "name": "Cove Park Awarded Residencies 2027–28",
+      "url": "https://covepark.org/awarded-residencies-2027-2028/",
+      "notes": "seed; outside SYNM countries (UK)"
+    },
+    {
+      "name": "e-flux announcements",
+      "url": "https://www.e-flux.com/announcements/",
+      "notes": "aggregator: mixed announcements (many exhibitions)"
+    },
+    {
+      "name": "Creative Europe – calls",
+      "url": "https://culture.ec.europa.eu/calls",
+      "notes": "EU programme"
+    },
+    {
+      "name": "EU Funding & Tenders portal",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/calls-for-proposals",
+      "notes": "EU portal; JavaScript application with a public search API"
+    },
+    {
+      "name": "fundsforNGOs – arts and culture",
+      "url": "https://www2.fundsforngos.org/category/arts-culture/",
+      "notes": "aggregator: grants (many outside Europe)"
+    },
+    {
+      "name": "Trans Europe Halles – news",
+      "url": "https://teh.net/news/",
+      "notes": "network: cultural centres"
+    },
+    {
+      "name": "ELIA – news",
+      "url": "https://elia-artschools.org/news",
+      "notes": "network: arts education"
+    },
+    {
+      "name": "Liveurope",
+      "url": "https://liveurope.eu/",
+      "notes": "music venues platform"
+    },
+    {
+      "name": "Nordic Culture Point",
+      "url": "https://www.nordicculturepoint.org/en/",
+      "notes": "Nordic-Baltic mobility"
+    },
+    {
+      "name": "Onassis Stegi – open calls",
+      "url": "https://www.onassis.org/open-calls",
+      "notes": "Greece"
+    },
+    {
+      "name": "Culture Ireland",
+      "url": "https://www.cultureireland.ie/",
+      "notes": "Ireland: international presentation"
+    },
+    {
+      "name": "Arts Council Malta – funds",
+      "url": "https://artscouncilmalta.gov.mt/funds/",
+      "notes": "Malta"
+    },
+    {
+      "name": "Danish Arts Foundation",
+      "url": "https://www.kunst.dk/english",
+      "notes": "Denmark"
+    },
+    {
+      "name": "Swedish Arts Grants Committee",
+      "url": "https://www.konstnarsnamnden.se/in-english/",
+      "notes": "Sweden"
+    },
+    {
+      "name": "Ukrainian Cultural Foundation",
+      "url": "https://ucf.in.ua/en",
+      "notes": "Ukraine"
+    },
+    {
+      "name": "Ukrainian Institute",
+      "url": "https://ui.org.ua/en/",
+      "notes": "Ukraine"
+    },
+    {
+      "name": "Italian Council",
+      "url": "https://www.italiancouncil.beniculturali.it/",
+      "notes": "Italy (Italian)"
+    },
+    {
+      "name": "Goethe-Institut – funding",
+      "url": "https://www.goethe.de/en/kul/foe.html",
+      "notes": "Germany"
+    },
+    {
+      "name": "Cyprus Deputy Ministry of Culture – announcements",
+      "url": "https://www.culture.gov.cy/",
+      "notes": "Cyprus (Greek)"
+    },
+    {
+      "name": "Music Export Poland",
+      "url": "https://musicexportpoland.pl/en/",
+      "notes": "music export office"
+    },
+    {
+      "name": "Anna Lindh Foundation",
+      "url": "https://www.annalindhfoundation.org/",
+      "notes": "Euro-Mediterranean"
+    }
+  ],
+  "finished": "2026-12-11T07:50:02+00:00",
+  "llm_calls": 42,
+  "input_tokens": 143862,
+  "output_tokens": 9513,
+  "estimated_cost_usd": 0.0443
+}
