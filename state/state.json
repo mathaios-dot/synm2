@@ -1194,14 +1194,14 @@
    {
     "activity_type": "Residency",
     "amount_eur": 4000,
-    "amount_note": "Fee of 2,000 EUR and production fee of 2,000 EUR, both subject to applicable taxes; accommodation and travel costs also covered. No application fee stated.",
+    "amount_note": "2,000 EUR fee for jurying and the curatorial proposal, plus 2,000 EUR for management and production costs of the exhibition (both subject to applicable taxes); accommodation and travel also covered. Amounts not stated in EUR are not included.",
     "apply_url": "",
     "change": "changed",
     "country": "Spain",
     "deadline": "2027-01-31",
     "first_seen": "2026-12-07",
-    "flags": "Geographic scope of proposals limited to Europe, the Mediterranean and North Africa; submission form link ('here') not resolvable from page; total value beyond the two EUR fees (accommodation/travel) not quantified",
-    "keywords": "Visual arts; Curatorial and cross-disciplinary work; Contemporary art; Research; Interdisciplinary art practices",
+    "flags": "Geographic scope limited to Europe, the Mediterranean and North Africa; no direct application link on page (submission form only on the organizer's website)",
+    "keywords": "Visual arts; Curatorial and cross-disciplinary work; Contemporary art; Research",
     "location": "Barcelona, Spain",
     "opens": "",
     "organizer": "Sant Andreu Contemporani, in collaboration with Fabra i Coats – Fàbrica de Creació de Barcelona",
@@ -1209,7 +1209,7 @@
     "published": "2026-11-18",
     "sector": "Visual Arts",
     "source": "SAC Curatorial Residency 2027",
-    "summary": "A residency in Barcelona for an international curator who will serve on the jury of the Miquel Casablancas Prize for Visual Arts in 2027 and then develop a curatorial exhibition project with selected Catalan artists, presented in the curator's home country or another international venue. The residency covers fees, production costs, accommodation and travel.",
+    "summary": "A residency for an international curator who will sit on the jury of the Miquel Casablancas Prize for the Visual Arts in 2027 and then develop a curatorial project with Catalan artists selected from prize applicants. The project is presented in the curator's country of residence or another international venue, with accommodation and travel covered.",
     "title": "SAC International Curatorial Residency Program 2027",
     "url": "https://callforcurators.com/call/sac-international-curatorial-residency-program-2027/",
     "who": "Self-employed",
@@ -2081,6 +2081,7 @@
   "https://neon.org.gr/en/exhibition/what-you-leave-behind-is-not-what-is-engraved/": [],
   "https://neon.org.gr/en/neon-city-project-2025-alexandros-tzannis-2/": [],
   "https://neon.org.gr/en/video/elina-kountouri-lamassu-of-nineveh-michael-rakowitz-ancient-cultures-2025-2/": [],
+  "https://neon.org.gr/en/video/what-you-leave-behind-is-not-what-is-engraved/": [],
   "https://neon.org.gr/wp-content/uploads/2025/04/PR-NEON-Gift-Gormley-3.4.25_EN-International-Press.pdf": [],
   "https://neon.org.gr/wp-content/uploads/2025/05/PR-YPPO_NEON-Acropolis-Rakowitz-12.5.25-ENG.pdf": [],
   "https://neon.org.gr/wp-content/uploads/2025/09/PR-YPPO_NEON-Acropolis-Rakowitz2_06.10.25-ENG.pdf": [],
@@ -2170,7 +2171,7 @@
     "amount_eur": 8000,
     "amount_note": "Eight working grants of 8,000 EUR each, starting May/June 2027; travel costs for artists' days reimbursed up to 350 EUR and accommodation fully covered if the artist attends at least 80% of the event; no application fee stated.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2027-03-30",
     "first_seen": "2026-12-12",
@@ -2405,7 +2406,7 @@
     "amount_eur": 5000,
     "amount_note": "Grant of 5,000 EUR per recipient; 100 awards; no application fee stated. Recipients choose how to use the funds.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2027-01-31",
     "first_seen": "2026-12-12",
@@ -3103,6 +3104,46 @@
     "why_money": "Project"
    }
   ],
+  "https://resartis.org/2017/09/20/introducing-new-res-artis-board-members/": [],
+  "https://resartis.org/2017/09/22/res-artis-meeting-copenhagen/": [],
+  "https://resartis.org/2017/09/26/communication-intern/": [
+   {
+    "activity_type": "Training",
+    "amount_eur": null,
+    "amount_note": "No fee, stipend or other money details are stated on the page.",
+    "apply_url": "",
+    "change": "new",
+    "country": "Netherlands",
+    "deadline": "",
+    "first_seen": "2026-12-13",
+    "flags": "No application link or deadline given; no details on duration, remuneration or how to apply; page appears to be from 2017; No deadline found",
+    "keywords": "Arts; Cultural Heritage; Visual arts; Education",
+    "location": "Amsterdam, Netherlands",
+    "opens": "",
+    "organizer": "Res Artis",
+    "phase": "",
+    "published": "",
+    "sector": "All CCS",
+    "source": "Res Artis – open calls",
+    "summary": "Res Artis offers a communication internship at its Amsterdam office for someone with social media experience and strong English. The intern supports social media, marketing, internal and external communication, international project development and research, plus routine administration.",
+    "title": "Communication Intern",
+    "url": "https://resartis.org/2017/09/26/communication-intern/",
+    "who": "Self-employed",
+    "why_money": "Skills development"
+   }
+  ],
+  "https://resartis.org/2017/10/01/registration-res-artis-meeting-lapland/": [],
+  "https://resartis.org/2017/10/13/res-artis-introduces-advertising/": [],
+  "https://resartis.org/2017/10/23/inaugural-meeting-european-networks-communication-group/": [],
+  "https://resartis.org/2017/10/26/strengthen-maintain-networks/": [],
+  "https://resartis.org/2017/11/27/cluster-coordinator/": [],
+  "https://resartis.org/2017/11/28/prepare-production/": [],
+  "https://resartis.org/2017/12/05/artists-risk-connection/": [],
+  "https://resartis.org/2017/12/18/become-member-res-artis/": [],
+  "https://resartis.org/2018/02/02/extended-early-bird-registrations/": [],
+  "https://resartis.org/2018/02/02/zoom-residencies-australia-abroad/": [],
+  "https://resartis.org/2018/02/13/international-video-exhibition-residence/": [],
+  "https://resartis.org/2018/03/20/southeast-asian-art-residencies-meeting/": [],
   "https://resartis.org/2018/07/12/european-networks-communication-group/": [],
   "https://resartis.org/2018/07/27/creative-encounters-reimagining-residencies/": [],
   "https://resartis.org/2018/08/01/artist-residencies-catalonia/": [],
@@ -3115,7 +3156,7 @@
     "amount_eur": null,
     "amount_note": "No fee, stipend or cost information is given on the page; only that the programme provides visa help and help finding accommodation.",
     "apply_url": "mailto:info@estudio-nomada.com",
-    "change": "new",
+    "change": "unchanged",
     "country": "Spain",
     "deadline": "",
     "first_seen": "2026-12-12",
@@ -3145,7 +3186,7 @@
     "amount_eur": null,
     "amount_note": "Only an early-bird discount is mentioned; no registration fee, discount value or covered costs are stated on the page.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2018-11-30",
     "first_seen": "2026-12-12",
@@ -3172,7 +3213,7 @@
     "amount_eur": null,
     "amount_note": "No funding, fee or budget information is given; the page only asks interested hosts to submit a meeting proposal.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "",
     "first_seen": "2026-12-12",
@@ -3938,7 +3979,7 @@
     "amount_eur": null,
     "amount_note": "No fees, stipends, costs or application fees stated on the page.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "Portugal",
     "deadline": "",
     "first_seen": "2026-12-12",
@@ -3964,7 +4005,7 @@
     "amount_eur": null,
     "amount_note": "Application fee: FREE. No prize or reward amount stated.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-15",
     "first_seen": "2026-12-12",
@@ -3988,7 +4029,7 @@
     "amount_eur": null,
     "amount_note": "Fees: Yes (amount not stated). No reward or cost details given.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-15",
     "first_seen": "2026-12-12",
@@ -4012,7 +4053,7 @@
     "amount_eur": null,
     "amount_note": "Application fee: FREE. Fellowship stipend not stated.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-15",
     "first_seen": "2026-12-12",
@@ -4036,7 +4077,7 @@
     "amount_eur": null,
     "amount_note": "Application fee: FREE. No prize or exhibition costs stated.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-15",
     "first_seen": "2026-12-12",
@@ -4060,7 +4101,7 @@
     "amount_eur": null,
     "amount_note": "Application fee: FREE. No award amounts stated.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-15",
     "first_seen": "2026-12-12",
@@ -4084,7 +4125,7 @@
     "amount_eur": null,
     "amount_note": "Application fee: FREE. No fee or compensation details stated.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-15",
     "first_seen": "2026-12-12",
@@ -4108,7 +4149,7 @@
     "amount_eur": null,
     "amount_note": "Fees: Yes (amount not stated). No prize amount given.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-15",
     "first_seen": "2026-12-12",
@@ -4132,7 +4173,7 @@
     "amount_eur": null,
     "amount_note": "Application fee: FREE. No payment or royalties stated.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-16",
     "first_seen": "2026-12-12",
@@ -4156,7 +4197,7 @@
     "amount_eur": null,
     "amount_note": "Fees: FREE. Prize amounts not stated.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-16",
     "first_seen": "2026-12-12",
@@ -4180,7 +4221,7 @@
     "amount_eur": null,
     "amount_note": "Fees: Yes (amount not stated). No prize or exhibition terms given.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-16",
     "first_seen": "2026-12-12",
@@ -4206,7 +4247,7 @@
     "amount_eur": null,
     "amount_note": "Entry is free; no prize or reward amount is stated",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "",
     "first_seen": "2026-12-12",
@@ -4230,7 +4271,7 @@
     "amount_eur": null,
     "amount_note": "Entry is free; no prize or reward amount is stated",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "",
     "first_seen": "2026-12-12",
@@ -4254,7 +4295,7 @@
     "amount_eur": null,
     "amount_note": "An entry fee is charged but the amount is not stated; no prize amount is listed",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "",
     "first_seen": "2026-12-12",
@@ -4278,7 +4319,7 @@
     "amount_eur": null,
     "amount_note": "An entry fee is charged but the amount is not stated; no prize amount is listed",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "",
     "first_seen": "2026-12-12",
@@ -4302,7 +4343,7 @@
     "amount_eur": null,
     "amount_note": "An entry fee is charged but the amount is not stated; no prize amount is listed",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "",
     "first_seen": "2026-12-12",
@@ -4326,7 +4367,7 @@
     "amount_eur": null,
     "amount_note": "Entry is free; no prize or reward amount is stated",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-31",
     "first_seen": "2026-12-12",
@@ -4350,7 +4391,7 @@
     "amount_eur": null,
     "amount_note": "An entry fee is charged but the amount is not stated; no prize amount is listed",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-31",
     "first_seen": "2026-12-12",
@@ -4374,7 +4415,7 @@
     "amount_eur": null,
     "amount_note": "Entry is free; no prize or reward amount is stated",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-31",
     "first_seen": "2026-12-12",
@@ -4398,7 +4439,7 @@
     "amount_eur": null,
     "amount_note": "An entry fee is charged but the amount is not stated; no prize amount is listed",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-31",
     "first_seen": "2026-12-12",
@@ -4422,7 +4463,7 @@
     "amount_eur": null,
     "amount_note": "Entry is free; no prize or reward amount is stated",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2027-01-01",
     "first_seen": "2026-12-12",
@@ -4454,7 +4495,7 @@
     "amount_eur": null,
     "amount_note": "Application fee: FREE. Reward amount not stated.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "",
     "first_seen": "2026-12-12",
@@ -4478,7 +4519,7 @@
     "amount_eur": null,
     "amount_note": "Application fee: FREE. Prize/reward amount not stated.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "",
     "first_seen": "2026-12-12",
@@ -4502,7 +4543,7 @@
     "amount_eur": null,
     "amount_note": "Application fee: FREE. Reward or screening fee not stated.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "",
     "first_seen": "2026-12-12",
@@ -4526,7 +4567,7 @@
     "amount_eur": null,
     "amount_note": "Application fee: FREE. Performer fee or conditions not stated.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "",
     "first_seen": "2026-12-12",
@@ -4550,7 +4591,7 @@
     "amount_eur": null,
     "amount_note": "Application fee: FREE. Publication terms and any payment not stated.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "",
     "first_seen": "2026-12-12",
@@ -4574,7 +4615,7 @@
     "amount_eur": null,
     "amount_note": "Application fee: FREE. Artist commission or budget not stated.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "",
     "first_seen": "2026-12-12",
@@ -4598,7 +4639,7 @@
     "amount_eur": null,
     "amount_note": "Application fee: Yes, amount not stated. Reward not stated.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "",
     "first_seen": "2026-12-12",
@@ -4622,7 +4663,7 @@
     "amount_eur": null,
     "amount_note": "Application fee: FREE. Artist budget or honorarium not stated.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "",
     "first_seen": "2026-12-12",
@@ -4646,7 +4687,7 @@
     "amount_eur": null,
     "amount_note": "Application fee: FREE. Project budget or honorarium not stated.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "",
     "first_seen": "2026-12-12",
@@ -4670,7 +4711,7 @@
     "amount_eur": null,
     "amount_note": "Application fee: FREE. Publication terms, production costs and any payment not stated.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "",
     "first_seen": "2026-12-12",
@@ -7197,7 +7238,7 @@
     "amount_eur": null,
     "amount_note": "No application fee stated; no reward or funding amount given on this page.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "France",
     "deadline": "2026-12-13",
     "first_seen": "2026-12-12",
@@ -7221,7 +7262,7 @@
     "amount_eur": null,
     "amount_note": "No application fee stated; commission budget not given on this page.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-13",
     "first_seen": "2026-12-12",
@@ -7245,7 +7286,7 @@
     "amount_eur": null,
     "amount_note": "No application fee stated; prize amount not given on this page.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-13",
     "first_seen": "2026-12-12",
@@ -7269,7 +7310,7 @@
     "amount_eur": null,
     "amount_note": "No application fee stated; residency funding or stipend not given on this page.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-13",
     "first_seen": "2026-12-12",
@@ -7293,7 +7334,7 @@
     "amount_eur": null,
     "amount_note": "No application fee stated; any reward or fee not given on this page.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-15",
     "first_seen": "2026-12-12",
@@ -7317,7 +7358,7 @@
     "amount_eur": null,
     "amount_note": "No application fee stated; exhibition support not given on this page.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-15",
     "first_seen": "2026-12-12",
@@ -7341,7 +7382,7 @@
     "amount_eur": null,
     "amount_note": "No application fee stated; grant amount not given on this page.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-15",
     "first_seen": "2026-12-12",
@@ -7365,7 +7406,7 @@
     "amount_eur": null,
     "amount_note": "No application fee stated; fellowship funding not given on this page.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-15",
     "first_seen": "2026-12-12",
@@ -7389,7 +7430,7 @@
     "amount_eur": null,
     "amount_note": "No application fee stated; salary not given on this page.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-15",
     "first_seen": "2026-12-12",
@@ -7413,7 +7454,7 @@
     "amount_eur": null,
     "amount_note": "No application fee stated; funding amount not given on this page.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "Germany",
     "deadline": "2026-12-15",
     "first_seen": "2026-12-12",
@@ -7439,7 +7480,7 @@
     "amount_eur": null,
     "amount_note": "Application is free (no fee); the exhibition is offered with no funding, stipend or production budget stated.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-14",
     "first_seen": "2026-12-12",
@@ -7517,7 +7558,7 @@
     "amount_eur": null,
     "amount_note": "Workshop fee is required ('Fees: Yes'); marble and use of carving tools are included in the fee; accommodation at Casa Principal is part of the residency. The fee amount, currency and what else it covers are not stated on the page.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "Portugal",
     "deadline": "2026-12-15",
     "first_seen": "2026-12-12",
@@ -7699,7 +7740,7 @@
     "amount_eur": null,
     "amount_note": "$6,000 grant (USD); no application fee (FREE). Page notes a $10,000 grant funding cap in prior years, which is not the stated award amount.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-15",
     "first_seen": "2026-12-12",
@@ -7725,7 +7766,7 @@
     "amount_eur": null,
     "amount_note": "CAD 8,500 honorarium plus CAD 500 materials allowance; studio space, bi-weekly stipend and mentorship also provided; no application fee stated ('Fees: FREE'). Currency is CAD, not EUR.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-13",
     "first_seen": "2026-12-12",
@@ -7953,6 +7994,32 @@
     "why_money": "Project; Skills development"
    }
   ],
+  "https://www.artconnect.com/opportunity/WgYyz90DbGQDk3sWvE-j6": [
+   {
+    "activity_type": "Fair/ Exhibition/ Festival",
+    "amount_eur": null,
+    "amount_note": "No submission fee (application is free). No fee, stipend, production budget or coverage of shipping/travel is stated; any participation costs are unmentioned.",
+    "apply_url": "",
+    "change": "new",
+    "country": "France",
+    "deadline": "2026-12-27",
+    "first_seen": "2026-12-13",
+    "flags": "No direct application link in page text; coverage of shipping, travel and other participation costs unstated; eligibility and selection terms otherwise limited to \"all nationalities\"",
+    "keywords": "Visual arts; Photography; Contemporary art; Interdisciplinary art practices",
+    "location": "Paris",
+    "opens": "",
+    "organizer": "Visual Art Group",
+    "phase": "",
+    "published": "",
+    "sector": "Visual Arts",
+    "source": "ArtConnect – opportunities",
+    "summary": "An open call for an international group exhibition in a Paris gallery, curated by Anna Gvozdeva, seeking artists, photographers and visual creators across all media and styles. Selected participants exhibit in the gallery, appear on the organizer's website and social channels, receive professional exhibition photographs, and may be considered for future projects.",
+    "title": "Exhibition in Paris, France",
+    "url": "https://www.artconnect.com/opportunity/WgYyz90DbGQDk3sWvE-j6",
+    "who": "Self-employed",
+    "why_money": "Project"
+   }
+  ],
   "https://www.artconnect.com/opportunity/X5B9Tv8-d2HbxhNxT_X0C": [
    {
     "activity_type": "Fair/ Exhibition/ Festival",
@@ -8063,7 +8130,7 @@
     "amount_eur": 1000,
     "amount_note": "1st prize €1,000 cash plus solo exhibition, Artsy profile and international promotion; 2nd prize €700; 3rd prize €500; Audience Award €300; entry fee applies (stated as 'Fees: Yes'), extra artwork uploads €9",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "Germany",
     "deadline": "2026-12-30",
     "first_seen": "2026-12-12",
@@ -8115,7 +8182,7 @@
     "amount_eur": null,
     "amount_note": "No amount, fee or budget stated; submission is free (\"FREE\"). Selected imagery is paid for via a mutually agreed commercial licensing agreement, terms negotiated individually; photographers retain copyright.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-14",
     "first_seen": "2026-12-12",
@@ -8193,7 +8260,7 @@
     "amount_eur": null,
     "amount_note": "No fee, stipend or production budget stated; a voluntary €10 donation is suggested at application.",
     "apply_url": "https://www.artconnect.com/opportunity/hnACA3fLj4rdzWYno21_V",
-    "change": "new",
+    "change": "unchanged",
     "country": "All Countries",
     "deadline": "2026-12-14",
     "first_seen": "2026-12-12",
@@ -8401,7 +8468,7 @@
     "amount_eur": null,
     "amount_note": "No fee or stipend stated; the programme covers travel, per diems and accommodation for the kick-off event, the Circostrada General Meeting and/or FRESH events, plus 1 on-site and 2 online workshops.",
     "apply_url": "",
-    "change": "changed",
+    "change": "unchanged",
     "country": "All Countries",
     "deadline": "2027-01-05",
     "first_seen": "2026-12-07",
@@ -10147,7 +10214,8 @@
    "https://neon.org.gr/wp-content/uploads/2025/09/PR-YPPO_NEON-Acropolis-Rakowitz2_06.10.25-ENG.pdf",
    "https://neon.org.gr/wp-content/uploads/2025/05/PR-YPPO_NEON-Acropolis-Rakowitz-12.5.25-ENG.pdf",
    "https://neon.org.gr/en/event/opening-allspice-michael-rakowitz-ancient-cultures-2/",
-   "https://neon.org.gr/wp-content/uploads/2025/04/PR-NEON-Gift-Gormley-3.4.25_EN-International-Press.pdf"
+   "https://neon.org.gr/wp-content/uploads/2025/04/PR-NEON-Gift-Gormley-3.4.25_EN-International-Press.pdf",
+   "https://neon.org.gr/en/video/what-you-leave-behind-is-not-what-is-engraved/"
   ],
   "https://on-the-move.org/news": [
    "https://on-the-move.org/news/transforming-trash-2027-artist-residence-usa",
@@ -10269,7 +10337,22 @@
    "https://resartis.org/2018/08/23/1-culture-manifesto/",
    "https://resartis.org/2018/08/01/artist-residencies-catalonia/",
    "https://resartis.org/2018/07/27/creative-encounters-reimagining-residencies/",
-   "https://resartis.org/2018/07/12/european-networks-communication-group/"
+   "https://resartis.org/2018/07/12/european-networks-communication-group/",
+   "https://resartis.org/2018/03/20/southeast-asian-art-residencies-meeting/",
+   "https://resartis.org/2018/02/13/international-video-exhibition-residence/",
+   "https://resartis.org/2018/02/02/zoom-residencies-australia-abroad/",
+   "https://resartis.org/2018/02/02/extended-early-bird-registrations/",
+   "https://resartis.org/2017/12/18/become-member-res-artis/",
+   "https://resartis.org/2017/12/05/artists-risk-connection/",
+   "https://resartis.org/2017/11/28/prepare-production/",
+   "https://resartis.org/2017/11/27/cluster-coordinator/",
+   "https://resartis.org/2017/10/26/strengthen-maintain-networks/",
+   "https://resartis.org/2017/10/23/inaugural-meeting-european-networks-communication-group/",
+   "https://resartis.org/2017/10/13/res-artis-introduces-advertising/",
+   "https://resartis.org/2017/10/01/registration-res-artis-meeting-lapland/",
+   "https://resartis.org/2017/09/26/communication-intern/",
+   "https://resartis.org/2017/09/22/res-artis-meeting-copenhagen/",
+   "https://resartis.org/2017/09/20/introducing-new-res-artis-board-members/"
   ],
   "https://starts.eu/": [
    "http://starts.eu/frontpage-carousel/incubation-in-practice-e-book-collection/",
@@ -10412,7 +10495,8 @@
    "https://www.artconnect.com/opportunities/art-competitions",
    "https://www.artconnect.com/opportunities/fellowships",
    "https://www.artconnect.com/opportunities/fully-funded",
-   "https://www.artconnect.com/opportunities/without-fees"
+   "https://www.artconnect.com/opportunities/without-fees",
+   "https://www.artconnect.com/opportunity/WgYyz90DbGQDk3sWvE-j6"
   ],
   "https://www.artscouncil.ie/funding/": [
    "https://artscouncil.ie/funding-opportunities/artist-in-the-community-scheme-round-1/",
@@ -10758,7 +10842,7 @@
    "first_seen": "2026-12-07T12:24:55+00:00",
    "hash": "85954d002469b1a7915c",
    "last_changed": "2026-12-07T12:24:55+00:00",
-   "last_checked": "2026-12-12T07:24:56+00:00"
+   "last_checked": "2026-12-13T07:52:29+00:00"
   },
   "https://callforcurators.com/a-brief-history-of-curating-new-media-art/": {
    "first_seen": "2026-12-08T07:12:09+00:00",
@@ -10786,9 +10870,9 @@
   },
   "https://callforcurators.com/call/sac-international-curatorial-residency-program-2027/": {
    "first_seen": "2026-12-07T12:25:01+00:00",
-   "hash": "1d4f81c82cb798f5b7cc",
-   "last_changed": "2026-12-12T07:25:00+00:00",
-   "last_checked": "2026-12-12T07:25:00+00:00"
+   "hash": "d7bd902d41639ad45d88",
+   "last_changed": "2026-12-13T07:52:33+00:00",
+   "last_checked": "2026-12-13T07:52:33+00:00"
   },
   "https://callforcurators.com/casco-art-institute-working-for-the-commons/": {
    "first_seen": "2026-12-07T12:27:12+00:00",
@@ -10938,7 +11022,7 @@
    "first_seen": "2026-12-07T12:26:00+00:00",
    "hash": "799962bcdffd7875ab49",
    "last_changed": "2026-12-07T12:26:00+00:00",
-   "last_checked": "2026-12-12T07:25:44+00:00"
+   "last_checked": "2026-12-13T07:53:15+00:00"
   },
   "https://creativesunite.eu/article/creative-ecosystems-in-motion": {
    "first_seen": "2026-12-07T12:33:08+00:00",
@@ -11064,7 +11148,7 @@
    "first_seen": "2026-12-07T12:32:34+00:00",
    "hash": "b427c59829645a0d9892",
    "last_changed": "2026-12-09T07:44:31+00:00",
-   "last_checked": "2026-12-12T07:28:51+00:00"
+   "last_checked": "2026-12-13T07:55:43+00:00"
   },
   "https://cultureactioneurope.org/news/200-cultural-organisations-oppose-proposed-cuts-to-creative-europe/": {
    "first_seen": "2026-12-07T12:35:15+00:00",
@@ -11196,7 +11280,7 @@
    "first_seen": "2026-12-07T12:26:07+00:00",
    "hash": "fe12443dd989ef290641",
    "last_changed": "2026-12-07T12:26:07+00:00",
-   "last_checked": "2026-12-12T07:25:50+00:00"
+   "last_checked": "2026-12-13T07:53:21+00:00"
   },
   "https://eit-culture-creativity.eu/your-opportunities/calls-funding/seasonal-schools-creative-entrepreneurship": {
    "first_seen": "2026-12-07T12:32:41+00:00",
@@ -11442,7 +11526,7 @@
    "first_seen": "2026-12-07T12:25:08+00:00",
    "hash": "5e08d2ae03b036cc1cad",
    "last_changed": "2026-12-10T07:50:35+00:00",
-   "last_checked": "2026-12-12T07:25:07+00:00"
+   "last_checked": "2026-12-13T07:52:40+00:00"
   },
   "https://musicfinland.fi/en/news/finnish-acts-at-wtf-viva-sounds-26": {
    "first_seen": "2026-12-09T07:54:46+00:00",
@@ -11491,6 +11575,12 @@
    "hash": "64d823619f81fad7da6b",
    "last_changed": "2026-12-08T07:16:54+00:00",
    "last_checked": "2026-12-08T07:16:54+00:00"
+  },
+  "https://neon.org.gr/en/video/what-you-leave-behind-is-not-what-is-engraved/": {
+   "first_seen": "2026-12-13T07:57:21+00:00",
+   "hash": "78287574f00ff508d617",
+   "last_changed": "2026-12-13T07:57:21+00:00",
+   "last_checked": "2026-12-13T07:57:21+00:00"
   },
   "https://neon.org.gr/wp-content/uploads/2025/04/PR-NEON-Gift-Gormley-3.4.25_EN-International-Press.pdf": {
    "first_seen": "2026-12-08T07:17:12+00:00",
@@ -11833,6 +11923,96 @@
    "hash": "07948c2d29b73a272f71",
    "last_changed": "2026-12-08T07:16:23+00:00",
    "last_checked": "2026-12-08T07:16:23+00:00"
+  },
+  "https://resartis.org/2017/09/20/introducing-new-res-artis-board-members/": {
+   "first_seen": "2026-12-13T07:54:36+00:00",
+   "hash": "c8aa1dba521c0885f53e",
+   "last_changed": "2026-12-13T07:54:36+00:00",
+   "last_checked": "2026-12-13T07:54:36+00:00"
+  },
+  "https://resartis.org/2017/09/22/res-artis-meeting-copenhagen/": {
+   "first_seen": "2026-12-13T07:54:32+00:00",
+   "hash": "57db7c79b604313a4ee1",
+   "last_changed": "2026-12-13T07:54:32+00:00",
+   "last_checked": "2026-12-13T07:54:32+00:00"
+  },
+  "https://resartis.org/2017/09/26/communication-intern/": {
+   "first_seen": "2026-12-13T07:54:28+00:00",
+   "hash": "a5f6073491d71f9a46f9",
+   "last_changed": "2026-12-13T07:54:28+00:00",
+   "last_checked": "2026-12-13T07:54:28+00:00"
+  },
+  "https://resartis.org/2017/10/01/registration-res-artis-meeting-lapland/": {
+   "first_seen": "2026-12-13T07:54:24+00:00",
+   "hash": "25773508f6856739f839",
+   "last_changed": "2026-12-13T07:54:24+00:00",
+   "last_checked": "2026-12-13T07:54:24+00:00"
+  },
+  "https://resartis.org/2017/10/13/res-artis-introduces-advertising/": {
+   "first_seen": "2026-12-13T07:54:20+00:00",
+   "hash": "f370f6d931c898668805",
+   "last_changed": "2026-12-13T07:54:20+00:00",
+   "last_checked": "2026-12-13T07:54:20+00:00"
+  },
+  "https://resartis.org/2017/10/23/inaugural-meeting-european-networks-communication-group/": {
+   "first_seen": "2026-12-13T07:54:16+00:00",
+   "hash": "85bcf87844587d336ff9",
+   "last_changed": "2026-12-13T07:54:16+00:00",
+   "last_checked": "2026-12-13T07:54:16+00:00"
+  },
+  "https://resartis.org/2017/10/26/strengthen-maintain-networks/": {
+   "first_seen": "2026-12-13T07:54:12+00:00",
+   "hash": "f3dc077344ea10319adf",
+   "last_changed": "2026-12-13T07:54:12+00:00",
+   "last_checked": "2026-12-13T07:54:12+00:00"
+  },
+  "https://resartis.org/2017/11/27/cluster-coordinator/": {
+   "first_seen": "2026-12-13T07:54:08+00:00",
+   "hash": "06422cd73b999147bcfe",
+   "last_changed": "2026-12-13T07:54:08+00:00",
+   "last_checked": "2026-12-13T07:54:08+00:00"
+  },
+  "https://resartis.org/2017/11/28/prepare-production/": {
+   "first_seen": "2026-12-13T07:54:04+00:00",
+   "hash": "a25e3ec60d6b6b0f916e",
+   "last_changed": "2026-12-13T07:54:04+00:00",
+   "last_checked": "2026-12-13T07:54:04+00:00"
+  },
+  "https://resartis.org/2017/12/05/artists-risk-connection/": {
+   "first_seen": "2026-12-13T07:54:00+00:00",
+   "hash": "9b64e1970624316cf19d",
+   "last_changed": "2026-12-13T07:54:00+00:00",
+   "last_checked": "2026-12-13T07:54:00+00:00"
+  },
+  "https://resartis.org/2017/12/18/become-member-res-artis/": {
+   "first_seen": "2026-12-13T07:53:56+00:00",
+   "hash": "5e3ec531eb123811a7ea",
+   "last_changed": "2026-12-13T07:53:56+00:00",
+   "last_checked": "2026-12-13T07:53:56+00:00"
+  },
+  "https://resartis.org/2018/02/02/extended-early-bird-registrations/": {
+   "first_seen": "2026-12-13T07:53:52+00:00",
+   "hash": "36e6e824cc53f7d749a0",
+   "last_changed": "2026-12-13T07:53:52+00:00",
+   "last_checked": "2026-12-13T07:53:52+00:00"
+  },
+  "https://resartis.org/2018/02/02/zoom-residencies-australia-abroad/": {
+   "first_seen": "2026-12-13T07:53:48+00:00",
+   "hash": "70dce4c9b9efefc86580",
+   "last_changed": "2026-12-13T07:53:48+00:00",
+   "last_checked": "2026-12-13T07:53:48+00:00"
+  },
+  "https://resartis.org/2018/02/13/international-video-exhibition-residence/": {
+   "first_seen": "2026-12-13T07:53:44+00:00",
+   "hash": "8d1b94d759b1fbdb74a4",
+   "last_changed": "2026-12-13T07:53:44+00:00",
+   "last_checked": "2026-12-13T07:53:44+00:00"
+  },
+  "https://resartis.org/2018/03/20/southeast-asian-art-residencies-meeting/": {
+   "first_seen": "2026-12-13T07:53:40+00:00",
+   "hash": "f42184b69e37a1ed27e6",
+   "last_changed": "2026-12-13T07:53:40+00:00",
+   "last_checked": "2026-12-13T07:53:40+00:00"
   },
   "https://resartis.org/2018/07/12/european-networks-communication-group/": {
    "first_seen": "2026-12-12T07:27:15+00:00",
@@ -12198,19 +12378,19 @@
    "first_seen": "2026-12-07T12:25:50+00:00",
    "hash": "9c3e80a58d9f061f6007",
    "last_changed": "2026-12-07T12:25:50+00:00",
-   "last_checked": "2026-12-12T07:25:38+00:00"
+   "last_checked": "2026-12-13T07:53:09+00:00"
   },
   "https://sado-art.com/en/news/4499/": {
    "first_seen": "2026-12-07T12:25:30+00:00",
    "hash": "201992e43e724cb9f6ad",
    "last_changed": "2026-12-07T12:25:30+00:00",
-   "last_checked": "2026-12-12T07:25:23+00:00"
+   "last_checked": "2026-12-13T07:52:54+00:00"
   },
   "https://sharpe.sk/artist-application/": {
    "first_seen": "2026-12-07T12:24:49+00:00",
    "hash": "e3dfd803da60f47207b7",
    "last_changed": "2026-12-11T07:41:36+00:00",
-   "last_checked": "2026-12-12T07:24:51+00:00"
+   "last_checked": "2026-12-13T07:52:24+00:00"
   },
   "https://traduki.eu/beschlussfassung-november-2026/": {
    "first_seen": "2026-12-09T07:56:07+00:00",
@@ -12908,6 +13088,12 @@
    "last_changed": "2026-12-08T07:12:39+00:00",
    "last_checked": "2026-12-08T07:12:39+00:00"
   },
+  "https://www.artconnect.com/opportunity/WgYyz90DbGQDk3sWvE-j6": {
+   "first_seen": "2026-12-13T07:55:36+00:00",
+   "hash": "0b87e9e3752ad9d86c9d",
+   "last_changed": "2026-12-13T07:55:36+00:00",
+   "last_checked": "2026-12-13T07:55:36+00:00"
+  },
   "https://www.artconnect.com/opportunity/X5B9Tv8-d2HbxhNxT_X0C": {
    "first_seen": "2026-12-09T07:43:44+00:00",
    "hash": "09457bd77290d183ac7e",
@@ -13014,7 +13200,7 @@
    "first_seen": "2026-12-07T12:25:22+00:00",
    "hash": "80cc06a3956a0d64a655",
    "last_changed": "2026-12-12T07:25:16+00:00",
-   "last_checked": "2026-12-12T07:25:16+00:00"
+   "last_checked": "2026-12-13T07:52:49+00:00"
   },
   "https://www.circostrada.org/en/funders-and-partners": {
    "first_seen": "2026-12-07T12:33:49+00:00",
@@ -13086,7 +13272,7 @@
    "first_seen": "2026-12-07T12:25:37+00:00",
    "hash": "a71a26eb969b98af6a79",
    "last_changed": "2026-12-07T12:25:37+00:00",
-   "last_checked": "2026-12-12T07:25:28+00:00"
+   "last_checked": "2026-12-13T07:52:59+00:00"
   },
   "https://www.dgartes.gov.pt/en/noticia/10529": {
    "first_seen": "2026-12-09T07:54:25+00:00",
@@ -13098,7 +13284,7 @@
    "first_seen": "2026-12-07T12:25:15+00:00",
    "hash": "4aedab8cf59fd8167c13",
    "last_changed": "2026-12-07T12:25:15+00:00",
-   "last_checked": "2026-12-12T07:25:11+00:00"
+   "last_checked": "2026-12-13T07:52:44+00:00"
   },
   "https://www.egdf.eu/2024-european-video-games-industry-insight-report/": {
    "first_seen": "2026-12-10T08:01:50+00:00",
@@ -13644,7 +13830,7 @@
    "first_seen": "2026-12-07T12:25:43+00:00",
    "hash": "bc5b5e9543f3b7615784",
    "last_changed": "2026-12-09T07:41:37+00:00",
-   "last_checked": "2026-12-12T07:25:33+00:00"
+   "last_checked": "2026-12-13T07:53:04+00:00"
   },
   "https://www.ne-mo.org/news-events/article/creative-europe-funding-restored-for-2027-following-nemo-backed-advocacy-effort/": {
    "first_seen": "2026-12-07T12:35:28+00:00",
