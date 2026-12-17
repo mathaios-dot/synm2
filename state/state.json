@@ -60,6 +60,7 @@
    }
   ],
   "http://starts.eu/opportunities/starts-aqua-motion-calendar-of-activities-events/": [],
+  "https://ars.electronica.art/en/christmas-opening-hours/": [],
   "https://ars.electronica.art/en/das-feld-ars-electronica-futurelab-creates-a-memorial/": [],
   "https://ars.electronica.art/en/hello-worlds-2/": [],
   "https://ars.electronica.art/en/hello-worlds-4/": [],
@@ -1227,28 +1228,28 @@
   "https://callforcurators.com/beyond-the-box-diverging-curatorial-practices/": [],
   "https://callforcurators.com/call/sac-international-curatorial-residency-program-2027/": [
    {
-    "activity_type": "Residency; Funding scheme",
+    "activity_type": "Residency",
     "amount_eur": 4000,
-    "amount_note": "2,000 EUR fee/fee for jurying and curatorial proposal plus 2,000 EUR production fee for exhibition management and production, both subject to applicable taxes; accommodation and travel also covered. No application fee mentioned.",
+    "amount_note": "€2,000 fee for jurying the prize and the curatorial proposal (subject to applicable taxes), plus €2,000 for management and production costs of the exhibition (subject to applicable taxes); accommodation and travel are also covered. No application fee stated. Total in EUR per applicant is at least €4,000 plus accommodation and travel.",
     "apply_url": "",
     "change": "changed",
     "country": "Spain",
     "deadline": "2027-01-31",
     "first_seen": "2026-12-07",
-    "flags": "Proposals geographically limited to Europe, the Mediterranean and North Africa; application form link not directly visible on page",
-    "keywords": "Curatorial and cross-disciplinary work; Visual arts; Contemporary art; Research; Interdisciplinary art practices",
-    "location": "Barcelona",
+    "flags": "Geographic scope limited to Europe, the Mediterranean and North Africa; apply link not directly given (form on organizer website); published date taken from page's listing date",
+    "keywords": "Visual arts; Curatorial and cross-disciplinary work; Contemporary art; Research",
+    "location": "Barcelona, Spain",
     "opens": "",
     "organizer": "Sant Andreu Contemporani, in collaboration with Fabra i Coats – Fàbrica de Creació de Barcelona",
     "phase": "",
     "published": "2026-11-18",
     "sector": "Visual Arts",
     "source": "SAC Curatorial Residency 2027",
-    "summary": "Residency for an international curator who will sit on the 2027 Miquel Casablancas Prize for the Visual Arts jury and later develop a curatorial exhibition project with selected Catalan artists, shown in the curator's country of residence or another international venue. The residency covers jurying and curatorial proposal expenses, exhibition management and production costs, accommodation and travel.",
+    "summary": "A residency in Barcelona for an international curator who will serve on the jury of the Miquel Casablancas Prize for the Visual Arts in 2027 and later develop a curatorial project with selected Catalan artists, presented in the curator's country of residence or another international venue. The residency covers jury and proposal fees, exhibition production costs, accommodation and travel.",
     "title": "SAC International Curatorial Residency Program 2027",
     "url": "https://callforcurators.com/call/sac-international-curatorial-residency-program-2027/",
     "who": "Self-employed",
-    "why_money": "Project; Mobility"
+    "why_money": "Project"
    }
   ],
   "https://callforcurators.com/casco-art-institute-working-for-the-commons/": [],
@@ -1866,7 +1867,7 @@
     "amount_eur": null,
     "amount_note": "No funding amount, fee or budget information is stated on the page.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "",
     "first_seen": "2026-12-16",
@@ -2261,7 +2262,7 @@
     "amount_eur": null,
     "amount_note": "Winner receives 10,000 CHF; each of the four other finalists receives 1,000 CHF. All five receive production and curatorial support plus travel and accommodation assistance to Geneva. Applications are free of charge. Amounts are in CHF, not EUR; no EUR equivalence stated.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-20",
     "first_seen": "2026-12-16",
@@ -2418,7 +2419,7 @@
     "amount_eur": null,
     "amount_note": "Each residency has its own financial support structure; all provide accommodation, travel costs, per diems and production support. No amounts stated.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "Bulgaria; Poland",
     "deadline": "2027-01-31",
     "first_seen": "2026-12-16",
@@ -2522,7 +2523,7 @@
     "amount_eur": 60000,
     "amount_note": "Individual grants of 30,000 EUR, 45,000 EUR or 60,000 EUR; overall indicative budget of 1.2 million EUR. Selected beneficiaries also receive up to 10 hours of free tailored expert mentoring and join knowledge-exchange activities. No application fee mentioned.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2027-02-15",
     "first_seen": "2026-12-16",
@@ -2566,6 +2567,32 @@
     "url": "https://on-the-move.org/news/harvard-university-loeb-fellowship-graduate-school-design-2027-2028-usa",
     "who": "Self-employed",
     "why_money": "Skills development; Research and development"
+   }
+  ],
+  "https://on-the-move.org/news/invisible-cartographies-2027-residency-neurodivergence-and-sensory-experience-space-serbia": [
+   {
+    "activity_type": "Residency",
+    "amount_eur": 2000,
+    "amount_note": "Artist fee of 1,200 EUR for six weeks; accommodation provided; travel costs reimbursed up to 500 EUR; production costs for materials up to 300 EUR. Total support per artist is up to 2,000 EUR in EUR plus accommodation. No application fee mentioned.",
+    "apply_url": "",
+    "change": "new",
+    "country": "",
+    "deadline": "2027-02-01",
+    "first_seen": "2026-12-17",
+    "flags": "No direct apply link on page (More info & apply); Serbia is not among SYNM's listed countries; eligibility limited to artists, no region stated; Outside SYNM's countries (Serbia)",
+    "keywords": "Visual arts; Contemporary art; Research; Cultural Heritage; Interdisciplinary art practices",
+    "location": "Zemun, Belgrade",
+    "opens": "",
+    "organizer": "Invisible Cartographies (EU-funded project)",
+    "phase": "",
+    "published": "",
+    "sector": "Cross-sectoral",
+    "source": "On the Move – news and calls",
+    "summary": "A funded six-week artist residency in Zemun, Belgrade, invites artists to explore the sensory experience of space, accessibility and neurodivergence through creative exchanges with students and staff of the Veljko Ramadanović School and visits to two Belgrade museums. Artists may work in any medium, with activities co-planned with the school team.",
+    "title": "Invisible Cartographies: 2027 Residency on Neurodivergence and the Sensory Experience of Space (Serbia)",
+    "url": "https://on-the-move.org/news/invisible-cartographies-2027-residency-neurodivergence-and-sensory-experience-space-serbia",
+    "who": "Self-employed",
+    "why_money": "Project"
    }
   ],
   "https://on-the-move.org/news/kultur-lx-head-performing-arts-job-luxembourg": [
@@ -2626,7 +2653,7 @@
     "amount_eur": null,
     "amount_note": "Installation budgets from 5,000 USD to 30,000 USD (not in EUR). Budget must cover design fees, materials (lighting fixtures, projectors, computers, weatherproofing), fabrication, artist travel and lodging, labour for install/de-install and maintenance/parts. No application fee stated.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2027-01-06",
     "first_seen": "2026-12-16",
@@ -2644,6 +2671,32 @@
     "url": "https://on-the-move.org/news/olbrich-botanical-gardens-2027-gleam-light-based-installations-usa",
     "who": "Self-employed; For-profit; Non-profit",
     "why_money": "Project"
+   }
+  ],
+  "https://on-the-move.org/news/polaris-call-evaluators-remote": [
+   {
+    "activity_type": "",
+    "amount_eur": 450,
+    "amount_note": "Evaluators receive a daily fee of 450 EUR, paid according to the number of proposals evaluated, with the time per evaluation fixed in advance. No application fee is mentioned.",
+    "apply_url": "",
+    "change": "new",
+    "country": "All Countries",
+    "deadline": "2027-01-08",
+    "first_seen": "2026-12-17",
+    "flags": "Application limited to individuals from Horizon Europe eligible countries; no direct apply link on this page; eligibility from academic institutions, business associations and industries including SMEs",
+    "keywords": "Cultural Heritage; Research; Technology; Digital approaches; CCI's",
+    "location": "Remote (European Union / Horizon Europe eligible countries)",
+    "opens": "",
+    "organizer": "POLARIS (European Collaborative Cloud for Cultural Heritage)",
+    "phase": "",
+    "published": "",
+    "sector": "Cultural Heritage & Museums",
+    "source": "On the Move – news and calls",
+    "summary": "POLARIS is building a pool of external experts who will remotely review proposals submitted to its two Open Calls supporting libraries, NGOs, researchers and cultural heritage organisations. Selected evaluators are contracted for the duration of both calls and drawn on to assess eligible applications.",
+    "title": "POLARIS Call for Evaluators (Remote)",
+    "url": "https://on-the-move.org/news/polaris-call-evaluators-remote",
+    "who": "Non-profit; For-profit; Self-employed",
+    "why_money": "Structural operations"
    }
   ],
   "https://on-the-move.org/news/prince-claus-seed-awards-emerging-artists-and-cultural-practitioners-2027": [
@@ -2964,7 +3017,7 @@
     "amount_eur": null,
     "amount_note": "Award of CHF 6,000, plus a one-week residency to support the research. Amount is in Swiss francs, not EUR; no application fee mentioned.",
     "apply_url": "https://on-the-move.org/news/yves-klein-foundation-research-grant-2027-switzerland",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-16",
     "first_seen": "2026-12-16",
@@ -3466,7 +3519,7 @@
     "amount_eur": null,
     "amount_note": "No fee, stipend or funding is mentioned; participation is via proposal submission.",
     "apply_url": "mailto:mariocaro@resartis.org",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2014-10-31",
     "first_seen": "2026-12-16",
@@ -3494,7 +3547,7 @@
     "amount_eur": null,
     "amount_note": "No salary, fee or contract terms are stated on the page; the full post description is only in an attachment.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "France",
     "deadline": "",
     "first_seen": "2026-12-16",
@@ -8054,7 +8107,7 @@
     "amount_eur": 20000,
     "amount_note": "Maximum award of €20,000 per applicant; applications are free (no fee). Currency is EUR. No further detail on what the award covers is given on the page.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-17",
     "first_seen": "2026-12-16",
@@ -8072,6 +8125,32 @@
     "url": "https://www.artconnect.com/opportunity/-CxCftLhrCXj7uE-c7IKt",
     "who": "Self-employed",
     "why_money": "Research and development"
+   }
+  ],
+  "https://www.artconnect.com/opportunity/-GCCA-FdBnEAfLnmmEK0_": [
+   {
+    "activity_type": "Research Fellowship; Mentorship",
+    "amount_eur": null,
+    "amount_note": "A $300 stipend is paid on completion of the fellowship; no studio space is provided. No application fee is stated.",
+    "apply_url": "",
+    "change": "new",
+    "country": "",
+    "deadline": "2026-12-18",
+    "first_seen": "2026-12-17",
+    "flags": "Outside SYNM's countries (USA); eligibility limited to early-career artists based in NYC who are US citizens or permanent residents; apply link not present on page; application fee \"Yes\" but amount not stated",
+    "keywords": "Visual arts; Contemporary art; Education; Interdisciplinary art practices; Curatorial and cross-disciplinary work",
+    "location": "New York City, USA",
+    "opens": "",
+    "organizer": "Art on the Block NYC",
+    "phase": "Vision or start-up",
+    "published": "",
+    "sector": "Visual Arts; Cross-sectoral",
+    "source": "ArtConnect – opportunities",
+    "summary": "A two-month, in-person fellowship for early-career artists based in NYC, offering mentorship and professional development sessions with curators, exhibition designers and museum professionals, building toward a final project with a focus on community engagement and public display.",
+    "title": "Art & Engagement Fellowship",
+    "url": "https://www.artconnect.com/opportunity/-GCCA-FdBnEAfLnmmEK0_",
+    "who": "Self-employed",
+    "why_money": "Skills development"
    }
   ],
   "https://www.artconnect.com/opportunity/1isZPIahyoPa8SVmpHBL6": [
@@ -8148,6 +8227,32 @@
     "summary": "CICA Museum invites artists worldwide to submit work for an international exhibition examining portraits, figures and living forms across photography, painting, printmaking, video, sculpture and installation. Selected works are shown in Gimpo, South Korea, from late April to mid-May 2027.",
     "title": "Call for Artists: Forms of Being",
     "url": "https://www.artconnect.com/opportunity/4704wmmjGrhxcBhjJkwmV",
+    "who": "Self-employed",
+    "why_money": "Project"
+   }
+  ],
+  "https://www.artconnect.com/opportunity/52vdbDXoOGhzghev5Qgg9": [
+   {
+    "activity_type": "Funding scheme",
+    "amount_eur": null,
+    "amount_note": "The commission fee is $5,000 (Canadian dollars), covering travel and materials according to the page; shortlisted artists (up to three) receive a $500 honorarium plus HST if applicable to develop a design proposal. No application fee (FREE).",
+    "apply_url": "",
+    "change": "new",
+    "country": "",
+    "deadline": "2026-12-19",
+    "first_seen": "2026-12-17",
+    "flags": "Outside SYNM's countries (Canada); eligibility limited to artists residing in Canada; deadline given as Dec. 18 at 22:45 UTC (after midnight in CET); no direct apply link on the page",
+    "keywords": "Visual arts; Contemporary art",
+    "location": "Canoe Lake, Algonquin Park, Ontario, Canada",
+    "opens": "",
+    "organizer": "Tom Thomson Art Gallery (TOM), in partnership with Algonquin Outfitters",
+    "phase": "",
+    "published": "",
+    "sector": "Visual Arts",
+    "source": "ArtConnect – opportunities",
+    "summary": "An open call for Canadian professional visual artists and muralists to submit an Expression of Interest for an original outdoor mural at the Algonquin Outfitters Canoe Lake store in Algonquin Park, Ontario, marking 150 years since Tom Thomson's birth in 2027. Up to three shortlisted artists develop design proposals for a two-stage competition.",
+    "title": "Tom Thomson 150 – Canoe Lake Mural",
+    "url": "https://www.artconnect.com/opportunity/52vdbDXoOGhzghev5Qgg9",
     "who": "Self-employed",
     "why_money": "Project"
    }
@@ -8314,7 +8419,7 @@
     "amount_eur": null,
     "amount_note": "£10,000 total prize fund, split into cash awards and other prizes; entry fee from £15 for the first standard artwork during the early bird period (21 October to 17 December 2026); reduced rates for students and art educators; other prizes include London exhibitions, portfolio and group reviews, mentoring and career support.",
     "apply_url": "https://www.visualartopen.com/",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-16",
     "first_seen": "2026-12-16",
@@ -8386,6 +8491,32 @@
     "why_money": "Project"
    }
   ],
+  "https://www.artconnect.com/opportunity/DDFNH0-oOraN6QlwatAAd": [
+   {
+    "activity_type": "Funding scheme",
+    "amount_eur": null,
+    "amount_note": "Total of EUR 890,000 shared across projects; the grant covers 70–95% of eligible costs. No individual award amount stated. Application is free.",
+    "apply_url": "",
+    "change": "new",
+    "country": "",
+    "deadline": "2026-12-18",
+    "first_seen": "2026-12-17",
+    "flags": "Location outside SYNM's countries (Türkiye); eligibility limited to culture-oriented CSOs and municipalities in Türkiye/Europe; requires a four-institution partnership; no direct application link on page",
+    "keywords": "Arts; Cultural Heritage; Interdisciplinary art practices; CCI's; Urban development; Research",
+    "location": "Türkiye",
+    "opens": "",
+    "organizer": "European Commission",
+    "phase": "",
+    "published": "2026-09-17",
+    "sector": "Cross-sectoral; Cultural Heritage & Museums",
+    "source": "ArtConnect – opportunities",
+    "summary": "A call under the Ortaklaşa: Culture, Dialogue and Support Programme inviting applications for arts- and culture-based cooperation networks between cities in Türkiye and Europe. It supports joint projects built on a four-institution partnership structure.",
+    "title": "EU-Türkiye Cultural Partnership Call for Proposals",
+    "url": "https://www.artconnect.com/opportunity/DDFNH0-oOraN6QlwatAAd",
+    "who": "Non-profit",
+    "why_money": "Project"
+   }
+  ],
   "https://www.artconnect.com/opportunity/EaIicfk6PpVvsNd7EYdT7": [
    {
     "activity_type": "Funding scheme",
@@ -8418,7 +8549,7 @@
     "amount_eur": null,
     "amount_note": "$1000 total budget plus an honorarium; currency appears as dollars, not stated in euros; application fee applies (amount not given).",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-16",
     "first_seen": "2026-12-16",
@@ -8496,7 +8627,7 @@
     "amount_eur": null,
     "amount_note": "Up to £1,000 project development funding; application is free; venue support along the Thames is offered.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-16",
     "first_seen": "2026-12-16",
@@ -8592,6 +8723,32 @@
     "url": "https://www.artconnect.com/opportunity/N1UHchrBx-D4EXZWt-j2i",
     "who": "Self-employed",
     "why_money": "Skills development; Mobility"
+   }
+  ],
+  "https://www.artconnect.com/opportunity/NavNVRzkCfk6yy3HVg8EW": [
+   {
+    "activity_type": "Mentorship",
+    "amount_eur": 10000,
+    "amount_note": "Application is free (\"Fees: FREE\"). A $10,000 budget covers costs and fees for the exhibition, as described in the page's summary; it is not stated whether this is a stipend paid to the curator.",
+    "apply_url": "",
+    "change": "new",
+    "country": "",
+    "deadline": "2026-12-19",
+    "first_seen": "2026-12-17",
+    "flags": "Outside SYNM's countries (United States); no direct application link on page; applicants must be able to work in the US; no visa assistance; $10,000 budget purpose unclear (costs vs. curator payment); deadline given as Dec 18 22:45 UTC equals Dec 18 in CET",
+    "keywords": "Visual arts; Curatorial and cross-disciplinary work; Contemporary art; Education; Research",
+    "location": "United States",
+    "opens": "",
+    "organizer": "VisArts",
+    "phase": "Vision or start-up",
+    "published": "",
+    "sector": "Visual Arts",
+    "source": "ArtConnect – opportunities",
+    "summary": "A yearlong program pairing an emerging curator with an experienced mentoring curator to research, develop and present an exhibition in the Kaplan Gallery at VisArts in fall 2027, plus public programming and outreach. The program includes practical, hands-on experience in curatorial research, budgeting, contracts, installation, marketing and fundraising.",
+    "title": "Emerging Curator Program 2027",
+    "url": "https://www.artconnect.com/opportunity/NavNVRzkCfk6yy3HVg8EW",
+    "who": "Self-employed",
+    "why_money": "Skills development; Project"
    }
   ],
   "https://www.artconnect.com/opportunity/P8JTscOxfkdQfvDIGAnS5": [
@@ -8938,7 +9095,7 @@
     "amount_eur": null,
     "amount_note": "No amount stated on the page; described only as supported funding. Application fees are FREE. The page mentions the bursary funds creation and touring of new outdoor work, plus mentorship and residency time.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-17",
     "first_seen": "2026-12-16",
@@ -8990,7 +9147,7 @@
     "amount_eur": 3000,
     "amount_note": "Application is free. Three semi-finalists receive a $3,000 honorarium; the exhibition budget (existing artwork and/or fabrication) is not stated.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-16",
     "first_seen": "2026-12-16",
@@ -9042,7 +9199,7 @@
     "amount_eur": 8000,
     "amount_note": "Three scholarships of 8,000 EUR each; application is free",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "Sweden",
     "deadline": "2026-12-18",
     "first_seen": "2026-12-16",
@@ -9094,7 +9251,7 @@
     "amount_eur": null,
     "amount_note": "Application fees apply (listed as \"Fees: Yes\"); the reward is not specified on the page. No amount or fee figure is stated.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-18",
     "first_seen": "2026-12-16",
@@ -9198,7 +9355,7 @@
     "amount_eur": null,
     "amount_note": "Grant of $20,000 (USD) to one individual or team; application is free. May support research, design proposals, policy recommendations or a combination.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-16",
     "first_seen": "2026-12-16",
@@ -9352,7 +9509,7 @@
     "amount_eur": null,
     "amount_note": "Rewards field is empty; no fee, stipend or budget stated. Application is free. Page notes an honorarium must cover travel costs and that the exhibition budget determines whether existing or newly fabricated work is included, but no figures are given.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-16",
     "first_seen": "2026-12-16",
@@ -9476,13 +9633,39 @@
     "why_money": ""
    }
   ],
+  "https://www.artconnect.com/opportunity/oDBbbXvSUOG2d-E4rcjmj": [
+   {
+    "activity_type": "Seminar",
+    "amount_eur": null,
+    "amount_note": "The sessions are free (listing states Fees: FREE); no application fee or stipend is mentioned. Programme fees are not stated.",
+    "apply_url": "",
+    "change": "new",
+    "country": "Estonia",
+    "deadline": "",
+    "first_seen": "2026-12-17",
+    "flags": "Apply link not present on page; rolling deadline stated but MA (1 March) and PhD (31 March) deadlines also mentioned; activity is an info session rather than a call with funding; No deadline found",
+    "keywords": "Education; Visual arts; Design; Architecture; Research; Digital arts",
+    "location": "Online",
+    "opens": "",
+    "organizer": "Estonian Academy of Arts",
+    "phase": "",
+    "published": "",
+    "sector": "All CCS",
+    "source": "ArtConnect – opportunities",
+    "summary": "Online information sessions for prospective Master's and PhD students at the Estonian Academy of Arts, running between 12 January and 4 March 2027, with pre-registration required. Sessions cover MA programmes in contemporary art, urban studies, craft studies, animation, interaction design, graphic design and service design, and PhD programmes in architecture and urban planning, art and design, art history and visual culture, and cultural heritage and conservation.",
+    "title": "Estonian Academy of Arts MA and PhD programmes info sessions",
+    "url": "https://www.artconnect.com/opportunity/oDBbbXvSUOG2d-E4rcjmj",
+    "who": "Self-employed",
+    "why_money": "Skills development"
+   }
+  ],
   "https://www.artconnect.com/opportunity/oGsD_QflEWY0iigt3U84O": [
    {
     "activity_type": "",
     "amount_eur": null,
     "amount_note": "Page states the prize awards over $12,000 in unrestricted funding annually, non-acquisitive so artists keep ownership of their work. An application fee applies (listed as 'Fees: Yes'); exact amount not stated. Optional jury feedback is an extra cost. Currency is USD, not EUR.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "All Countries",
     "deadline": "2027-01-29",
     "first_seen": "2026-12-16",
@@ -9500,6 +9683,32 @@
     "url": "https://www.artconnect.com/opportunity/oGsD_QflEWY0iigt3U84O",
     "who": "",
     "why_money": "Project"
+   }
+  ],
+  "https://www.artconnect.com/opportunity/p8XC9Dgw61ehljEAJhvdx": [
+   {
+    "activity_type": "Research Fellowship",
+    "amount_eur": null,
+    "amount_note": "No salary or stipend amount stated; the fellowship is one year, full time, 35 hours per week, onsite; application is free.",
+    "apply_url": "https://www.artconnect.com/opportunity/p8XC9Dgw61ehljEAJhvdx",
+    "change": "new",
+    "country": "",
+    "deadline": "2026-12-18",
+    "first_seen": "2026-12-17",
+    "flags": "Outside SYNM's countries (United States); posting type is 'Job' not a grant; stipend/salary amount not stated; apply link is the ArtConnect page itself",
+    "keywords": "Research; Cultural Heritage; Visual arts; Curatorial and cross-disciplinary work",
+    "location": "Missouri, United States",
+    "opens": "",
+    "organizer": "The Nelson-Atkins Museum of Art",
+    "phase": "",
+    "published": "",
+    "sector": "Cultural Heritage & Museums",
+    "source": "ArtConnect – opportunities",
+    "summary": "A paid one-year, full-time (35 hours/week) onsite research fellowship at the Nelson-Atkins Museum of Art, starting in early May 2027, to research and write about Missouri's art history for the Missouri Remembers digital portal. The fellow conducts archival research, writes artist biographies, manages metadata and image rights, and presents findings.",
+    "title": "Research Fellow: Missouri Remembers Project",
+    "url": "https://www.artconnect.com/opportunity/p8XC9Dgw61ehljEAJhvdx",
+    "who": "Self-employed",
+    "why_money": "Research and development"
    }
   ],
   "https://www.artconnect.com/opportunity/qKOwZhlvL5LLvoNTt5RRs": [
@@ -9526,6 +9735,32 @@
     "url": "https://www.artconnect.com/opportunity/qKOwZhlvL5LLvoNTt5RRs",
     "who": "Self-employed",
     "why_money": "Skills development"
+   }
+  ],
+  "https://www.artconnect.com/opportunity/sJg-ws8jzz06fciSSKF6B": [
+   {
+    "activity_type": "Fair/ Exhibition/ Festival",
+    "amount_eur": null,
+    "amount_note": "No monetary amount stated; the page lists the reward type only as an Award / Prize. Entry is free (Fees: FREE).",
+    "apply_url": "",
+    "change": "new",
+    "country": "Austria",
+    "deadline": "2026-12-18",
+    "first_seen": "2026-12-17",
+    "flags": "Eligibility limited to artists aged 20-35 with a connection to Carinthia; hard-copy applications only, no digital submissions; no direct apply link on page",
+    "keywords": "Visual arts; Contemporary art; Photography; Printmaking",
+    "location": "Carinthia, Austria",
+    "opens": "",
+    "organizer": "Galerie3",
+    "phase": "",
+    "published": "",
+    "sector": "Visual Arts",
+    "source": "ArtConnect – opportunities",
+    "summary": "An award for emerging visual artists aged 20 to 35 with a strong connection to Carinthia, Austria. Six finalists are exhibited at Künstlerhaus Klagenfurt as part of the prize.",
+    "title": "Young Talent Award in Fine Arts Carinthia 2027",
+    "url": "https://www.artconnect.com/opportunity/sJg-ws8jzz06fciSSKF6B",
+    "who": "Self-employed",
+    "why_money": "Project"
    }
   ],
   "https://www.artconnect.com/opportunity/wIAa9djN5iDX315bsqJDw": [
@@ -9914,6 +10149,7 @@
   "https://www.egdf.eu/press-release-createch-bulgaria-joins-egdf/": [],
   "https://www.egdf.eu/press-release-egdf-publishes-2024-european-games-industry-insights-data/": [],
   "https://www.egdf.eu/student-games-festival-october-8-9-poland/": [],
+  "https://www.europanostra.org/2026-end-of-year-newsletter-message-by-the-executive-president-and-the-secretary-general/": [],
   "https://www.europanostra.org/a-global-movement-linking-cultural-heritage-and-climate-resilience-gathers-momentum-at-cop31-in-antalya-turkiye/": [],
   "https://www.europanostra.org/apply-for-the-costa-carras-european-citizens-awards-for-the-safeguard-of-endangered-heritage-2027/": [
    {
@@ -9982,6 +10218,7 @@
   "https://www.europebeyondaccess.com/europe-beyond-access-joins-unlimited-symposium-2027/": [],
   "https://www.europebeyondaccess.com/europe-beyond-access-launches-its-deaf-strategy-on-the-international-day-of-sign-languages/": [],
   "https://www.europebeyondaccess.com/europe-beyond-access-on-the-road-connecting-with-international-cultural-networks/": [],
+  "https://www.europebeyondaccess.com/europe-beyond-access-recognised-among-un-lives-culture-for-impact-top-10/": [],
   "https://www.europebeyondaccess.com/europe-beyond-access-to-launch-learning-to-change-on-3-december/": [],
   "https://www.europebeyondaccess.com/halfway-there-eba-journey-so-far/": [],
   "https://www.europebeyondaccess.com/interview-with-agata-adamiecka-sitek/": [],
@@ -10101,7 +10338,7 @@
     "amount_eur": null,
     "amount_note": "No amount stated in EUR; the page confirms France 2030 funding of the programme (1 billion euros earmarked for the wider plan) but gives no figure for what an individual company receives or covers.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "France",
     "deadline": "",
     "first_seen": "2026-12-16",
@@ -10128,7 +10365,7 @@
     "amount_eur": null,
     "amount_note": "No funding amount stated on this page.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-09-27",
     "first_seen": "2026-12-16",
@@ -10152,7 +10389,7 @@
     "amount_eur": null,
     "amount_note": "No funding amount stated on this page.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "France",
     "deadline": "2026-07-27",
     "first_seen": "2026-12-16",
@@ -10176,7 +10413,7 @@
     "amount_eur": null,
     "amount_note": "No funding amount stated on this page.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "France",
     "deadline": "2026-06-22",
     "first_seen": "2026-12-16",
@@ -10200,7 +10437,7 @@
     "amount_eur": null,
     "amount_note": "No funding amount stated on this page.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "France",
     "deadline": "2026-10-30",
     "first_seen": "2026-12-16",
@@ -10224,7 +10461,7 @@
     "amount_eur": null,
     "amount_note": "No funding amount stated on this page.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "All Countries",
     "deadline": "2026-10-30",
     "first_seen": "2026-12-16",
@@ -10248,7 +10485,7 @@
     "amount_eur": null,
     "amount_note": "No funding amount stated on this page.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "All Countries",
     "deadline": "2026-10-13",
     "first_seen": "2026-12-16",
@@ -10272,7 +10509,7 @@
     "amount_eur": null,
     "amount_note": "No funding amount stated on this page.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "All Countries",
     "deadline": "2026-09-29",
     "first_seen": "2026-12-16",
@@ -10296,7 +10533,7 @@
     "amount_eur": null,
     "amount_note": "No funding amount stated on this page.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "All Countries",
     "deadline": "",
     "first_seen": "2026-12-16",
@@ -10320,7 +10557,7 @@
     "amount_eur": null,
     "amount_note": "No funding amount stated on this page.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "All Countries",
     "deadline": "2026-08-31",
     "first_seen": "2026-12-16",
@@ -10344,7 +10581,7 @@
     "amount_eur": null,
     "amount_note": "No funding amount stated on this page.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "All Countries",
     "deadline": "2026-09-08",
     "first_seen": "2026-12-16",
@@ -10368,7 +10605,7 @@
     "amount_eur": null,
     "amount_note": "No funding amount stated on this page.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "All Countries",
     "deadline": "2026-10-30",
     "first_seen": "2026-12-16",
@@ -10392,7 +10629,7 @@
     "amount_eur": null,
     "amount_note": "No funding amount stated on this page.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "All Countries",
     "deadline": "2026-10-30",
     "first_seen": "2026-12-16",
@@ -10416,7 +10653,7 @@
     "amount_eur": null,
     "amount_note": "No funding amount stated on this page.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "France",
     "deadline": "2026-10-08",
     "first_seen": "2026-12-16",
@@ -10440,7 +10677,7 @@
     "amount_eur": null,
     "amount_note": "No funding amount stated on this page.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "All Countries",
     "deadline": "2026-10-30",
     "first_seen": "2026-12-16",
@@ -10464,7 +10701,7 @@
     "amount_eur": null,
     "amount_note": "No funding amount stated on this page.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "All Countries",
     "deadline": "2026-10-30",
     "first_seen": "2026-12-16",
@@ -10488,7 +10725,7 @@
     "amount_eur": null,
     "amount_note": "No funding amount stated on this page.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "",
     "first_seen": "2026-12-16",
@@ -10512,7 +10749,7 @@
     "amount_eur": null,
     "amount_note": "No funding amount stated on this page.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "All Countries",
     "deadline": "2026-11-12",
     "first_seen": "2026-12-16",
@@ -11519,6 +11756,56 @@
    }
   ],
   "https://www.ne-mo.org/news-events/article/creative-europe-funding-restored-for-2027-following-nemo-backed-advocacy-effort/": [],
+  "https://www.ne-mo.org/news-events/article/join-nemo-for-free-in-2027-applications-open-for-trial-membership/": [
+   {
+    "activity_type": "Exchange",
+    "amount_eur": null,
+    "amount_note": "One year of free NEMO membership (1 March 2027 – 29 February 2028); no cash amount stated.",
+    "apply_url": "mailto:office@ne-mo.org?subject=Trial%20Membership%202027",
+    "change": "new",
+    "country": "",
+    "deadline": "2027-01-30",
+    "first_seen": "2026-12-17",
+    "flags": "Deadline year not stated as 2027 in text beyond '30 January 2027'; eligibility limited to Council of Europe Member States and to museums/museum organisations, not individuals or businesses",
+    "keywords": "Cultural Heritage; Research; Education; Interdisciplinary art practices",
+    "location": "Europe",
+    "opens": "",
+    "organizer": "NEMO (Network of European Museum Organisations)",
+    "phase": "",
+    "published": "",
+    "sector": "Cultural Heritage & Museums",
+    "source": "NEMO – news",
+    "summary": "Five museums and museum organisations across Europe can win a one-year free NEMO trial membership giving access to the network's resources, training, mentoring, working groups and members' benefits. Applicants must submit a motivation letter, their organisation's website and contact details by email.",
+    "title": "NEMO Trial Membership 2027 – Europe-wide call",
+    "url": "https://www.ne-mo.org/news-events/article/join-nemo-for-free-in-2027-applications-open-for-trial-membership/",
+    "who": "Non-profit",
+    "why_money": "Structural operations"
+   },
+   {
+    "activity_type": "Exchange",
+    "amount_eur": null,
+    "amount_note": "One year of free NEMO membership (1 March 2027 – 29 February 2028); no cash amount stated.",
+    "apply_url": "mailto:office@ne-mo.org?subject=Trial%20Membership%202027%20-%20Ukraine",
+    "change": "new",
+    "country": "Ukraine",
+    "deadline": "2027-01-30",
+    "first_seen": "2026-12-17",
+    "flags": "Eligibility limited to organisations based in Ukraine; limited to museums/museum organisations, not individuals or businesses",
+    "keywords": "Cultural Heritage; Research; Education; Interdisciplinary art practices",
+    "location": "Ukraine",
+    "opens": "",
+    "organizer": "NEMO (Network of European Museum Organisations)",
+    "phase": "",
+    "published": "",
+    "sector": "Cultural Heritage & Museums",
+    "source": "NEMO – news",
+    "summary": "Five trial memberships are reserved for museums and museum organisations based in Ukraine, offering a year of free NEMO membership with access to the network's training, mentoring, working groups and conference discounts. Applicants describe their expertise and motivation; strong English skills are encouraged.",
+    "title": "NEMO Trial Membership 2027 – Special call for Ukraine",
+    "url": "https://www.ne-mo.org/news-events/article/join-nemo-for-free-in-2027-applications-open-for-trial-membership/",
+    "who": "Non-profit",
+    "why_money": "Structural operations"
+   }
+  ],
   "https://www.ne-mo.org/news-events/filter/museum-funding/": [],
   "https://www.visegradfund.org/strategic-grants-apply": [
    {
@@ -11691,7 +11978,8 @@
    "https://ars.electronica.art/en/solutions-macht-erdbeobachtung-erfahrbar/",
    "https://ars.electronica.art/en/hello-worlds-2/",
    "https://ars.electronica.art/en/hello-worlds-der-wandelbare-mensch/",
-   "https://ars.electronica.art/en/prix-ars-electronica-2027/"
+   "https://ars.electronica.art/en/prix-ars-electronica-2027/",
+   "https://ars.electronica.art/en/christmas-opening-hours/"
   ],
   "https://callforcurators.com/": [
    "https://callforcurators.com/casco-art-institute-working-for-the-commons/",
@@ -11885,7 +12173,9 @@
    "https://on-the-move.org/news/european-alliance-academies-recreate-europe-residencies-2027-recovery-war-and-aggression",
    "https://on-the-move.org/news/greenbeat-nexus-supporting-green-transition-european-music-sector-open-call-1",
    "https://on-the-move.org/news/aoyfcentre-de-la-photographie-geneve-7th-aoyf-human-rights-photography-prize-switzerland",
-   "https://on-the-move.org/news/yves-klein-foundation-research-grant-2027-switzerland"
+   "https://on-the-move.org/news/yves-klein-foundation-research-grant-2027-switzerland",
+   "https://on-the-move.org/news/polaris-call-evaluators-remote",
+   "https://on-the-move.org/news/invisible-cartographies-2027-residency-neurodivergence-and-sensory-experience-space-serbia"
   ],
   "https://performeurope.eu/": [
    "https://performeurope.eu/perform-europes-open-call-is-closed-heres-what-happens-next/",
@@ -12210,7 +12500,14 @@
    "https://www.artconnect.com/opportunity/-CxCftLhrCXj7uE-c7IKt",
    "https://www.artconnect.com/opportunity/ZG_Yxv-KT_3EL4kb74NnO",
    "https://www.artconnect.com/opportunity/fFA5t8MdLG8Tf2Qll9r7t",
-   "https://www.artconnect.com/opportunity/eTM0SeJmaUfLG5zHJoHqS"
+   "https://www.artconnect.com/opportunity/eTM0SeJmaUfLG5zHJoHqS",
+   "https://www.artconnect.com/opportunity/oDBbbXvSUOG2d-E4rcjmj",
+   "https://www.artconnect.com/opportunity/DDFNH0-oOraN6QlwatAAd",
+   "https://www.artconnect.com/opportunity/sJg-ws8jzz06fciSSKF6B",
+   "https://www.artconnect.com/opportunity/NavNVRzkCfk6yy3HVg8EW",
+   "https://www.artconnect.com/opportunity/p8XC9Dgw61ehljEAJhvdx",
+   "https://www.artconnect.com/opportunity/52vdbDXoOGhzghev5Qgg9",
+   "https://www.artconnect.com/opportunity/-GCCA-FdBnEAfLnmmEK0_"
   ],
   "https://www.artscouncil.ie/funding/": [
    "https://artscouncil.ie/funding-opportunities/artist-in-the-community-scheme-round-1/",
@@ -12285,7 +12582,8 @@
    "https://www.europanostra.org/europa-nostra-and-the-european-heritage-hub-step-up-advocacy-to-secure-a-stronger-place-for-cultural-heritage-in-europes-future/",
    "https://www.europanostra.org/europa-nostra-teams-up-with-irelands-opw-for-the-masterclass-balancing-heritage-conservation-and-climate-action-gathering-160-participants/",
    "https://www.europanostra.org/europa-nostra-joins-the-women-of-europe-awards-2026-with-secretary-general-sneska-quaedvlieg-mihailovic-among-the-shortlisted-nominees/",
-   "https://www.europanostra.org/taking-action-for-7-most-endangered-missions-to-greece-hungary-romania-poland-and-portugal/"
+   "https://www.europanostra.org/taking-action-for-7-most-endangered-missions-to-greece-hungary-romania-poland-and-portugal/",
+   "https://www.europanostra.org/2026-end-of-year-newsletter-message-by-the-executive-president-and-the-secretary-general/"
   ],
   "https://www.europebeyondaccess.com/": [
    "https://www.europebeyondaccess.com/europe-beyond-access-launches-its-deaf-strategy-on-the-international-day-of-sign-languages/",
@@ -12297,7 +12595,8 @@
    "https://www.europebeyondaccess.com/interview-with-agata-adamiecka-sitek/",
    "https://www.europebeyondaccess.com/halfway-there-eba-journey-so-far/",
    "https://www.europebeyondaccess.com/the-new-report-launched-learning-to-change-highlights-urgent-need-for-accessible-performing-arts-education/",
-   "https://www.europebeyondaccess.com/europe-beyond-access-to-launch-learning-to-change-on-3-december/"
+   "https://www.europebeyondaccess.com/europe-beyond-access-to-launch-learning-to-change-on-3-december/",
+   "https://www.europebeyondaccess.com/europe-beyond-access-recognised-among-un-lives-culture-for-impact-top-10/"
   ],
   "https://www.fpu.sk/en/": [],
   "https://www.idu.cz/en": [
@@ -12404,7 +12703,8 @@
   "https://www.ne-mo.org/news": [
    "https://www.ne-mo.org/news-events/article/creative-europe-funding-restored-for-2027-following-nemo-backed-advocacy-effort/",
    "https://www.ne-mo.org/news-events/filter/museum-funding/",
-   "https://www.ne-mo.org/news-events/article/call-for-applications-nemo-one-to-one-mentoring-programme-2027/"
+   "https://www.ne-mo.org/news-events/article/call-for-applications-nemo-one-to-one-mentoring-programme-2027/",
+   "https://www.ne-mo.org/news-events/article/join-nemo-for-free-in-2027-applications-open-for-trial-membership/"
   ],
   "https://www.traduki.eu/": [
    "https://traduki.eu/literatur-zwischen-sprachen-ein-abend-mit-bojan-krivokapic-und-elvira-veselinovic/",
@@ -12487,6 +12787,12 @@
    "hash": "525583c839989afbbe4b",
    "last_changed": "2026-12-07T12:38:04+00:00",
    "last_checked": "2026-12-07T12:38:04+00:00"
+  },
+  "https://ars.electronica.art/en/christmas-opening-hours/": {
+   "first_seen": "2026-12-17T07:01:37+00:00",
+   "hash": "6d2f9975fda53e8deae4",
+   "last_changed": "2026-12-17T07:01:37+00:00",
+   "last_checked": "2026-12-17T07:01:37+00:00"
   },
   "https://ars.electronica.art/en/das-feld-ars-electronica-futurelab-creates-a-memorial/": {
    "first_seen": "2026-12-14T08:18:06+00:00",
@@ -12636,7 +12942,7 @@
    "first_seen": "2026-12-07T12:24:55+00:00",
    "hash": "85954d002469b1a7915c",
    "last_changed": "2026-12-07T12:24:55+00:00",
-   "last_checked": "2026-12-16T06:49:43+00:00"
+   "last_checked": "2026-12-17T06:50:09+00:00"
   },
   "https://callforcurators.com/a-brief-history-of-curating-new-media-art/": {
    "first_seen": "2026-12-08T07:12:09+00:00",
@@ -12664,9 +12970,9 @@
   },
   "https://callforcurators.com/call/sac-international-curatorial-residency-program-2027/": {
    "first_seen": "2026-12-07T12:25:01+00:00",
-   "hash": "45c22e57b211b045a7a4",
-   "last_changed": "2026-12-16T06:49:47+00:00",
-   "last_checked": "2026-12-16T06:49:47+00:00"
+   "hash": "3cd5f81538229648a337",
+   "last_changed": "2026-12-17T06:50:13+00:00",
+   "last_checked": "2026-12-17T06:50:13+00:00"
   },
   "https://callforcurators.com/casco-art-institute-working-for-the-commons/": {
    "first_seen": "2026-12-07T12:27:12+00:00",
@@ -12816,7 +13122,7 @@
    "first_seen": "2026-12-07T12:26:00+00:00",
    "hash": "799962bcdffd7875ab49",
    "last_changed": "2026-12-07T12:26:00+00:00",
-   "last_checked": "2026-12-16T06:50:29+00:00"
+   "last_checked": "2026-12-17T06:50:56+00:00"
   },
   "https://creativesunite.eu/article/creative-ecosystems-in-motion": {
    "first_seen": "2026-12-07T12:33:08+00:00",
@@ -12966,7 +13272,7 @@
    "first_seen": "2026-12-07T12:32:34+00:00",
    "hash": "b427c59829645a0d9892",
    "last_changed": "2026-12-09T07:44:31+00:00",
-   "last_checked": "2026-12-16T06:53:08+00:00"
+   "last_checked": "2026-12-17T06:52:09+00:00"
   },
   "https://cultureactioneurope.org/news/200-cultural-organisations-oppose-proposed-cuts-to-creative-europe/": {
    "first_seen": "2026-12-07T12:35:15+00:00",
@@ -13098,7 +13404,7 @@
    "first_seen": "2026-12-07T12:26:07+00:00",
    "hash": "fe12443dd989ef290641",
    "last_changed": "2026-12-07T12:26:07+00:00",
-   "last_checked": "2026-12-16T06:50:35+00:00"
+   "last_checked": "2026-12-17T06:51:01+00:00"
   },
   "https://eit-culture-creativity.eu/your-opportunities/calls-funding/seasonal-schools-creative-entrepreneurship": {
    "first_seen": "2026-12-07T12:32:41+00:00",
@@ -13356,7 +13662,7 @@
    "first_seen": "2026-12-07T12:25:08+00:00",
    "hash": "5e08d2ae03b036cc1cad",
    "last_changed": "2026-12-10T07:50:35+00:00",
-   "last_checked": "2026-12-16T06:49:55+00:00"
+   "last_checked": "2026-12-17T06:50:21+00:00"
   },
   "https://musicfinland.fi/en/news/finnish-acts-at-wtf-viva-sounds-26": {
    "first_seen": "2026-12-09T07:54:46+00:00",
@@ -13532,6 +13838,12 @@
    "last_changed": "2026-12-14T08:12:17+00:00",
    "last_checked": "2026-12-14T08:12:17+00:00"
   },
+  "https://on-the-move.org/news/invisible-cartographies-2027-residency-neurodivergence-and-sensory-experience-space-serbia": {
+   "first_seen": "2026-12-17T06:51:14+00:00",
+   "hash": "87e527de1b0d1183b476",
+   "last_changed": "2026-12-17T06:51:14+00:00",
+   "last_checked": "2026-12-17T06:51:14+00:00"
+  },
   "https://on-the-move.org/news/kultur-lx-head-performing-arts-job-luxembourg": {
    "first_seen": "2026-12-10T07:51:39+00:00",
    "hash": "22af48c6d9090af99a09",
@@ -13549,6 +13861,12 @@
    "hash": "fdd57cfa797a520ad675",
    "last_changed": "2026-12-16T06:50:43+00:00",
    "last_checked": "2026-12-16T06:50:43+00:00"
+  },
+  "https://on-the-move.org/news/polaris-call-evaluators-remote": {
+   "first_seen": "2026-12-17T06:51:10+00:00",
+   "hash": "e08f7babf9260602e188",
+   "last_changed": "2026-12-17T06:51:10+00:00",
+   "last_checked": "2026-12-17T06:51:10+00:00"
   },
   "https://on-the-move.org/news/prince-claus-seed-awards-emerging-artists-and-cultural-practitioners-2027": {
    "first_seen": "2026-12-12T07:25:58+00:00",
@@ -14544,19 +14862,19 @@
    "first_seen": "2026-12-07T12:25:50+00:00",
    "hash": "9c3e80a58d9f061f6007",
    "last_changed": "2026-12-07T12:25:50+00:00",
-   "last_checked": "2026-12-16T06:50:23+00:00"
+   "last_checked": "2026-12-17T06:50:49+00:00"
   },
   "https://sado-art.com/en/news/4499/": {
    "first_seen": "2026-12-07T12:25:30+00:00",
    "hash": "201992e43e724cb9f6ad",
    "last_changed": "2026-12-07T12:25:30+00:00",
-   "last_checked": "2026-12-16T06:50:09+00:00"
+   "last_checked": "2026-12-17T06:50:35+00:00"
   },
   "https://sharpe.sk/artist-application/": {
    "first_seen": "2026-12-07T12:24:49+00:00",
    "hash": "e3dfd803da60f47207b7",
    "last_changed": "2026-12-11T07:41:36+00:00",
-   "last_checked": "2026-12-16T06:49:38+00:00"
+   "last_checked": "2026-12-17T06:50:04+00:00"
   },
   "https://traduki.eu/beschlussfassung-november-2026/": {
    "first_seen": "2026-12-09T07:56:07+00:00",
@@ -15152,6 +15470,12 @@
    "last_changed": "2026-12-16T06:52:50+00:00",
    "last_checked": "2026-12-16T06:52:50+00:00"
   },
+  "https://www.artconnect.com/opportunity/-GCCA-FdBnEAfLnmmEK0_": {
+   "first_seen": "2026-12-17T06:52:02+00:00",
+   "hash": "5c0d5b4df19a25522de4",
+   "last_changed": "2026-12-17T06:52:02+00:00",
+   "last_checked": "2026-12-17T06:52:02+00:00"
+  },
   "https://www.artconnect.com/opportunity/1isZPIahyoPa8SVmpHBL6": {
    "first_seen": "2026-12-14T08:13:52+00:00",
    "hash": "c5cf6026090f467b1325",
@@ -15169,6 +15493,12 @@
    "hash": "744890bf1f51fb73ecc4",
    "last_changed": "2026-12-07T12:31:32+00:00",
    "last_checked": "2026-12-07T12:31:32+00:00"
+  },
+  "https://www.artconnect.com/opportunity/52vdbDXoOGhzghev5Qgg9": {
+   "first_seen": "2026-12-17T06:51:58+00:00",
+   "hash": "612a0f66d628fff88a87",
+   "last_changed": "2026-12-17T06:51:58+00:00",
+   "last_checked": "2026-12-17T06:51:58+00:00"
   },
   "https://www.artconnect.com/opportunity/5J8yQZwCc3O86uKuQ3_lb": {
    "first_seen": "2026-12-12T07:27:45+00:00",
@@ -15224,6 +15554,12 @@
    "last_changed": "2026-12-09T07:43:52+00:00",
    "last_checked": "2026-12-09T07:43:52+00:00"
   },
+  "https://www.artconnect.com/opportunity/DDFNH0-oOraN6QlwatAAd": {
+   "first_seen": "2026-12-17T06:51:42+00:00",
+   "hash": "7d2b4e28118d3770829f",
+   "last_changed": "2026-12-17T06:51:42+00:00",
+   "last_checked": "2026-12-17T06:51:42+00:00"
+  },
   "https://www.artconnect.com/opportunity/EaIicfk6PpVvsNd7EYdT7": {
    "first_seen": "2026-12-15T07:50:14+00:00",
    "hash": "e208ebe3e2c21f5279c6",
@@ -15271,6 +15607,12 @@
    "hash": "a74916b42af38a4fd01b",
    "last_changed": "2026-12-07T12:32:27+00:00",
    "last_checked": "2026-12-07T12:32:27+00:00"
+  },
+  "https://www.artconnect.com/opportunity/NavNVRzkCfk6yy3HVg8EW": {
+   "first_seen": "2026-12-17T06:51:50+00:00",
+   "hash": "d0dc97be1b2f298aa000",
+   "last_changed": "2026-12-17T06:51:50+00:00",
+   "last_checked": "2026-12-17T06:51:50+00:00"
   },
   "https://www.artconnect.com/opportunity/P8JTscOxfkdQfvDIGAnS5": {
    "first_seen": "2026-12-08T07:12:35+00:00",
@@ -15470,17 +15812,35 @@
    "last_changed": "2026-12-08T07:12:48+00:00",
    "last_checked": "2026-12-08T07:12:48+00:00"
   },
+  "https://www.artconnect.com/opportunity/oDBbbXvSUOG2d-E4rcjmj": {
+   "first_seen": "2026-12-17T06:51:38+00:00",
+   "hash": "3f578aeea12f945f5182",
+   "last_changed": "2026-12-17T06:51:38+00:00",
+   "last_checked": "2026-12-17T06:51:38+00:00"
+  },
   "https://www.artconnect.com/opportunity/oGsD_QflEWY0iigt3U84O": {
    "first_seen": "2026-12-16T06:52:22+00:00",
    "hash": "9f7e3d4b8550f2b131db",
    "last_changed": "2026-12-16T06:52:22+00:00",
    "last_checked": "2026-12-16T06:52:22+00:00"
   },
+  "https://www.artconnect.com/opportunity/p8XC9Dgw61ehljEAJhvdx": {
+   "first_seen": "2026-12-17T06:51:54+00:00",
+   "hash": "e2635357dbbe7a5ae811",
+   "last_changed": "2026-12-17T06:51:54+00:00",
+   "last_checked": "2026-12-17T06:51:54+00:00"
+  },
   "https://www.artconnect.com/opportunity/qKOwZhlvL5LLvoNTt5RRs": {
    "first_seen": "2026-12-11T07:44:30+00:00",
    "hash": "32c4b4db827db53c9bcc",
    "last_changed": "2026-12-11T07:44:30+00:00",
    "last_checked": "2026-12-11T07:44:30+00:00"
+  },
+  "https://www.artconnect.com/opportunity/sJg-ws8jzz06fciSSKF6B": {
+   "first_seen": "2026-12-17T06:51:46+00:00",
+   "hash": "2e95630b56cfb106b4ef",
+   "last_changed": "2026-12-17T06:51:46+00:00",
+   "last_checked": "2026-12-17T06:51:46+00:00"
   },
   "https://www.artconnect.com/opportunity/wIAa9djN5iDX315bsqJDw": {
    "first_seen": "2026-12-08T07:12:51+00:00",
@@ -15498,7 +15858,7 @@
    "first_seen": "2026-12-07T12:25:22+00:00",
    "hash": "80cc06a3956a0d64a655",
    "last_changed": "2026-12-12T07:25:16+00:00",
-   "last_checked": "2026-12-16T06:50:03+00:00"
+   "last_checked": "2026-12-17T06:50:30+00:00"
   },
   "https://www.circostrada.org/en/funders-and-partners": {
    "first_seen": "2026-12-07T12:33:49+00:00",
@@ -15630,7 +15990,7 @@
    "first_seen": "2026-12-07T12:25:37+00:00",
    "hash": "a71a26eb969b98af6a79",
    "last_changed": "2026-12-07T12:25:37+00:00",
-   "last_checked": "2026-12-16T06:50:13+00:00"
+   "last_checked": "2026-12-17T06:50:39+00:00"
   },
   "https://www.dgartes.gov.pt/en/noticia/10529": {
    "first_seen": "2026-12-09T07:54:25+00:00",
@@ -15642,7 +16002,7 @@
    "first_seen": "2026-12-07T12:25:15+00:00",
    "hash": "4aedab8cf59fd8167c13",
    "last_changed": "2026-12-07T12:25:15+00:00",
-   "last_checked": "2026-12-16T06:49:59+00:00"
+   "last_checked": "2026-12-17T06:50:25+00:00"
   },
   "https://www.egdf.eu/2024-european-video-games-industry-insight-report/": {
    "first_seen": "2026-12-10T08:01:50+00:00",
@@ -15703,6 +16063,12 @@
    "hash": "d53873dea3afcf5d190d",
    "last_changed": "2026-12-10T08:01:26+00:00",
    "last_checked": "2026-12-10T08:01:26+00:00"
+  },
+  "https://www.europanostra.org/2026-end-of-year-newsletter-message-by-the-executive-president-and-the-secretary-general/": {
+   "first_seen": "2026-12-17T06:52:53+00:00",
+   "hash": "b7c3ae129338f675eeba",
+   "last_changed": "2026-12-17T06:52:53+00:00",
+   "last_checked": "2026-12-17T06:52:53+00:00"
   },
   "https://www.europanostra.org/a-global-movement-linking-cultural-heritage-and-climate-resilience-gathers-momentum-at-cop31-in-antalya-turkiye/": {
    "first_seen": "2026-12-07T12:36:03+00:00",
@@ -15811,6 +16177,12 @@
    "hash": "d9f940a29e216c04242d",
    "last_changed": "2026-12-10T08:02:09+00:00",
    "last_checked": "2026-12-10T08:02:09+00:00"
+  },
+  "https://www.europebeyondaccess.com/europe-beyond-access-recognised-among-un-lives-culture-for-impact-top-10/": {
+   "first_seen": "2026-12-17T07:01:26+00:00",
+   "hash": "85a048e3ba62876e9e24",
+   "last_changed": "2026-12-17T07:01:26+00:00",
+   "last_checked": "2026-12-17T07:01:26+00:00"
   },
   "https://www.europebeyondaccess.com/europe-beyond-access-to-launch-learning-to-change-on-3-december/": {
    "first_seen": "2026-12-10T08:02:39+00:00",
@@ -16230,7 +16602,7 @@
    "first_seen": "2026-12-07T12:25:43+00:00",
    "hash": "bc5b5e9543f3b7615784",
    "last_changed": "2026-12-09T07:41:37+00:00",
-   "last_checked": "2026-12-16T06:50:18+00:00"
+   "last_checked": "2026-12-17T06:50:44+00:00"
   },
   "https://www.ne-mo.org/news-events/article/call-for-applications-nemo-one-to-one-mentoring-programme-2027/": {
    "first_seen": "2026-12-15T07:51:40+00:00",
@@ -16243,6 +16615,12 @@
    "hash": "92c19eea741f498fa41f",
    "last_changed": "2026-12-07T12:35:28+00:00",
    "last_checked": "2026-12-07T12:35:28+00:00"
+  },
+  "https://www.ne-mo.org/news-events/article/join-nemo-for-free-in-2027-applications-open-for-trial-membership/": {
+   "first_seen": "2026-12-17T06:52:40+00:00",
+   "hash": "4c2882da3554cfc87f0d",
+   "last_changed": "2026-12-17T06:52:40+00:00",
+   "last_checked": "2026-12-17T06:52:40+00:00"
   },
   "https://www.ne-mo.org/news-events/filter/museum-funding/": {
    "first_seen": "2026-12-07T12:35:32+00:00",
