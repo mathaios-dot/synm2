@@ -1228,28 +1228,28 @@
   "https://callforcurators.com/beyond-the-box-diverging-curatorial-practices/": [],
   "https://callforcurators.com/call/sac-international-curatorial-residency-program-2027/": [
    {
-    "activity_type": "Residency; Funding scheme",
+    "activity_type": "Residency",
     "amount_eur": 4000,
-    "amount_note": "Fee of 2,000 EUR (subject to applicable taxes) for jurying the prize and the curatorial proposal; production fee of 2,000 EUR (subject to applicable taxes) for management and production costs of the exhibition; accommodation and travel also covered. Total stated cash to the curator is 4,000 EUR before taxes.",
+    "amount_note": "Fee of 2,000 EUR and production fee of 2,000 EUR (both subject to applicable taxes), plus accommodation and travel covered by the residency. No application fee mentioned.",
     "apply_url": "",
     "change": "changed",
     "country": "Spain",
     "deadline": "2027-01-31",
     "first_seen": "2026-12-07",
-    "flags": "Geographical scope limited to Europe, the Mediterranean and North Africa; direct application link not visible (submission form on organizer's website); amount subject to applicable taxes",
-    "keywords": "Curatorial and cross-disciplinary work; Visual arts; Contemporary art; Research; Interdisciplinary art practices",
+    "flags": "No direct apply link on page (submission form is on organizer's website); proposals limited to Europe, the Mediterranean and North Africa; application form availability to be checked",
+    "keywords": "Visual arts; Curatorial and cross-disciplinary work; Contemporary art; Research",
     "location": "Barcelona, Spain",
     "opens": "",
     "organizer": "Sant Andreu Contemporani, in collaboration with Fabra i Coats – Fàbrica de Creació de Barcelona",
     "phase": "",
-    "published": "2026-11-18",
+    "published": "",
     "sector": "Visual Arts",
     "source": "SAC Curatorial Residency 2027",
-    "summary": "An open call for an international curator to join the jury of the Miquel Casablancas Prize for the Visual Arts in 2027 and then develop a curatorial project with selected Catalan artists, presented at the curator's country of residence or another international venue. The residency covers jury fees, a curatorial fee, exhibition production costs, accommodation and travel.",
+    "summary": "A residency for an international curator based in Barcelona, who joins the jury of the Miquel Casablancas Prize for the Visual Arts in 2027 and later develops a curatorial project with Catalan artists selected from the prize applicants. The resulting exhibition is presented in the curator's country of residence or another international venue.",
     "title": "SAC International Curatorial Residency Program 2027",
     "url": "https://callforcurators.com/call/sac-international-curatorial-residency-program-2027/",
     "who": "Self-employed",
-    "why_money": "Project; Mobility"
+    "why_money": "Project; Research and development"
    }
   ],
   "https://callforcurators.com/casco-art-institute-working-for-the-commons/": [],
@@ -1300,6 +1300,32 @@
     "url": "https://circularmuseum.eu/eu-com-e-open-arts-call/",
     "who": "Self-employed",
     "why_money": "Project; Skills development"
+   }
+  ],
+  "https://creativesunite.eu/article/africaeurope-call-opens-for-audio-visual-upskilling-projects": [
+   {
+    "activity_type": "Training",
+    "amount_eur": 80000,
+    "amount_note": "Total call budget €600,000; grants of €20,000 to €80,000 per project, maximum duration 18 months. No application fee mentioned.",
+    "apply_url": "https://pops.expertisefrance.fr/sdm/ent2/gen/ficheCsl.action?PCSLID=CSL_2026_yvGEoEb7PJ",
+    "change": "new",
+    "country": "",
+    "deadline": "2027-02-08",
+    "first_seen": "2026-12-19",
+    "flags": "Outside SYNM's countries (Sub-Saharan Africa); eligibility limited to consortia led by a Sub-Saharan African organisation plus at least one EU partner; 8 February 2027 deadline 08:00 CET; Concept notes due, no mention of a separate full proposal stage; Over SYNM's €30,000 slider maximum; set the slider to max",
+    "keywords": "Audio-visual arts; Film; Digital media arts",
+    "location": "Sub-Saharan Africa",
+    "opens": "",
+    "organizer": "Expertise France (with GIZ, funded by the European Union)",
+    "phase": "",
+    "published": "2026-12-14",
+    "sector": "Audiovisual - Film, TV & Radio",
+    "source": "Creatives Unite – news",
+    "summary": "A grant scheme funding practical, industry-led upskilling for audio-visual professionals across Sub-Saharan Africa, covering film, series, animation, gaming and immersive content. Consortia led by Sub-Saharan African organisations with at least one EU partner can apply under three lots.",
+    "title": "Africa–Europe Partnerships for Culture: Audio-visual – Career-Ready Upskilling Programme",
+    "url": "https://creativesunite.eu/article/africaeurope-call-opens-for-audio-visual-upskilling-projects",
+    "who": "Non-profit; For-profit",
+    "why_money": "Skills development"
    }
   ],
   "https://creativesunite.eu/article/creative-ecosystems-in-motion": [],
@@ -1380,6 +1406,32 @@
    }
   ],
   "https://creativesunite.eu/article/henriette-waal-funding-creativity-like-an-ecosystem": [],
+  "https://creativesunite.eu/article/incubator-capacity-building-retreat-for-european-cultural-cooperation": [
+   {
+    "activity_type": "Training; Residency",
+    "amount_eur": null,
+    "amount_note": "No funding amount or costs are stated on the page; it does not say whether the retreat, travel or accommodation are covered or whether a participation fee applies.",
+    "apply_url": "",
+    "change": "new",
+    "country": "Italy",
+    "deadline": "2027-01-29",
+    "first_seen": "2026-12-19",
+    "flags": "No direct application link on page; eligibility criteria not stated on page; costs and funding coverage not stated",
+    "keywords": "Arts; CCI's; Education; Interdisciplinary art practices; Research; Cultural Heritage",
+    "location": "San Martino Valle Caudina, Italy (Convento di Santa Caterina)",
+    "opens": "",
+    "organizer": "European Network of Cultural Centres (ENCC)",
+    "phase": "",
+    "published": "2026-12-18",
+    "sector": "All CCS; Cross-sectoral",
+    "source": "Creatives Unite – news",
+    "summary": "A capacity-building training programme for European cultural project writing, culminating in a 4-day intensive consultancy retreat in southern Italy where participants pitch and refine project ideas with international experts. The 2027 edition focuses on equitable, decolonial cooperation and partnerships.",
+    "title": "Incubator 2027 — Capacity-Building Retreat for European Cultural Cooperation",
+    "url": "https://creativesunite.eu/article/incubator-capacity-building-retreat-for-european-cultural-cooperation",
+    "who": "Self-employed; Non-profit",
+    "why_money": "Skills development; Mobility"
+   }
+  ],
   "https://creativesunite.eu/article/jury-names-finalists-for-first-simone-veil-prize-honoring-jewish-heritage": [],
   "https://creativesunite.eu/article/museums-are-already-using-ai-most-have-no-policy-for-it": [],
   "https://creativesunite.eu/article/sharpe-2027-apply-to-play": [
@@ -1778,7 +1830,7 @@
     "amount_eur": 127500,
     "amount_note": "Up to EUR 127,500 per project in EIT funding; total call budget EUR 1,275,000 for up to 10 projects; EIT Culture & Creativity financial support may reimburse up to 100% of total eligible project costs. No application fee mentioned.",
     "apply_url": "https://wkf.ms/48uiHob",
-    "change": "changed",
+    "change": "unchanged",
     "country": "All Countries",
     "deadline": "2027-01-25",
     "first_seen": "2026-12-07",
@@ -2316,7 +2368,7 @@
     "amount_eur": null,
     "amount_note": "Residency provided free of charge, return travel to Benin covered, plus a stipend of 1,000 GBP per resident. Application fee not stated.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2027-01-04",
     "first_seen": "2026-12-18",
@@ -4193,7 +4245,7 @@
     "amount_eur": null,
     "amount_note": "Production grant of up to 2,000,000 JPY per selected project depending on scope, with the final amount set after review of the submitted budget; operational support with accommodation arrangements, field research and installation coordination. Application fee of ¥1,500 JPY per project proposal (max. two proposals per applicant), paid by credit card via Square (required for international applicants) or domestic bank transfer in Japan; bank charges and taxes/withholding for overseas applicants follow Japanese regulations.",
     "apply_url": "",
-    "change": "changed",
+    "change": "unchanged",
     "country": "",
     "deadline": "2027-01-05",
     "first_seen": "2026-12-07",
@@ -4605,6 +4657,32 @@
   "https://www.accioncultural.es/media/2026/PICE/2/Residencias-ResDef-2.pdf.pdf": [],
   "https://www.accioncultural.es/media/2026/PICE/2/Residencias-ResProv-2.pdf": [],
   "https://www.accioncultural.es/media/2026/PICE/3/RES2026-03.pdf": [],
+  "https://www.artconnect.com/farm-studio-fP1doI4GIowZejUf6QDh1": [
+   {
+    "activity_type": "Residency",
+    "amount_eur": null,
+    "amount_note": "The residency costs the artist 850 USD (non-EUR); a non-refundable deposit of 200 USD is required to hold a place. The studio covers accommodation (private room or tent), three vegetarian meals daily, tea, studio space, workshops, a presentation, an exhibition opportunity, invitation letter, local sightseeing, internet, electricity, basic kitchen, B/W printer, first aid kit and basic tools. Artists pay for travel, visa, art materials, insurance and costs outside the residency.",
+    "apply_url": "https://farmingstudio.wordpress.com/art-residency/",
+    "change": "new",
+    "country": "",
+    "deadline": "",
+    "first_seen": "2026-12-19",
+    "flags": "Outside SYNM's countries (India); fees in USD, no EUR equivalent stated; residency dates listed for October–December 2027 only, while the text says residencies run October to end of February; ongoing applications with no fixed deadline; No deadline found",
+    "keywords": "Visual arts; Performing arts; Literature; Music; Crafts; Interdisciplinary art practices",
+    "location": "Sirohi, Rajasthan, India",
+    "opens": "",
+    "organizer": "Farm Studio (Foundation)",
+    "phase": "",
+    "published": "",
+    "sector": "All CCS",
+    "source": "ArtConnect – opportunities",
+    "summary": "An international artist residency in rural Rajasthan, India, open to artists of all disciplines, researchers, curators and critics. Selected residents stay in a private room or tent, receive meals, studio space and an exhibition opportunity, and are asked to pay a residency fee.",
+    "title": "Farm Studio International Artist Residency",
+    "url": "https://www.artconnect.com/farm-studio-fP1doI4GIowZejUf6QDh1",
+    "who": "Self-employed",
+    "why_money": "Project"
+   }
+  ],
   "https://www.artconnect.com/golden-fleece-award-_x-YgfPutZTho0ywatMZk": [],
   "https://www.artconnect.com/obras-reesidencies-pDoca4_lxhV195i7P3k7z": [
    {
@@ -8243,7 +8321,7 @@
     "amount_eur": null,
     "amount_note": "Stipend of $1,500 per artist; international artists may receive up to an additional $1,000 toward travel and visa costs (USD). Lodging in college dormitories is provided for the individual artist. Materials, food, shipping and transport costs are not covered. No application fee stated (fees listed as FREE).",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-19",
     "first_seen": "2026-12-18",
@@ -8503,7 +8581,7 @@
     "amount_eur": null,
     "amount_note": "USD 3,500 seed funding per selected project (up to seven projects), plus curatorial development and partnership support; no application fee (listed as FREE).",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2027-02-01",
     "first_seen": "2026-12-18",
@@ -8555,7 +8633,7 @@
     "amount_eur": null,
     "amount_note": "Entry fee applies (Yes); fee covers submission of up to 4 images, with extra images at additional cost. No reward amount stated. Photographers retain all rights to their work.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-19",
     "first_seen": "2026-12-18",
@@ -8783,6 +8861,32 @@
     "why_money": "Skills development; Mobility"
    }
   ],
+  "https://www.artconnect.com/opportunity/MUmIusf2zZc7cEoKt2nEH": [
+   {
+    "activity_type": "",
+    "amount_eur": null,
+    "amount_note": "£3,000 artist fee plus a £3,000 production budget; application is free. Figures given in GBP, not converted to EUR.",
+    "apply_url": "",
+    "change": "new",
+    "country": "",
+    "deadline": "2026-12-20",
+    "first_seen": "2026-12-19",
+    "flags": "Deadline 20 Dec 2026 at 11:00 UTC, only one day after this page was checked; eligibility limited to artists with a link to Essex or strong interest in Essex; must be 18+; no direct apply link shown on page; location outside SYNM's listed countries (England, UK); sector: 'Design' is not a SYNM label",
+    "keywords": "Visual arts; Contemporary art; Design; Crafts; Environment; Research",
+    "location": "Essex, England",
+    "opens": "",
+    "organizer": "Focal Point Gallery",
+    "phase": "",
+    "published": "",
+    "sector": "Visual Arts; Artistic Crafts",
+    "source": "ArtConnect – opportunities",
+    "summary": "Focal Point Gallery and Wyn invite artists with a connection to, or strong interest in, Essex to develop a new object-based commission for Wyn's third edition, spotlighting Essex as an emerging wine region. The selected artist will create a work responding to Essex's environmental, cultural and social changes, applied to 100 bottles of Essex wine.",
+    "title": "Wyn Open Call Edition III: Winemaking in Essex",
+    "url": "https://www.artconnect.com/opportunity/MUmIusf2zZc7cEoKt2nEH",
+    "who": "Self-employed",
+    "why_money": "Project"
+   }
+  ],
   "https://www.artconnect.com/opportunity/Mq5QyuWCq2zi27uJILlGS": [
    {
     "activity_type": "Residency",
@@ -8939,6 +9043,32 @@
     "why_money": "Project"
    }
   ],
+  "https://www.artconnect.com/opportunity/QAnMRJkYQjTyn-ObsFp7u": [
+   {
+    "activity_type": "Fair/ Exhibition/ Festival",
+    "amount_eur": null,
+    "amount_note": "No fee or reward is stated; the page lists fees as FREE, and attendance at the screening is optional.",
+    "apply_url": "",
+    "change": "new",
+    "country": "",
+    "deadline": "2026-12-20",
+    "first_seen": "2026-12-19",
+    "flags": "Outside SYNM's countries (United Kingdom); no apply link listed on the page; no reward, funding or eligibility detail beyond film length and rights",
+    "keywords": "Film; Visual arts; Contemporary art; Interdisciplinary art practices; Digital arts",
+    "location": "London, UK",
+    "opens": "",
+    "organizer": "Sonderhaus",
+    "phase": "",
+    "published": "",
+    "sector": "Audiovisual - Film, TV & Radio; Visual Arts",
+    "source": "ArtConnect – opportunities",
+    "summary": "An open call for short films of one to fifteen minutes to be shown in a monthly artist-led screening series at Pop Brixton in London. The programme is curated around a shared theme and covers experimental film, documentary, artists' moving image, animation, fiction and hybrid practices.",
+    "title": "Sonderhaus Film Club",
+    "url": "https://www.artconnect.com/opportunity/QAnMRJkYQjTyn-ObsFp7u",
+    "who": "",
+    "why_money": ""
+   }
+  ],
   "https://www.artconnect.com/opportunity/QtBEF-6obm8qAEraq-aBN": [
    {
     "activity_type": "Fair/ Exhibition/ Festival",
@@ -9069,6 +9199,32 @@
     "why_money": "Project; Skills development"
    }
   ],
+  "https://www.artconnect.com/opportunity/WeSCz8siZLf41eAt0YFKx": [
+   {
+    "activity_type": "Fair/ Exhibition/ Festival",
+    "amount_eur": 12200,
+    "amount_note": "Grant up to 2,000,000 JPY per selected project; an application fee applies (amount not stated).",
+    "apply_url": "",
+    "change": "new",
+    "country": "",
+    "deadline": "2026-12-22",
+    "first_seen": "2026-12-19",
+    "flags": "Outside SYNM's countries (Japan); deadline listed at 08:00 UTC; apply link not visible on page; application fee amount not stated; eligibility details limited",
+    "keywords": "Visual arts; Performing arts; Sculpting; Environment; Contemporary art; Interdisciplinary art practices",
+    "location": "Sado Island, Japan",
+    "opens": "",
+    "organizer": "Sado Art",
+    "phase": "",
+    "published": "",
+    "sector": "Visual Arts",
+    "source": "ArtConnect – opportunities",
+    "summary": "An open call for proposals for the 2027 Sado Island Galaxy Art Festival, inviting contemporary art projects that engage with Sado's history, natural environment, island geopolitics, and global issues like climate change. Only 4–5 proposals will be selected; works must be removed by November 2027.",
+    "title": "Sado Island Galaxy Art Festival 2027",
+    "url": "https://www.artconnect.com/opportunity/WeSCz8siZLf41eAt0YFKx",
+    "who": "",
+    "why_money": "Project"
+   }
+  ],
   "https://www.artconnect.com/opportunity/WgYyz90DbGQDk3sWvE-j6": [
    {
     "activity_type": "Fair/ Exhibition/ Festival",
@@ -9119,6 +9275,32 @@
     "url": "https://www.artconnect.com/opportunity/X-K9MESHNY8MWqPqngor6",
     "who": "Self-employed",
     "why_money": "Structural operations"
+   }
+  ],
+  "https://www.artconnect.com/opportunity/X43ugHpulGLTooBl6ko6-": [
+   {
+    "activity_type": "Fair/ Exhibition/ Festival",
+    "amount_eur": null,
+    "amount_note": "Application fee: €25 early bird until 31 October 2026, €35 from 1 November 2026, covering one application with up to three works. No prize money or stipend stated; for selected artists no additional exhibition, printing or installation fees apply, with one 30 × 40 cm print produced locally per artist, installation, online presentation, PDF catalogue and documentation included. Physical attendance is optional and not funded; payment does not guarantee selection.",
+    "apply_url": "https://www.castelloart.com/latent-apply",
+    "change": "new",
+    "country": "Italy",
+    "deadline": "2026-12-20",
+    "first_seen": "2026-12-19",
+    "flags": "Organizer named both as ORAC Gallery (ArtConnect) and A Space Gallery; eligibility excludes entirely AI-generated images, AI-assisted work must be disclosed; attendance at the exhibition is optional and travel costs are not covered; selection announced by 27 December 2026 (typo in page as '27December')",
+    "keywords": "Photography; Visual arts; Digital arts and new media; Contemporary art; Illustration; Curatorial and cross-disciplinary work",
+    "location": "Venice, Italy",
+    "opens": "",
+    "organizer": "A Space Gallery (listed on ArtConnect as ORAC Gallery); curated by Monika Turczyńska",
+    "phase": "",
+    "published": "",
+    "sector": "Visual Arts; Audiovisual - Film, TV & Radio",
+    "source": "ArtConnect – opportunities",
+    "summary": "An international open call for photographers and digital artists for a curated exhibition in Venice on 9–10 January 2027, exploring what remains invisible before an image becomes visible. Up to 12 artists are selected; each selected work is printed locally in Venice and shown without shipping or extra exhibition fees.",
+    "title": "MINORIA — LATENT | Photography & Digital Art — Venice 2027",
+    "url": "https://www.artconnect.com/opportunity/X43ugHpulGLTooBl6ko6-",
+    "who": "Self-employed",
+    "why_money": "Project"
    }
   ],
   "https://www.artconnect.com/opportunity/X5B9Tv8-d2HbxhNxT_X0C": [
@@ -9327,6 +9509,58 @@
     "url": "https://www.artconnect.com/opportunity/eTM0SeJmaUfLG5zHJoHqS",
     "who": "Self-employed",
     "why_money": "Project; Research and development"
+   }
+  ],
+  "https://www.artconnect.com/opportunity/eXZqdgOjWo4yNHm88u9DJ": [
+   {
+    "activity_type": "Residency",
+    "amount_eur": 900,
+    "amount_note": "Monthly residency fees in EUR: São João shared bathroom 900€; São João larger room private bathroom 1,000€; Casa da Avó 1,000€; Casa da Padaria 1,000€; Casa Buinho whole house 1,300€. Fees cover running costs only; no stipend or grant mentioned. Deposit refundable only with 5 months' notice.",
+    "apply_url": "",
+    "change": "new",
+    "country": "Portugal",
+    "deadline": "2026-12-20",
+    "first_seen": "2026-12-19",
+    "flags": "Page states rolling applications with no fixed deadline but also shows a deadline of Dec 20 2026; no direct apply URL on page; artists must self-fund; deposit refundable only with 5 months' notice",
+    "keywords": "Arts; Digital fabrication; Crafts; Textiles; Research; Visual arts",
+    "location": "Messejana, Portugal",
+    "opens": "",
+    "organizer": "Buinho",
+    "phase": "",
+    "published": "",
+    "sector": "Visual Arts; Design & Fashion; Artistic Crafts; Architecture",
+    "source": "ArtConnect – opportunities",
+    "summary": "A residency at Buinho, a non-profit creative hub and FabLab in Messejana, southern Portugal, for artists, makers, writers and researchers. The early-year 2027 call covers residencies of two weeks to two months starting between January and June 2027, with fees covering running costs only.",
+    "title": "Buinho FabLab Artist Residency 2027 — Alentejo, Portugal",
+    "url": "https://www.artconnect.com/opportunity/eXZqdgOjWo4yNHm88u9DJ",
+    "who": "Self-employed",
+    "why_money": "Project; Research and development"
+   }
+  ],
+  "https://www.artconnect.com/opportunity/ejiyhMNydHVJGYwOKSbZk": [
+   {
+    "activity_type": "Fair/ Exhibition/ Festival",
+    "amount_eur": null,
+    "amount_note": "Rewards listed only as \"Yes\", no amount stated; travel support capped at 100 EUR; application fees: Yes (amount not stated); submissions via Picter",
+    "apply_url": "",
+    "change": "new",
+    "country": "Spain",
+    "deadline": "2026-12-20",
+    "first_seen": "2026-12-19",
+    "flags": "Direct apply link missing (apply via Picter); application fee amount not stated; rewards amount not stated; eligibility limited to analog photography projects and travel to Barcelona",
+    "keywords": "Photography; Visual arts; Contemporary art; Printmaking",
+    "location": "Vilassar de Dalt, Barcelona",
+    "opens": "",
+    "organizer": "Associació Fotogràfica Espaifoto (Revela't Contemporary Analog Photography Festival)",
+    "phase": "",
+    "published": "",
+    "sector": "Visual Arts",
+    "source": "ArtConnect – opportunities",
+    "summary": "International open call for analog photography projects on the theme \"Timeless\", exploring time, permanence and memory through film and photochemical processes. Three selected projects will be exhibited in the festival programme in Vilassar de Dalt, near Barcelona, in September 2027.",
+    "title": "Revela't 2027 Open Call – Analog Photography Projects",
+    "url": "https://www.artconnect.com/opportunity/ejiyhMNydHVJGYwOKSbZk",
+    "who": "Self-employed",
+    "why_money": "Project"
    }
   ],
   "https://www.artconnect.com/opportunity/f-XGvwGHDOJ27ePgEApK8": [
@@ -9613,6 +9847,32 @@
     "why_money": "Skills development"
    }
   ],
+  "https://www.artconnect.com/opportunity/j3_L_pwh3xEkhZvM6aDwb": [
+   {
+    "activity_type": "Residency",
+    "amount_eur": null,
+    "amount_note": "An application fee applies (listed as 'Fees: Yes', amount not stated). Residency includes private rooms, shared bathrooms, four on-site studios, three daily home-cooked vegetarian meals, and access to a village art gallery and pottery studios; no stipend, travel or production budget is mentioned.",
+    "apply_url": "",
+    "change": "new",
+    "country": "",
+    "deadline": "2026-12-22",
+    "first_seen": "2026-12-19",
+    "flags": "Outside SYNM's countries (India); application fee stated but amount not given; no direct apply link on page",
+    "keywords": "Visual arts; Interdisciplinary art practices; Textiles; Crafts; Research; Cultural Heritage",
+    "location": "Rajasthan, India",
+    "opens": "",
+    "organizer": "Farm Studio International Artist Residency",
+    "phase": "",
+    "published": "",
+    "sector": "All CCS",
+    "source": "ArtConnect – opportunities",
+    "summary": "Three month-long residency sessions in late 2027 at Farm Studio in rural Rajasthan, open to artists of any discipline as well as researchers, curators and critics. Residents receive private rooms, studio space and meals, with optional community workshops, an artist talk and a final presentation.",
+    "title": "International Artist Residency - India 2027",
+    "url": "https://www.artconnect.com/opportunity/j3_L_pwh3xEkhZvM6aDwb",
+    "who": "Self-employed",
+    "why_money": "Mobility"
+   }
+  ],
   "https://www.artconnect.com/opportunity/j6jBmEgHiO42mBb_obkNC": [
    {
     "activity_type": "Fair/ Exhibition/ Festival",
@@ -9715,6 +9975,32 @@
     "url": "https://www.artconnect.com/opportunity/mgVUWs-I6SiB67x7oZkAI",
     "who": "",
     "why_money": ""
+   }
+  ],
+  "https://www.artconnect.com/opportunity/mjxA1jycAMpvp-fzeYbzE": [
+   {
+    "activity_type": "Fair/ Exhibition/ Festival",
+    "amount_eur": null,
+    "amount_note": "No fee or stipend stated; the page notes that artists must camp and that fees of £150–£500 cover travel and materials (GBP, not EUR).",
+    "apply_url": "",
+    "change": "new",
+    "country": "",
+    "deadline": "2026-12-21",
+    "first_seen": "2026-12-19",
+    "flags": "Festival location not stated on page; fees are in GBP; artists must camp; page suggests previous open call participants are unlikely to be accepted; apply link not captured (button present but no direct URL)",
+    "keywords": "Visual arts; Performing arts; Film; Music; Interdisciplinary art practices",
+    "location": "",
+    "opens": "",
+    "organizer": "SUPERNORMAL",
+    "phase": "",
+    "published": "",
+    "sector": "Cross-sectoral",
+    "source": "ArtConnect – opportunities",
+    "summary": "An open call inviting artists to bring experimental, risk-taking work — film, workshops, art, installations or music — to the Supernormal 2027 camping festival programme. The call is aimed at self-sufficient artists who need little production support.",
+    "title": "Supernormal 2027 - Your Indecent Proposal",
+    "url": "https://www.artconnect.com/opportunity/mjxA1jycAMpvp-fzeYbzE",
+    "who": "Self-employed",
+    "why_money": "Project"
    }
   ],
   "https://www.artconnect.com/opportunity/oAmMtXhj0z61Nux7tmjEj": [
@@ -9821,6 +10107,32 @@
     "why_money": "Research and development"
    }
   ],
+  "https://www.artconnect.com/opportunity/p9oEz0fAI8UOnNAHnwv01": [
+   {
+    "activity_type": "Fair/ Exhibition/ Festival",
+    "amount_eur": null,
+    "amount_note": "Winner receives CHF 10,000; four other finalists each receive CHF 1,000 (amounts in CHF, not EUR). All five finalists also get production and curatorial support and help with travel and accommodation to attend the Geneva programme. Applications are free of charge. Two works go to the AOYF Collection.",
+    "apply_url": "",
+    "change": "new",
+    "country": "",
+    "deadline": "2026-12-20",
+    "first_seen": "2026-12-19",
+    "flags": "Amounts are in CHF, not EUR; direct application link not shown on page (only an ArtConnect apply button); two works transferred to AOYF Collection per the 'know before you apply' list; Outside SYNM's countries (Switzerland)",
+    "keywords": "Photography; Visual arts; Contemporary art; Research; Digital arts and new media",
+    "location": "Geneva, Switzerland",
+    "opens": "",
+    "organizer": "Act On Your Future Foundation (AOYF) with the Centre de la photographie Genève (CPG)",
+    "phase": "",
+    "published": "",
+    "sector": "Visual Arts",
+    "source": "ArtConnect – opportunities",
+    "summary": "An international photography prize on the theme \"Post-Truth: Reality in Question,\" in which five finalists are selected to show their work in a collective exhibition at the Centre de la photographie Genève in summer 2027. The winner receives CHF 10,000 and the other four finalists CHF 1,000 each, with production, curatorial and travel support for all five.",
+    "title": "7th AOYF Human Rights Photography Prize",
+    "url": "https://www.artconnect.com/opportunity/p9oEz0fAI8UOnNAHnwv01",
+    "who": "Self-employed",
+    "why_money": "Project"
+   }
+  ],
   "https://www.artconnect.com/opportunity/qKOwZhlvL5LLvoNTt5RRs": [
    {
     "activity_type": "Training",
@@ -9922,6 +10234,32 @@
     "title": "Amsterdam Light Festival EDITION 16 (2027-2028)",
     "url": "https://www.artconnect.com/opportunity/yHViKQYweIKeb3rUSUS0j",
     "who": "Self-employed",
+    "why_money": "Project"
+   }
+  ],
+  "https://www.artconnect.com/opportunity/yzy1phrWDrZW1N6U6x4af": [
+   {
+    "activity_type": "Fair/ Exhibition/ Festival",
+    "amount_eur": null,
+    "amount_note": "Application fee applies (amount not stated); fee waived for students and at-risk artists; top award includes up to a 4-week Kranj residency; no monetary value stated",
+    "apply_url": "",
+    "change": "new",
+    "country": "Slovenia",
+    "deadline": "2026-12-21",
+    "first_seen": "2026-12-19",
+    "flags": "Application fee amount not stated; no direct apply link on page; eligibility mentions a category of textile craft makers under 29 without clarifying terms",
+    "keywords": "Textiles; Visual arts; Crafts; Contemporary art; Design; Interdisciplinary art practices",
+    "location": "Kranj, Tržič, Škofja Loka and Jesenice",
+    "opens": "",
+    "organizer": "BIEN",
+    "phase": "",
+    "published": "",
+    "sector": "Artistic Crafts; Visual Arts; Design & Fashion",
+    "source": "ArtConnect – opportunities",
+    "summary": "Open call for artists, designers and researchers to take part in the textile art biennial BIEN 2027, held in four Slovenian cities. Applicants submit three textile or textile-referencing works from the last three years on the theme 'Traces of Grace'.",
+    "title": "Textile Art Biennial BIEN 2027",
+    "url": "https://www.artconnect.com/opportunity/yzy1phrWDrZW1N6U6x4af",
+    "who": "Self-employed; For-profit; Non-profit",
     "why_money": "Project"
    }
   ],
@@ -10169,6 +10507,7 @@
   ],
   "https://www.circostrada.org/en/news/outdoor-arts-portugal-showcase-2026": [],
   "https://www.circostrada.org/en/news/platform-coproduction-support-programme-supporting": [],
+  "https://www.circostrada.org/en/news/two-urgent-calls-support-germanys-circus-scene": [],
   "https://www.circostrada.org/en/news/winterfest-26-salzburg-programme": [],
   "https://www.circostrada.org/en/news/zeit-fur-zirkus-nuit-cirque-germany-call-program": [
    {
@@ -11686,7 +12025,7 @@
     "amount_eur": null,
     "amount_note": "Maximum grant is 35% of eligible expenses; sum determined per application based on the budget. Total round budget €205,000. No application fee mentioned. Quotes obligatory for expenses over €1,000; Fair Pay remuneration for the artist required when a publisher is involved.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "Netherlands",
     "deadline": "2026-07-30",
     "first_seen": "2026-12-18",
@@ -11712,7 +12051,7 @@
     "amount_eur": null,
     "amount_note": "Amounts vary by the location and duration of the residency; the fund pays living space, working space and resident support directly to the residency; applicants must contribute at least 10% of the amount set by the fund, which is already included in the fund's contribution; grants for residents in the Caribbean part of the Kingdom may be higher to cover travel costs; no application fee is mentioned.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "Netherlands",
     "deadline": "2027-08-27",
     "first_seen": "2026-12-18",
@@ -11795,7 +12134,7 @@
     "amount_eur": null,
     "amount_note": "No amount, fee, or budget details are stated on this page.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "Netherlands",
     "deadline": "",
     "first_seen": "2026-12-18",
@@ -11819,7 +12158,7 @@
     "amount_eur": null,
     "amount_note": "",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "",
     "first_seen": "2026-12-18",
@@ -11839,6 +12178,7 @@
     "why_money": ""
    }
   ],
+  "https://www.mondriaanfonds.nl/en/current/news/new-regional-agent-east/": [],
   "https://www.mondriaanfonds.nl/en/current/news/save-the-date-mondriaan-fund-x-atelier-neerlandais/": [],
   "https://www.mondriaanfonds.nl/en/current/news/temporary-closure-of-application-forms-31-december-7-january/": [],
   "https://www.mondriaanfonds.nl/en/current/news/visitation-committee-commends-well-connected-network-of-national-cultural-funds/": [],
@@ -12237,7 +12577,9 @@
    "https://creativesunite.eu/article/jury-names-finalists-for-first-simone-veil-prize-honoring-jewish-heritage",
    "https://creativesunite.eu/article/encc-is-looking-for-new-interns",
    "https://creativesunite.eu/article/europe-beyond-open-call-to-shape-the-programme-in-katowice",
-   "https://creativesunite.eu/article/sharpe-2027-apply-to-play"
+   "https://creativesunite.eu/article/sharpe-2027-apply-to-play",
+   "https://creativesunite.eu/article/africaeurope-call-opens-for-audio-visual-upskilling-projects",
+   "https://creativesunite.eu/article/incubator-capacity-building-retreat-for-european-cultural-cooperation"
   ],
   "https://culturalfoundation.eu/": [
    "https://culturalfoundation.eu/stories/ali-haydar-yesilyurt-photography/",
@@ -12730,7 +13072,18 @@
    "https://www.artconnect.com/opportunity/-GCCA-FdBnEAfLnmmEK0_",
    "https://www.artconnect.com/opportunity/ATKbJnhfS6dgqzdoRCWTx",
    "https://www.artconnect.com/opportunity/3hucJvjS7GfOQCtNLaI8H",
-   "https://www.artconnect.com/opportunity/BH2U4uzmJtYGP2dTYEVeP"
+   "https://www.artconnect.com/opportunity/BH2U4uzmJtYGP2dTYEVeP",
+   "https://www.artconnect.com/opportunity/MUmIusf2zZc7cEoKt2nEH",
+   "https://www.artconnect.com/opportunity/QAnMRJkYQjTyn-ObsFp7u",
+   "https://www.artconnect.com/opportunity/p9oEz0fAI8UOnNAHnwv01",
+   "https://www.artconnect.com/opportunity/ejiyhMNydHVJGYwOKSbZk",
+   "https://www.artconnect.com/opportunity/X43ugHpulGLTooBl6ko6-",
+   "https://www.artconnect.com/opportunity/eXZqdgOjWo4yNHm88u9DJ",
+   "https://www.artconnect.com/opportunity/yzy1phrWDrZW1N6U6x4af",
+   "https://www.artconnect.com/opportunity/mjxA1jycAMpvp-fzeYbzE",
+   "https://www.artconnect.com/opportunity/WeSCz8siZLf41eAt0YFKx",
+   "https://www.artconnect.com/opportunity/j3_L_pwh3xEkhZvM6aDwb",
+   "https://www.artconnect.com/farm-studio-fP1doI4GIowZejUf6QDh1"
   ],
   "https://www.artscouncil.ie/funding/": [
    "https://artscouncil.ie/funding-opportunities/artist-in-the-community-scheme-round-1/",
@@ -12770,7 +13123,8 @@
    "https://www.circostrada.org/en/news/job-opportunity-general-manager-irish-aerial-creation%22gt%3Bview%3C?page=6",
    "https://www.circostrada.org/en/news/job-opportunity-general-manager-irish-aerial-creation%22gt%3Bview%3C?page=7",
    "https://www.circostrada.org/en/news/job-opportunity-general-manager-irish-aerial-creation%22gt%3Bview%3C?page=8",
-   "https://www.circostrada.org/en/news/job-opportunity-general-manager-irish-aerial-creation%22gt%3Bview%3C?page=19"
+   "https://www.circostrada.org/en/news/job-opportunity-general-manager-irish-aerial-creation%22gt%3Bview%3C?page=19",
+   "https://www.circostrada.org/en/news/two-urgent-calls-support-germanys-circus-scene"
   ],
   "https://www.dgartes.gov.pt/en": [
    "https://www.dgartes.gov.pt/en/noticia/10529"
@@ -12922,7 +13276,8 @@
    "https://www.mondriaanfonds.nl/en/current/news/new-chairman-for-the-advisory-committees-2/",
    "https://www.mondriaanfonds.nl/en/current/news/new-provenance-research/",
    "https://www.mondriaanfonds.nl/en/apply-for-a-grant/grants/publication-2/",
-   "https://www.mondriaanfonds.nl/en/apply-for-a-grant/grants/residency/"
+   "https://www.mondriaanfonds.nl/en/apply-for-a-grant/grants/residency/",
+   "https://www.mondriaanfonds.nl/en/current/news/new-regional-agent-east/"
   ],
   "https://www.musicestonia.eu/": [
    "https://www.musicestonia.eu/sundmused"
@@ -13169,7 +13524,7 @@
    "first_seen": "2026-12-07T12:24:55+00:00",
    "hash": "85954d002469b1a7915c",
    "last_changed": "2026-12-07T12:24:55+00:00",
-   "last_checked": "2026-12-18T06:49:55+00:00"
+   "last_checked": "2026-12-19T06:42:43+00:00"
   },
   "https://callforcurators.com/a-brief-history-of-curating-new-media-art/": {
    "first_seen": "2026-12-08T07:12:09+00:00",
@@ -13197,9 +13552,9 @@
   },
   "https://callforcurators.com/call/sac-international-curatorial-residency-program-2027/": {
    "first_seen": "2026-12-07T12:25:01+00:00",
-   "hash": "fd86f50b6692c55eeca1",
-   "last_changed": "2026-12-18T06:49:59+00:00",
-   "last_checked": "2026-12-18T06:49:59+00:00"
+   "hash": "68f58034943d4f546160",
+   "last_changed": "2026-12-19T06:42:48+00:00",
+   "last_checked": "2026-12-19T06:42:48+00:00"
   },
   "https://callforcurators.com/casco-art-institute-working-for-the-commons/": {
    "first_seen": "2026-12-07T12:27:12+00:00",
@@ -13349,7 +13704,13 @@
    "first_seen": "2026-12-07T12:26:00+00:00",
    "hash": "799962bcdffd7875ab49",
    "last_changed": "2026-12-07T12:26:00+00:00",
-   "last_checked": "2026-12-18T06:50:46+00:00"
+   "last_checked": "2026-12-19T06:43:29+00:00"
+  },
+  "https://creativesunite.eu/article/africaeurope-call-opens-for-audio-visual-upskilling-projects": {
+   "first_seen": "2026-12-19T06:44:56+00:00",
+   "hash": "74a0ee9027d20fd01c3b",
+   "last_changed": "2026-12-19T06:44:56+00:00",
+   "last_checked": "2026-12-19T06:44:56+00:00"
   },
   "https://creativesunite.eu/article/creative-ecosystems-in-motion": {
    "first_seen": "2026-12-07T12:33:08+00:00",
@@ -13374,6 +13735,12 @@
    "hash": "956d20ce2ae21f5c0687",
    "last_changed": "2026-12-07T12:33:35+00:00",
    "last_checked": "2026-12-07T12:33:35+00:00"
+  },
+  "https://creativesunite.eu/article/incubator-capacity-building-retreat-for-european-cultural-cooperation": {
+   "first_seen": "2026-12-19T06:45:00+00:00",
+   "hash": "4a5260f0c3c860c82fab",
+   "last_changed": "2026-12-19T06:45:00+00:00",
+   "last_checked": "2026-12-19T06:45:00+00:00"
   },
   "https://creativesunite.eu/article/jury-names-finalists-for-first-simone-veil-prize-honoring-jewish-heritage": {
    "first_seen": "2026-12-07T12:33:39+00:00",
@@ -13499,7 +13866,7 @@
    "first_seen": "2026-12-07T12:32:34+00:00",
    "hash": "b427c59829645a0d9892",
    "last_changed": "2026-12-09T07:44:31+00:00",
-   "last_checked": "2026-12-18T06:51:52+00:00"
+   "last_checked": "2026-12-19T06:44:46+00:00"
   },
   "https://cultureactioneurope.org/news/200-cultural-organisations-oppose-proposed-cuts-to-creative-europe/": {
    "first_seen": "2026-12-07T12:35:15+00:00",
@@ -13637,7 +14004,7 @@
    "first_seen": "2026-12-07T12:26:07+00:00",
    "hash": "f1888699c33b5f8ea123",
    "last_changed": "2026-12-18T06:50:51+00:00",
-   "last_checked": "2026-12-18T06:50:51+00:00"
+   "last_checked": "2026-12-19T06:43:34+00:00"
   },
   "https://eit-culture-creativity.eu/your-opportunities/calls-funding/seasonal-schools-creative-entrepreneurship": {
    "first_seen": "2026-12-07T12:32:41+00:00",
@@ -13895,7 +14262,7 @@
    "first_seen": "2026-12-07T12:25:08+00:00",
    "hash": "5e08d2ae03b036cc1cad",
    "last_changed": "2026-12-10T07:50:35+00:00",
-   "last_checked": "2026-12-18T06:50:07+00:00"
+   "last_checked": "2026-12-19T06:42:54+00:00"
   },
   "https://musicfinland.fi/en/news/finnish-acts-at-wtf-viva-sounds-26": {
    "first_seen": "2026-12-09T07:54:46+00:00",
@@ -15131,19 +15498,19 @@
    "first_seen": "2026-12-07T12:25:50+00:00",
    "hash": "9c3e80a58d9f061f6007",
    "last_changed": "2026-12-07T12:25:50+00:00",
-   "last_checked": "2026-12-18T06:50:39+00:00"
+   "last_checked": "2026-12-19T06:43:23+00:00"
   },
   "https://sado-art.com/en/news/4499/": {
    "first_seen": "2026-12-07T12:25:30+00:00",
    "hash": "19ce3328a1ef1b0a34c0",
    "last_changed": "2026-12-18T06:50:21+00:00",
-   "last_checked": "2026-12-18T06:50:21+00:00"
+   "last_checked": "2026-12-19T06:43:08+00:00"
   },
   "https://sharpe.sk/artist-application/": {
    "first_seen": "2026-12-07T12:24:49+00:00",
    "hash": "e3dfd803da60f47207b7",
    "last_changed": "2026-12-11T07:41:36+00:00",
-   "last_checked": "2026-12-18T06:49:51+00:00"
+   "last_checked": "2026-12-19T06:42:39+00:00"
   },
   "https://traduki.eu/beschlussfassung-november-2026/": {
    "first_seen": "2026-12-09T07:56:07+00:00",
@@ -15408,6 +15775,12 @@
    "hash": "4295cd08e70c2fa90589",
    "last_changed": "2026-12-11T07:49:02+00:00",
    "last_checked": "2026-12-11T07:49:02+00:00"
+  },
+  "https://www.artconnect.com/farm-studio-fP1doI4GIowZejUf6QDh1": {
+   "first_seen": "2026-12-19T06:44:40+00:00",
+   "hash": "113de99b04d1b3561aac",
+   "last_changed": "2026-12-19T06:44:40+00:00",
+   "last_checked": "2026-12-19T06:44:40+00:00"
   },
   "https://www.artconnect.com/golden-fleece-award-_x-YgfPutZTho0ywatMZk": {
    "first_seen": "2026-12-11T07:44:18+00:00",
@@ -15883,6 +16256,12 @@
    "last_changed": "2026-12-12T07:27:29+00:00",
    "last_checked": "2026-12-12T07:27:29+00:00"
   },
+  "https://www.artconnect.com/opportunity/MUmIusf2zZc7cEoKt2nEH": {
+   "first_seen": "2026-12-19T06:43:59+00:00",
+   "hash": "7fd01d85f5a5a1564d96",
+   "last_changed": "2026-12-19T06:43:59+00:00",
+   "last_checked": "2026-12-19T06:43:59+00:00"
+  },
   "https://www.artconnect.com/opportunity/Mq5QyuWCq2zi27uJILlGS": {
    "first_seen": "2026-12-09T07:43:36+00:00",
    "hash": "2b55a2a494c8be7d99d7",
@@ -15919,6 +16298,12 @@
    "last_changed": "2026-12-15T07:50:10+00:00",
    "last_checked": "2026-12-15T07:50:10+00:00"
   },
+  "https://www.artconnect.com/opportunity/QAnMRJkYQjTyn-ObsFp7u": {
+   "first_seen": "2026-12-19T06:44:03+00:00",
+   "hash": "867a54fab1564b5c6b73",
+   "last_changed": "2026-12-19T06:44:03+00:00",
+   "last_checked": "2026-12-19T06:44:03+00:00"
+  },
   "https://www.artconnect.com/opportunity/QtBEF-6obm8qAEraq-aBN": {
    "first_seen": "2026-12-11T07:44:38+00:00",
    "hash": "0356cda0f9c691dfadd4",
@@ -15949,6 +16334,12 @@
    "last_changed": "2026-12-08T07:12:39+00:00",
    "last_checked": "2026-12-08T07:12:39+00:00"
   },
+  "https://www.artconnect.com/opportunity/WeSCz8siZLf41eAt0YFKx": {
+   "first_seen": "2026-12-19T06:44:31+00:00",
+   "hash": "d8dd2e8c2cf893fe4b94",
+   "last_changed": "2026-12-19T06:44:31+00:00",
+   "last_checked": "2026-12-19T06:44:31+00:00"
+  },
   "https://www.artconnect.com/opportunity/WgYyz90DbGQDk3sWvE-j6": {
    "first_seen": "2026-12-13T07:55:36+00:00",
    "hash": "0b87e9e3752ad9d86c9d",
@@ -15960,6 +16351,12 @@
    "hash": "7b971495eac50f19b625",
    "last_changed": "2026-12-14T08:13:44+00:00",
    "last_checked": "2026-12-14T08:13:44+00:00"
+  },
+  "https://www.artconnect.com/opportunity/X43ugHpulGLTooBl6ko6-": {
+   "first_seen": "2026-12-19T06:44:15+00:00",
+   "hash": "a18399fb884af57dbaea",
+   "last_changed": "2026-12-19T06:44:15+00:00",
+   "last_checked": "2026-12-19T06:44:15+00:00"
   },
   "https://www.artconnect.com/opportunity/X5B9Tv8-d2HbxhNxT_X0C": {
    "first_seen": "2026-12-09T07:43:44+00:00",
@@ -16008,6 +16405,18 @@
    "hash": "577e17a06153b4998262",
    "last_changed": "2026-12-16T06:53:02+00:00",
    "last_checked": "2026-12-16T06:53:02+00:00"
+  },
+  "https://www.artconnect.com/opportunity/eXZqdgOjWo4yNHm88u9DJ": {
+   "first_seen": "2026-12-19T06:44:20+00:00",
+   "hash": "7021250aff5a9000096e",
+   "last_changed": "2026-12-19T06:44:20+00:00",
+   "last_checked": "2026-12-19T06:44:20+00:00"
+  },
+  "https://www.artconnect.com/opportunity/ejiyhMNydHVJGYwOKSbZk": {
+   "first_seen": "2026-12-19T06:44:11+00:00",
+   "hash": "4da55eba6b47b43f9c2d",
+   "last_changed": "2026-12-19T06:44:11+00:00",
+   "last_checked": "2026-12-19T06:44:11+00:00"
   },
   "https://www.artconnect.com/opportunity/f-XGvwGHDOJ27ePgEApK8": {
    "first_seen": "2026-12-09T07:43:40+00:00",
@@ -16069,6 +16478,12 @@
    "last_changed": "2026-12-14T08:13:40+00:00",
    "last_checked": "2026-12-14T08:13:40+00:00"
   },
+  "https://www.artconnect.com/opportunity/j3_L_pwh3xEkhZvM6aDwb": {
+   "first_seen": "2026-12-19T06:44:35+00:00",
+   "hash": "34c2e98f03440589e6e5",
+   "last_changed": "2026-12-19T06:44:35+00:00",
+   "last_checked": "2026-12-19T06:44:35+00:00"
+  },
   "https://www.artconnect.com/opportunity/j6jBmEgHiO42mBb_obkNC": {
    "first_seen": "2026-12-16T06:52:38+00:00",
    "hash": "c716b0a33784cdda80a5",
@@ -16092,6 +16507,12 @@
    "hash": "31544fa69f143b840d53",
    "last_changed": "2026-12-09T07:43:56+00:00",
    "last_checked": "2026-12-09T07:43:56+00:00"
+  },
+  "https://www.artconnect.com/opportunity/mjxA1jycAMpvp-fzeYbzE": {
+   "first_seen": "2026-12-19T06:44:27+00:00",
+   "hash": "5c6ffe31f5b0c429027e",
+   "last_changed": "2026-12-19T06:44:27+00:00",
+   "last_checked": "2026-12-19T06:44:27+00:00"
   },
   "https://www.artconnect.com/opportunity/oAmMtXhj0z61Nux7tmjEj": {
    "first_seen": "2026-12-08T07:12:48+00:00",
@@ -16117,6 +16538,12 @@
    "last_changed": "2026-12-17T06:51:54+00:00",
    "last_checked": "2026-12-17T06:51:54+00:00"
   },
+  "https://www.artconnect.com/opportunity/p9oEz0fAI8UOnNAHnwv01": {
+   "first_seen": "2026-12-19T06:44:07+00:00",
+   "hash": "e6be6596425381605935",
+   "last_changed": "2026-12-19T06:44:07+00:00",
+   "last_checked": "2026-12-19T06:44:07+00:00"
+  },
   "https://www.artconnect.com/opportunity/qKOwZhlvL5LLvoNTt5RRs": {
    "first_seen": "2026-12-11T07:44:30+00:00",
    "hash": "32c4b4db827db53c9bcc",
@@ -16141,11 +16568,17 @@
    "last_changed": "2026-12-07T12:32:24+00:00",
    "last_checked": "2026-12-07T12:32:24+00:00"
   },
+  "https://www.artconnect.com/opportunity/yzy1phrWDrZW1N6U6x4af": {
+   "first_seen": "2026-12-19T06:44:23+00:00",
+   "hash": "04a3ea72cb707864aaa8",
+   "last_changed": "2026-12-19T06:44:23+00:00",
+   "last_checked": "2026-12-19T06:44:23+00:00"
+  },
   "https://www.circostrada.org/en/actions/bounce-professional-development-programme-1": {
    "first_seen": "2026-12-07T12:25:22+00:00",
    "hash": "80cc06a3956a0d64a655",
    "last_changed": "2026-12-12T07:25:16+00:00",
-   "last_checked": "2026-12-18T06:50:16+00:00"
+   "last_checked": "2026-12-19T06:43:03+00:00"
   },
   "https://www.circostrada.org/en/funders-and-partners": {
    "first_seen": "2026-12-07T12:33:49+00:00",
@@ -16261,6 +16694,12 @@
    "last_changed": "2026-12-07T12:34:01+00:00",
    "last_checked": "2026-12-07T12:34:01+00:00"
   },
+  "https://www.circostrada.org/en/news/two-urgent-calls-support-germanys-circus-scene": {
+   "first_seen": "2026-12-19T06:45:11+00:00",
+   "hash": "b439cbebae7c2db35902",
+   "last_changed": "2026-12-19T06:45:11+00:00",
+   "last_checked": "2026-12-19T06:45:11+00:00"
+  },
   "https://www.circostrada.org/en/news/winterfest-26-salzburg-programme": {
    "first_seen": "2026-12-07T12:33:57+00:00",
    "hash": "7413293aa2904a639d47",
@@ -16277,7 +16716,7 @@
    "first_seen": "2026-12-07T12:25:37+00:00",
    "hash": "a71a26eb969b98af6a79",
    "last_changed": "2026-12-07T12:25:37+00:00",
-   "last_checked": "2026-12-18T06:50:30+00:00"
+   "last_checked": "2026-12-19T06:43:13+00:00"
   },
   "https://www.dgartes.gov.pt/en/noticia/10529": {
    "first_seen": "2026-12-09T07:54:25+00:00",
@@ -16289,7 +16728,7 @@
    "first_seen": "2026-12-07T12:25:15+00:00",
    "hash": "4aedab8cf59fd8167c13",
    "last_changed": "2026-12-07T12:25:15+00:00",
-   "last_checked": "2026-12-18T06:50:11+00:00"
+   "last_checked": "2026-12-19T06:42:58+00:00"
   },
   "https://www.egdf.eu/2024-european-video-games-industry-insight-report/": {
    "first_seen": "2026-12-10T08:01:50+00:00",
@@ -16885,6 +17324,12 @@
    "last_changed": "2026-12-18T06:53:39+00:00",
    "last_checked": "2026-12-18T06:53:39+00:00"
   },
+  "https://www.mondriaanfonds.nl/en/current/news/new-regional-agent-east/": {
+   "first_seen": "2026-12-19T06:46:34+00:00",
+   "hash": "7c89c1c9798994ee82db",
+   "last_changed": "2026-12-19T06:46:34+00:00",
+   "last_checked": "2026-12-19T06:46:34+00:00"
+  },
   "https://www.mondriaanfonds.nl/en/current/news/save-the-date-mondriaan-fund-x-atelier-neerlandais/": {
    "first_seen": "2026-12-08T07:17:47+00:00",
    "hash": "dbbc7bff35200df25527",
@@ -16913,7 +17358,7 @@
    "first_seen": "2026-12-07T12:25:43+00:00",
    "hash": "bc5b5e9543f3b7615784",
    "last_changed": "2026-12-09T07:41:37+00:00",
-   "last_checked": "2026-12-18T06:50:35+00:00"
+   "last_checked": "2026-12-19T06:43:18+00:00"
   },
   "https://www.ne-mo.org/news-events/article/call-for-applications-nemo-one-to-one-mentoring-programme-2027/": {
    "first_seen": "2026-12-15T07:51:40+00:00",
