@@ -1230,26 +1230,26 @@
    {
     "activity_type": "Residency",
     "amount_eur": 4000,
-    "amount_note": "Fee of 2,000 EUR and production fee of 2,000 EUR (both subject to applicable taxes), plus accommodation and travel covered by the residency. No application fee mentioned.",
+    "amount_note": "Fee of 2,000 EUR and production fee of 2,000 EUR, both subject to applicable taxes; accommodation and travel also covered. Total in EUR up to 4,000 EUR plus accommodation and travel. Currency: EUR.",
     "apply_url": "",
     "change": "changed",
     "country": "Spain",
     "deadline": "2027-01-31",
     "first_seen": "2026-12-07",
-    "flags": "No direct apply link on page (submission form is on organizer's website); proposals limited to Europe, the Mediterranean and North Africa; application form availability to be checked",
-    "keywords": "Visual arts; Curatorial and cross-disciplinary work; Contemporary art; Research",
+    "flags": "Geographical scope of proposals limited to Europe, Mediterranean and North Africa; no direct apply URL (submission form on organizer's site); individual applicants only (curator)",
+    "keywords": "Visual arts; Contemporary art; Curatorial and cross-disciplinary work",
     "location": "Barcelona, Spain",
     "opens": "",
     "organizer": "Sant Andreu Contemporani, in collaboration with Fabra i Coats – Fàbrica de Creació de Barcelona",
     "phase": "",
-    "published": "",
+    "published": "2026-11-18",
     "sector": "Visual Arts",
     "source": "SAC Curatorial Residency 2027",
-    "summary": "A residency for an international curator based in Barcelona, who joins the jury of the Miquel Casablancas Prize for the Visual Arts in 2027 and later develops a curatorial project with Catalan artists selected from the prize applicants. The resulting exhibition is presented in the curator's country of residence or another international venue.",
+    "summary": "A residency for an international curator who joins the jury of the Miquel Casablancas Prize for the Visual Arts in 2027 and then develops a curatorial project with Catalan artists selected from prize applicants. The exhibition is presented in the curator's country of residence or another international venue.",
     "title": "SAC International Curatorial Residency Program 2027",
     "url": "https://callforcurators.com/call/sac-international-curatorial-residency-program-2027/",
     "who": "Self-employed",
-    "why_money": "Project; Research and development"
+    "why_money": "Project"
    }
   ],
   "https://callforcurators.com/casco-art-institute-working-for-the-commons/": [],
@@ -1308,7 +1308,7 @@
     "amount_eur": 80000,
     "amount_note": "Total call budget €600,000; grants of €20,000 to €80,000 per project, maximum duration 18 months. No application fee mentioned.",
     "apply_url": "https://pops.expertisefrance.fr/sdm/ent2/gen/ficheCsl.action?PCSLID=CSL_2026_yvGEoEb7PJ",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2027-02-08",
     "first_seen": "2026-12-19",
@@ -1412,7 +1412,7 @@
     "amount_eur": null,
     "amount_note": "No funding amount or costs are stated on the page; it does not say whether the retreat, travel or accommodation are covered or whether a participation fee applies.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "Italy",
     "deadline": "2027-01-29",
     "first_seen": "2026-12-19",
@@ -4663,7 +4663,7 @@
     "amount_eur": null,
     "amount_note": "The residency costs the artist 850 USD (non-EUR); a non-refundable deposit of 200 USD is required to hold a place. The studio covers accommodation (private room or tent), three vegetarian meals daily, tea, studio space, workshops, a presentation, an exhibition opportunity, invitation letter, local sightseeing, internet, electricity, basic kitchen, B/W printer, first aid kit and basic tools. Artists pay for travel, visa, art materials, insurance and costs outside the residency.",
     "apply_url": "https://farmingstudio.wordpress.com/art-residency/",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "",
     "first_seen": "2026-12-19",
@@ -8867,7 +8867,7 @@
     "amount_eur": null,
     "amount_note": "£3,000 artist fee plus a £3,000 production budget; application is free. Figures given in GBP, not converted to EUR.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-20",
     "first_seen": "2026-12-19",
@@ -9049,7 +9049,7 @@
     "amount_eur": null,
     "amount_note": "No fee or reward is stated; the page lists fees as FREE, and attendance at the screening is optional.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-20",
     "first_seen": "2026-12-19",
@@ -9205,7 +9205,7 @@
     "amount_eur": 12200,
     "amount_note": "Grant up to 2,000,000 JPY per selected project; an application fee applies (amount not stated).",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-22",
     "first_seen": "2026-12-19",
@@ -9283,7 +9283,7 @@
     "amount_eur": null,
     "amount_note": "Application fee: €25 early bird until 31 October 2026, €35 from 1 November 2026, covering one application with up to three works. No prize money or stipend stated; for selected artists no additional exhibition, printing or installation fees apply, with one 30 × 40 cm print produced locally per artist, installation, online presentation, PDF catalogue and documentation included. Physical attendance is optional and not funded; payment does not guarantee selection.",
     "apply_url": "https://www.castelloart.com/latent-apply",
-    "change": "new",
+    "change": "unchanged",
     "country": "Italy",
     "deadline": "2026-12-20",
     "first_seen": "2026-12-19",
@@ -9517,7 +9517,7 @@
     "amount_eur": 900,
     "amount_note": "Monthly residency fees in EUR: São João shared bathroom 900€; São João larger room private bathroom 1,000€; Casa da Avó 1,000€; Casa da Padaria 1,000€; Casa Buinho whole house 1,300€. Fees cover running costs only; no stipend or grant mentioned. Deposit refundable only with 5 months' notice.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "Portugal",
     "deadline": "2026-12-20",
     "first_seen": "2026-12-19",
@@ -9543,7 +9543,7 @@
     "amount_eur": null,
     "amount_note": "Rewards listed only as \"Yes\", no amount stated; travel support capped at 100 EUR; application fees: Yes (amount not stated); submissions via Picter",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "Spain",
     "deadline": "2026-12-20",
     "first_seen": "2026-12-19",
@@ -9853,7 +9853,7 @@
     "amount_eur": null,
     "amount_note": "An application fee applies (listed as 'Fees: Yes', amount not stated). Residency includes private rooms, shared bathrooms, four on-site studios, three daily home-cooked vegetarian meals, and access to a village art gallery and pottery studios; no stipend, travel or production budget is mentioned.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-22",
     "first_seen": "2026-12-19",
@@ -9983,7 +9983,7 @@
     "amount_eur": null,
     "amount_note": "No fee or stipend stated; the page notes that artists must camp and that fees of £150–£500 cover travel and materials (GBP, not EUR).",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-21",
     "first_seen": "2026-12-19",
@@ -10113,7 +10113,7 @@
     "amount_eur": null,
     "amount_note": "Winner receives CHF 10,000; four other finalists each receive CHF 1,000 (amounts in CHF, not EUR). All five finalists also get production and curatorial support and help with travel and accommodation to attend the Geneva programme. Applications are free of charge. Two works go to the AOYF Collection.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-20",
     "first_seen": "2026-12-19",
@@ -10243,7 +10243,7 @@
     "amount_eur": null,
     "amount_note": "Application fee applies (amount not stated); fee waived for students and at-risk artists; top award includes up to a 4-week Kranj residency; no monetary value stated",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "Slovenia",
     "deadline": "2026-12-21",
     "first_seen": "2026-12-19",
@@ -13524,7 +13524,7 @@
    "first_seen": "2026-12-07T12:24:55+00:00",
    "hash": "85954d002469b1a7915c",
    "last_changed": "2026-12-07T12:24:55+00:00",
-   "last_checked": "2026-12-19T06:42:43+00:00"
+   "last_checked": "2026-12-20T06:45:07+00:00"
   },
   "https://callforcurators.com/a-brief-history-of-curating-new-media-art/": {
    "first_seen": "2026-12-08T07:12:09+00:00",
@@ -13552,9 +13552,9 @@
   },
   "https://callforcurators.com/call/sac-international-curatorial-residency-program-2027/": {
    "first_seen": "2026-12-07T12:25:01+00:00",
-   "hash": "68f58034943d4f546160",
-   "last_changed": "2026-12-19T06:42:48+00:00",
-   "last_checked": "2026-12-19T06:42:48+00:00"
+   "hash": "678851fc3fc6ea4929d6",
+   "last_changed": "2026-12-20T06:45:12+00:00",
+   "last_checked": "2026-12-20T06:45:12+00:00"
   },
   "https://callforcurators.com/casco-art-institute-working-for-the-commons/": {
    "first_seen": "2026-12-07T12:27:12+00:00",
@@ -13704,7 +13704,7 @@
    "first_seen": "2026-12-07T12:26:00+00:00",
    "hash": "799962bcdffd7875ab49",
    "last_changed": "2026-12-07T12:26:00+00:00",
-   "last_checked": "2026-12-19T06:43:29+00:00"
+   "last_checked": "2026-12-20T06:45:55+00:00"
   },
   "https://creativesunite.eu/article/africaeurope-call-opens-for-audio-visual-upskilling-projects": {
    "first_seen": "2026-12-19T06:44:56+00:00",
@@ -13866,7 +13866,7 @@
    "first_seen": "2026-12-07T12:32:34+00:00",
    "hash": "b427c59829645a0d9892",
    "last_changed": "2026-12-09T07:44:31+00:00",
-   "last_checked": "2026-12-19T06:44:46+00:00"
+   "last_checked": "2026-12-20T06:46:28+00:00"
   },
   "https://cultureactioneurope.org/news/200-cultural-organisations-oppose-proposed-cuts-to-creative-europe/": {
    "first_seen": "2026-12-07T12:35:15+00:00",
@@ -14004,7 +14004,7 @@
    "first_seen": "2026-12-07T12:26:07+00:00",
    "hash": "f1888699c33b5f8ea123",
    "last_changed": "2026-12-18T06:50:51+00:00",
-   "last_checked": "2026-12-19T06:43:34+00:00"
+   "last_checked": "2026-12-20T06:46:00+00:00"
   },
   "https://eit-culture-creativity.eu/your-opportunities/calls-funding/seasonal-schools-creative-entrepreneurship": {
    "first_seen": "2026-12-07T12:32:41+00:00",
@@ -14262,7 +14262,7 @@
    "first_seen": "2026-12-07T12:25:08+00:00",
    "hash": "5e08d2ae03b036cc1cad",
    "last_changed": "2026-12-10T07:50:35+00:00",
-   "last_checked": "2026-12-19T06:42:54+00:00"
+   "last_checked": "2026-12-20T06:45:20+00:00"
   },
   "https://musicfinland.fi/en/news/finnish-acts-at-wtf-viva-sounds-26": {
    "first_seen": "2026-12-09T07:54:46+00:00",
@@ -15498,19 +15498,19 @@
    "first_seen": "2026-12-07T12:25:50+00:00",
    "hash": "9c3e80a58d9f061f6007",
    "last_changed": "2026-12-07T12:25:50+00:00",
-   "last_checked": "2026-12-19T06:43:23+00:00"
+   "last_checked": "2026-12-20T06:45:48+00:00"
   },
   "https://sado-art.com/en/news/4499/": {
    "first_seen": "2026-12-07T12:25:30+00:00",
    "hash": "19ce3328a1ef1b0a34c0",
    "last_changed": "2026-12-18T06:50:21+00:00",
-   "last_checked": "2026-12-19T06:43:08+00:00"
+   "last_checked": "2026-12-20T06:45:34+00:00"
   },
   "https://sharpe.sk/artist-application/": {
    "first_seen": "2026-12-07T12:24:49+00:00",
    "hash": "e3dfd803da60f47207b7",
    "last_changed": "2026-12-11T07:41:36+00:00",
-   "last_checked": "2026-12-19T06:42:39+00:00"
+   "last_checked": "2026-12-20T06:45:03+00:00"
   },
   "https://traduki.eu/beschlussfassung-november-2026/": {
    "first_seen": "2026-12-09T07:56:07+00:00",
@@ -16578,7 +16578,7 @@
    "first_seen": "2026-12-07T12:25:22+00:00",
    "hash": "80cc06a3956a0d64a655",
    "last_changed": "2026-12-12T07:25:16+00:00",
-   "last_checked": "2026-12-19T06:43:03+00:00"
+   "last_checked": "2026-12-20T06:45:29+00:00"
   },
   "https://www.circostrada.org/en/funders-and-partners": {
    "first_seen": "2026-12-07T12:33:49+00:00",
@@ -16716,7 +16716,7 @@
    "first_seen": "2026-12-07T12:25:37+00:00",
    "hash": "a71a26eb969b98af6a79",
    "last_changed": "2026-12-07T12:25:37+00:00",
-   "last_checked": "2026-12-19T06:43:13+00:00"
+   "last_checked": "2026-12-20T06:45:39+00:00"
   },
   "https://www.dgartes.gov.pt/en/noticia/10529": {
    "first_seen": "2026-12-09T07:54:25+00:00",
@@ -16728,7 +16728,7 @@
    "first_seen": "2026-12-07T12:25:15+00:00",
    "hash": "4aedab8cf59fd8167c13",
    "last_changed": "2026-12-07T12:25:15+00:00",
-   "last_checked": "2026-12-19T06:42:58+00:00"
+   "last_checked": "2026-12-20T06:45:24+00:00"
   },
   "https://www.egdf.eu/2024-european-video-games-industry-insight-report/": {
    "first_seen": "2026-12-10T08:01:50+00:00",
@@ -17358,7 +17358,7 @@
    "first_seen": "2026-12-07T12:25:43+00:00",
    "hash": "bc5b5e9543f3b7615784",
    "last_changed": "2026-12-09T07:41:37+00:00",
-   "last_checked": "2026-12-19T06:43:18+00:00"
+   "last_checked": "2026-12-20T06:45:43+00:00"
   },
   "https://www.ne-mo.org/news-events/article/call-for-applications-nemo-one-to-one-mentoring-programme-2027/": {
    "first_seen": "2026-12-15T07:51:40+00:00",
