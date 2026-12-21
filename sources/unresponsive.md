@@ -1,6 +1,6 @@
 # Unresponsive sources
 
-Checked 2026-12-14: 23 of 85 sources failed.
+Checked 2026-12-21: 22 of 85 sources failed.
 
 | Source | Failure | HTTP | Tried | What to do |
 |---|---|---|---|---|
@@ -15,7 +15,6 @@ Checked 2026-12-14: 23 of 85 sources failed.
 | [Eurimages](https://www.coe.int/en/web/eurimages) | 403/blocked | 403 | plain | Look for the same call on On the Move or TransArtists; subscribe to the organiser's newsletter; or check by hand. |
 | [Nordic Culture Point](https://www.nordicculturepoint.org/en/) | other |  | plain | Check by hand. |
 | [Onassis Stegi – open calls](https://www.onassis.org/open-calls) | 403/blocked | 403 | plain | Look for the same call on On the Move or TransArtists; subscribe to the organiser's newsletter; or check by hand. |
-| [Kultur:LX – Arts Council Luxembourg](https://www.kulturlx.lu/en/) | 403/blocked | 403 | plain | Look for the same call on On the Move or TransArtists; subscribe to the organiser's newsletter; or check by hand. |
 | [Culture Ireland](https://www.cultureireland.ie/) | 403/blocked | 403 | plain | Look for the same call on On the Move or TransArtists; subscribe to the organiser's newsletter; or check by hand. |
 | [Arts Council Malta – funds](https://artscouncilmalta.gov.mt/funds/) | 403/blocked | 403 | plain | Look for the same call on On the Move or TransArtists; subscribe to the organiser's newsletter; or check by hand. |
 | [Danish Arts Foundation](https://www.kunst.dk/english) | JS-only | 200 | plain | Try --headless, or a public API/feed if the site has one; otherwise check by hand. |
