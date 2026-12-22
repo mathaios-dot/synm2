@@ -1240,26 +1240,26 @@
    {
     "activity_type": "Residency",
     "amount_eur": 4000,
-    "amount_note": "2,000 EUR fee for jurying the prize and the curatorial proposal (subject to applicable taxes) plus 2,000 EUR management and production costs of the exhibition (subject to applicable taxes); accommodation and travel also covered. No application fee mentioned.",
+    "amount_note": "Residency covers a 2,000 EUR fee for jurying the prize and developing the curatorial proposal (subject to applicable taxes), a 2,000 EUR production fee for the exhibition's management and production costs (subject to applicable taxes), plus accommodation and travel. No application fee is mentioned.",
     "apply_url": "",
     "change": "changed",
     "country": "Spain",
     "deadline": "2027-01-31",
     "first_seen": "2026-12-07",
-    "flags": "Apply link not explicit on page; eligibility limited to curators based in Europe, the Mediterranean and North Africa",
-    "keywords": "Visual arts; Curatorial and cross-disciplinary work; Contemporary art; Research",
+    "flags": "Page date 'November 18, 2026' conflicts with the stated registration start of November 6, 2026; eligibility geographically limited to Europe, the Mediterranean and North Africa; apply form link not resolvable here",
+    "keywords": "Curatorial and cross-disciplinary work; Visual arts; Contemporary art",
     "location": "Barcelona, Spain",
     "opens": "",
     "organizer": "Sant Andreu Contemporani, in collaboration with Fabra i Coats – Fàbrica de Creació de Barcelona",
     "phase": "",
-    "published": "2026-11-18",
+    "published": "",
     "sector": "Visual Arts",
     "source": "SAC Curatorial Residency 2027",
-    "summary": "An open call for an international curator to join the jury of the Miquel Casablancas Prize for the Visual Arts in 2027 and then develop a curatorial project with selected Catalan artists, presented in the curator's country of residence or another international venue. The residency covers jurying and curatorial proposal expenses, exhibition management and production costs, accommodation and travel.",
+    "summary": "An open call for an international curator to join the jury of the Miquel Casablancas Prize for the Visual Arts in Barcelona in 2027 and afterwards develop a curatorial exhibition project with Catalan artists selected from prize applicants. The project must be presented either in the curator's country of residence or at another international venue that accepts it.",
     "title": "SAC International Curatorial Residency Program 2027",
     "url": "https://callforcurators.com/call/sac-international-curatorial-residency-program-2027/",
     "who": "Self-employed",
-    "why_money": "Project; Mobility"
+    "why_money": "Project"
    }
   ],
   "https://callforcurators.com/casco-art-institute-working-for-the-commons/": [],
@@ -1418,6 +1418,7 @@
    }
   ],
   "https://creativesunite.eu/article/jury-names-finalists-for-first-simone-veil-prize-honoring-jewish-heritage": [],
+  "https://creativesunite.eu/article/most-read-of-and-what-we-expect-for": [],
   "https://creativesunite.eu/article/museums-are-already-using-ai-most-have-no-policy-for-it": [],
   "https://creativesunite.eu/article/sharpe-2027-apply-to-play": [
    {
@@ -1811,28 +1812,28 @@
   ],
   "https://eit-culture-creativity.eu/your-opportunities/calls-funding/resilience-roadmaps": [
    {
-    "activity_type": "Funding scheme",
+    "activity_type": "Funding scheme; Workshop; Community event",
     "amount_eur": 127500,
-    "amount_note": "Up to EUR 127,500 per project in EIT funding; total call budget EUR 1,275,000 for up to 10 projects; EIT Culture & Creativity financial support may reimburse up to 100% of total eligible project costs. No application fee mentioned.",
+    "amount_note": "Up to EUR 127,500 per project, disbursed as EIT funding reimbursing up to 100% of total eligible project costs; total call budget EUR 1,275,000 for up to 10 projects. No application fee mentioned.",
     "apply_url": "https://wkf.ms/48uiHob",
-    "change": "unchanged",
+    "change": "changed",
     "country": "All Countries",
     "deadline": "2027-01-25",
     "first_seen": "2026-12-07",
-    "flags": "Eligibility limited to legal entities in eligible countries per call guidelines (Section 4.2); consortia must include a cultural or creative organisation as coordinator and at least one public authority; some key document links on the page are truncated; Over SYNM's €30,000 slider maximum; set the slider to max",
-    "keywords": "Arts; Cultural Heritage; Urban development; Environment; Education; Interdisciplinary art practices",
-    "location": "",
+    "flags": "Eligibility limited to legal entities in Horizon Europe participating countries (see Section 4.2 of guidelines); consortia of 2-4 entities required including a cultural/creative coordinator and a public authority; deadline time given as 17:00 CET (Berlin time); 'Community' is not a SYNM keyword, nearest list terms used; Over SYNM's €30,000 slider maximum; set the slider to max",
+    "keywords": "CCI's; Cultural Heritage; Environment; Interdisciplinary art practices; Research",
+    "location": "Eligible countries per Horizon Europe list (call guidelines Section 4.2)",
     "opens": "",
     "organizer": "EIT Culture & Creativity",
     "phase": "",
     "published": "",
-    "sector": "All CCS; Cross-sectoral",
+    "sector": "Cross-sectoral",
     "source": "EIT Culture & Creativity – Resilience Roadmaps",
-    "summary": "A call for consortia to co-design, test and consolidate locally grounded Resilience Roadmaps over 18 months, addressing Intergenerational Fairness, Climate Justice or Community Cohesion. Up to 10 pilot projects will work with a reference community of at least 65 participants and a public authority, delivering at least six structured learning and participation sessions.",
+    "summary": "EIT Culture & Creativity is funding up to 10 pilot projects that co-design, test and consolidate locally grounded Resilience Roadmaps with a community of at least 65 participants and a public authority, addressing Intergenerational Fairness, Climate Justice or Community Cohesion. Projects run 18 months and must include at least six structured learning and participation sessions plus opening and closing activities.",
     "title": "Resilience Roadmaps",
     "url": "https://eit-culture-creativity.eu/your-opportunities/calls-funding/resilience-roadmaps",
     "who": "Non-profit; For-profit",
-    "why_money": "Project; Structural operations"
+    "why_money": "Project; Skills development"
    }
   ],
   "https://eit-culture-creativity.eu/your-opportunities/calls-funding/seasonal-schools-creative-entrepreneurship": [
@@ -2017,6 +2018,7 @@
     "why_money": "Research and development; Skills development"
    }
   ],
+  "https://koneensaatio.fi/en/stories/2026-kone-foundation-grantees/": [],
   "https://kulturanova.hr/eng/news/3rd-adeste-summer-school-completed": [],
   "https://kulturanova.hr/eng/news/in-situ-conference": [
    {
@@ -3549,6 +3551,7 @@
    }
   ],
   "https://prohelvetia.ch/en/whats-on/time-place-practice-five-artist-in-residence-reflections/": [],
+  "https://prohelvetia.ch/en/whats-on/transformation-process-programme/": [],
   "https://prohelvetia.ch/translateswissbooks": [
    {
     "activity_type": "Funding scheme",
@@ -8352,6 +8355,32 @@
     "why_money": "Project"
    }
   ],
+  "https://www.artconnect.com/opportunity/4Fyk4foqQ3XfdsD4tDoRs": [
+   {
+    "activity_type": "",
+    "amount_eur": null,
+    "amount_note": "No submission fee. No payment to artists mentioned. Selected artists receive a free digital (PDF) copy of the magazine and photos of printed spreads, plus publication and online/Instagram exposure; Times Square billboard showcase is only a possibility.",
+    "apply_url": "https://www.artconnect.com/opportunity/4Fyk4foqQ3XfdsD4tDoRs",
+    "change": "new",
+    "country": "All Countries",
+    "deadline": "2026-12-27",
+    "first_seen": "2026-12-22",
+    "flags": "",
+    "keywords": "Photography; Visual arts; Contemporary art; Digital arts",
+    "location": "All Countries",
+    "opens": "",
+    "organizer": "Visual Art Group",
+    "phase": "",
+    "published": "",
+    "sector": "Visual Arts",
+    "source": "ArtConnect – opportunities",
+    "summary": "Visual Poetry Journal invites photographers worldwide to submit work for its upcoming print and digital issues. Selected artists get published, receive a free digital copy and photos of the printed spreads, and are featured on the journal's website and Instagram; inclusion in a Times Square billboard showcase is a possibility.",
+    "title": "Open Call for Photographers — Visual Poetry Journal",
+    "url": "https://www.artconnect.com/opportunity/4Fyk4foqQ3XfdsD4tDoRs",
+    "who": "",
+    "why_money": ""
+   }
+  ],
   "https://www.artconnect.com/opportunity/52vdbDXoOGhzghev5Qgg9": [
    {
     "activity_type": "Funding scheme",
@@ -8410,7 +8439,7 @@
     "amount_eur": null,
     "amount_note": "No application fee, stipend amount or reward details stated; the page notes a modest stipend is provided and that artists are responsible for their own travel costs; residency runs July 12 – August 7, 2027.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-23",
     "first_seen": "2026-12-21",
@@ -8454,6 +8483,32 @@
     "url": "https://www.artconnect.com/opportunity/6XkjMthwYwb308QsmhoB5",
     "who": "Self-employed",
     "why_money": "Project; Bridging a funding gap"
+   }
+  ],
+  "https://www.artconnect.com/opportunity/6zYRdFhOvX7xvQbQSqe80": [
+   {
+    "activity_type": "Fair/ Exhibition/ Festival",
+    "amount_eur": null,
+    "amount_note": "No application fee to submit; the page lists 'Fees: Yes' but does not state any participation or exhibition costs, and no reward amount, stipend or budget is given.",
+    "apply_url": "",
+    "change": "new",
+    "country": "Spain",
+    "deadline": "2026-12-27",
+    "first_seen": "2026-12-22",
+    "flags": "Pricing inconsistent: no submission fee, but fee field says Yes and possible participation costs not stated; no direct apply link on page",
+    "keywords": "Visual arts; Contemporary art; Photography; Curatorial and cross-disciplinary work; Interdisciplinary art practices",
+    "location": "Madrid, Spain",
+    "opens": "",
+    "organizer": "Visual Art Group",
+    "phase": "",
+    "published": "",
+    "sector": "Visual Arts; Cross-sectoral",
+    "source": "ArtConnect – opportunities",
+    "summary": "An open call for an international group exhibition in a Madrid gallery space, curated by Anna Gvozdeva. Selected artists receive exhibition exposure, website and social media features and professional documentation; participation costs are not stated.",
+    "title": "Exhibition in Madrid, Spain",
+    "url": "https://www.artconnect.com/opportunity/6zYRdFhOvX7xvQbQSqe80",
+    "who": "Self-employed",
+    "why_money": "Project"
    }
   ],
   "https://www.artconnect.com/opportunity/7FXSgroTthGjOJ0WY8xvd": [
@@ -8610,6 +8665,32 @@
     "url": "https://www.artconnect.com/opportunity/ATKbJnhfS6dgqzdoRCWTx",
     "who": "Self-employed; For-profit; Non-profit",
     "why_money": "Project; Bridging a funding gap"
+   }
+  ],
+  "https://www.artconnect.com/opportunity/Aa9WmnpeX_jNxglIfv7R2": [
+   {
+    "activity_type": "",
+    "amount_eur": null,
+    "amount_note": "No cash award stated. Submission is free for all applicants. Selected artists receive a free digital copy of the magazine (PDF) and photos of their physical magazine pages, an Instagram feature, and the option to take part in a Times Square billboard showcase in New York; the page does not state whether the billboard showcase carries a cost.",
+    "apply_url": "",
+    "change": "new",
+    "country": "All Countries",
+    "deadline": "2026-12-27",
+    "first_seen": "2026-12-22",
+    "flags": "No direct application link given; eligibility limited to artists aged 18+; page says fees apply yet states submission is free; billboard showcase described as optional with no cost details",
+    "keywords": "Visual arts; Photography; Printmaking; Sculpting; Design",
+    "location": "",
+    "opens": "",
+    "organizer": "Visual Art Group",
+    "phase": "",
+    "published": "",
+    "sector": "Visual Arts",
+    "source": "ArtConnect – opportunities",
+    "summary": "An open call for emerging visual artists of any nationality aged 18+ to have their work considered for the Visual Art Journal, curated by artist Anna Gvozdeva. Selected artists appear in the print and digital magazine, receive a free digital PDF copy and photos of their pages, get Instagram features, and may join an optional Times Square billboard showcase in New York.",
+    "title": "Publication in Art Magazine, Times Square billboard showcase",
+    "url": "https://www.artconnect.com/opportunity/Aa9WmnpeX_jNxglIfv7R2",
+    "who": "Self-employed",
+    "why_money": ""
    }
   ],
   "https://www.artconnect.com/opportunity/BGD1-ofOvE0UpfXT7oQ_J": [
@@ -8774,7 +8855,7 @@
     "amount_eur": null,
     "amount_note": "No monetary reward: application is free and selected artists only receive a curated directory page and promotional exposure; no fee, stipend or production budget is mentioned.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "All Countries",
     "deadline": "2026-12-23",
     "first_seen": "2026-12-21",
@@ -9138,7 +9219,7 @@
     "amount_eur": null,
     "amount_note": "No reward or stipend stated; entry fee applies (amount not given). Exhibition space and e-book feature provided.",
     "apply_url": "https://cicamuseum.com/call-for-artists-contemporary-art-solo-show-series/",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-26",
     "first_seen": "2026-12-21",
@@ -9242,7 +9323,7 @@
     "amount_eur": null,
     "amount_note": "No fee to apply; the page states Fees: FREE. Rewards field is empty; no money, stipend or honorarium is mentioned. The review is the only stated benefit.",
     "apply_url": "https://www.pointpleasantpublishing.net/info-callforartists",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-22",
     "first_seen": "2026-12-21",
@@ -9684,7 +9765,7 @@
     "amount_eur": null,
     "amount_note": "No cash rewards stated (rewards field empty). An annual membership fee is required to apply; no additional exhibition or participation fees. Amount of membership fee not given.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "Netherlands",
     "deadline": "2026-12-23",
     "first_seen": "2026-12-21",
@@ -10202,7 +10283,7 @@
     "amount_eur": null,
     "amount_note": "Salary of £35,000 for a four-day working week; no application fee stated.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-23",
     "first_seen": "2026-12-21",
@@ -10703,6 +10784,7 @@
    }
   ],
   "https://www.dgartes.gov.pt/en/noticia/10529": [],
+  "https://www.dgartes.gov.pt/en/noticia/10609": [],
   "https://www.ecartistresidency.com/apply": [
    {
     "activity_type": "Residency",
@@ -11706,7 +11788,7 @@
     "amount_eur": 250,
     "amount_note": "Fee of €250 per artist per day, including the showcase day, for a maximum of four artists; can be used to involve collaborators such as scenographer, dramaturg or coach. Five paid residency days. Instruments beyond the house drum kit, guitar/bass amps and digital piano must be provided by the artist and rental costs covered from the fee. Travel, accommodation and production costs are not mentioned.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "Belgium",
     "deadline": "2027-01-17",
     "first_seen": "2026-12-21",
@@ -12632,6 +12714,7 @@
    }
   ],
   "https://www.vkkf.lv/lv/jaunums/kulturas-radoso-rezidencu-atbalstam-regionalajam-koncertzalem-un-kulturas-programmam-regionos-pieskir-vairak-neka-21-miljonu-eiro": [],
+  "https://www.vkkf.lv/lv/jaunums/pieskirtas-vel-10-vkkf-muza-stipendijas": [],
   "https://www.vkkf.lv/lv/merkprogrammas": [],
   "https://www.vkkf.lv/lv/merkprogrammu-konkursi": [],
   "https://www.vkkf.lv/lv/muza-stipendiju-programma": [
@@ -12756,7 +12839,8 @@
    "https://creativesunite.eu/article/europe-beyond-open-call-to-shape-the-programme-in-katowice",
    "https://creativesunite.eu/article/sharpe-2027-apply-to-play",
    "https://creativesunite.eu/article/africaeurope-call-opens-for-audio-visual-upskilling-projects",
-   "https://creativesunite.eu/article/incubator-capacity-building-retreat-for-european-cultural-cooperation"
+   "https://creativesunite.eu/article/incubator-capacity-building-retreat-for-european-cultural-cooperation",
+   "https://creativesunite.eu/article/most-read-of-and-what-we-expect-for"
   ],
   "https://culturalfoundation.eu/": [
    "https://culturalfoundation.eu/stories/ali-haydar-yesilyurt-photography/",
@@ -12841,7 +12925,8 @@
    "https://koneensaatio.fi/en/news/2026-general-grant-call-statistics/",
    "https://koneensaatio.fi/en/news/metsan-puolella-funding-for-33-new-projects-unknown-species-international-perspectives-and-more-consistent-climate-policy/",
    "https://koneensaatio.fi/en/events/info-session-for-new-grantees-20-january-2027/",
-   "https://koneensaatio.fi/en/events/webinar-on-insurance-coverage-for-grantees-11-february-2027/"
+   "https://koneensaatio.fi/en/events/webinar-on-insurance-coverage-for-grantees-11-february-2027/",
+   "https://koneensaatio.fi/en/stories/2026-kone-foundation-grantees/"
   ],
   "https://kulturanova.hr/eng": [
    "https://kulturanova.hr/eng/news/programme-of-the-in-situ-final-conference",
@@ -12949,7 +13034,8 @@
    "https://prohelvetia.ch/en/whats-on/time-place-practice-five-artist-in-residence-reflections/",
    "https://prohelvetia.ch/en/whats-on/literary-creation-grants-autumn-2026/",
    "https://prohelvetia.ch/en/whats-on/comics-creation-grant-selected-projects-2026/",
-   "https://prohelvetia.ch/en/whats-on/reflection-selected-projects/"
+   "https://prohelvetia.ch/en/whats-on/reflection-selected-projects/",
+   "https://prohelvetia.ch/en/whats-on/transformation-process-programme/"
   ],
   "https://resartis.org/open-calls/": [
    "https://resartis.org/2025/04/14/in-bloom-res-artis-welcomes-a-new-season-of-growth/",
@@ -13266,7 +13352,10 @@
    "https://www.artconnect.com/opportunity/ofT-k_79yBjS3JEMB1nx9",
    "https://www.artconnect.com/opportunity/f8wDyeD1wTYVYeOoPlVl-",
    "https://www.artconnect.com/opportunity/FuOrlAFn_nAAb7RViMwsQ",
-   "https://www.artconnect.com/opportunity/R5oPIUxHSr6Y5dxkTPyG6"
+   "https://www.artconnect.com/opportunity/R5oPIUxHSr6Y5dxkTPyG6",
+   "https://www.artconnect.com/opportunity/Aa9WmnpeX_jNxglIfv7R2",
+   "https://www.artconnect.com/opportunity/4Fyk4foqQ3XfdsD4tDoRs",
+   "https://www.artconnect.com/opportunity/6zYRdFhOvX7xvQbQSqe80"
   ],
   "https://www.artscouncil.ie/funding/": [
    "https://artscouncil.ie/funding-opportunities/artist-in-the-community-scheme-round-1/",
@@ -13310,7 +13399,8 @@
    "https://www.circostrada.org/en/news/two-urgent-calls-support-germanys-circus-scene"
   ],
   "https://www.dgartes.gov.pt/en": [
-   "https://www.dgartes.gov.pt/en/noticia/10529"
+   "https://www.dgartes.gov.pt/en/noticia/10529",
+   "https://www.dgartes.gov.pt/en/noticia/10609"
   ],
   "https://www.ednetwork.eu/news": [
    "https://www.ednetwork.eu/news/contemporary-dance-platforms"
@@ -13382,7 +13472,8 @@
    "https://www.vkkf.lv/lv/merkprogrammas",
    "https://www.vkkf.lv/lv/radoso-personu-atbalsta-programma",
    "https://www.vkkf.lv/lv/muza-stipendiju-programma",
-   "https://www.vkkf.lv/lv/merkprogrammu-konkursi"
+   "https://www.vkkf.lv/lv/merkprogrammu-konkursi",
+   "https://www.vkkf.lv/lv/jaunums/pieskirtas-vel-10-vkkf-muza-stipendijas"
   ],
   "https://www.kulka.ee/en": [
    "https://www.kulka.ee/news/the-baltic-culture-fund-issues-grants-for-2026",
@@ -13771,7 +13862,7 @@
    "first_seen": "2026-12-07T12:24:55+00:00",
    "hash": "85954d002469b1a7915c",
    "last_changed": "2026-12-07T12:24:55+00:00",
-   "last_checked": "2026-12-21T07:13:17+00:00"
+   "last_checked": "2026-12-22T06:54:57+00:00"
   },
   "https://callforcurators.com/a-brief-history-of-curating-new-media-art/": {
    "first_seen": "2026-12-08T07:12:09+00:00",
@@ -13799,9 +13890,9 @@
   },
   "https://callforcurators.com/call/sac-international-curatorial-residency-program-2027/": {
    "first_seen": "2026-12-07T12:25:01+00:00",
-   "hash": "141d406ef8765352e1cc",
-   "last_changed": "2026-12-21T07:13:22+00:00",
-   "last_checked": "2026-12-21T07:13:22+00:00"
+   "hash": "597e042a8660363597a9",
+   "last_changed": "2026-12-22T06:55:02+00:00",
+   "last_checked": "2026-12-22T06:55:02+00:00"
   },
   "https://callforcurators.com/casco-art-institute-working-for-the-commons/": {
    "first_seen": "2026-12-07T12:27:12+00:00",
@@ -13951,7 +14042,7 @@
    "first_seen": "2026-12-07T12:26:00+00:00",
    "hash": "e8b26a39fb6b164f7702",
    "last_changed": "2026-12-21T07:14:02+00:00",
-   "last_checked": "2026-12-21T07:14:02+00:00"
+   "last_checked": "2026-12-22T06:55:43+00:00"
   },
   "https://creativesunite.eu/article/africaeurope-call-opens-for-audio-visual-upskilling-projects": {
    "first_seen": "2026-12-19T06:44:56+00:00",
@@ -13994,6 +14085,12 @@
    "hash": "193a72e3e45036242c8f",
    "last_changed": "2026-12-07T12:33:39+00:00",
    "last_checked": "2026-12-07T12:33:39+00:00"
+  },
+  "https://creativesunite.eu/article/most-read-of-and-what-we-expect-for": {
+   "first_seen": "2026-12-22T06:56:46+00:00",
+   "hash": "87562e632f3eef2c5008",
+   "last_changed": "2026-12-22T06:56:46+00:00",
+   "last_checked": "2026-12-22T06:56:46+00:00"
   },
   "https://creativesunite.eu/article/museums-are-already-using-ai-most-have-no-policy-for-it": {
    "first_seen": "2026-12-07T12:33:31+00:00",
@@ -14113,7 +14210,7 @@
    "first_seen": "2026-12-07T12:32:34+00:00",
    "hash": "b427c59829645a0d9892",
    "last_changed": "2026-12-09T07:44:31+00:00",
-   "last_checked": "2026-12-21T07:15:06+00:00"
+   "last_checked": "2026-12-22T06:56:35+00:00"
   },
   "https://cultureactioneurope.org/news/200-cultural-organisations-oppose-proposed-cuts-to-creative-europe/": {
    "first_seen": "2026-12-07T12:35:15+00:00",
@@ -14249,9 +14346,9 @@
   },
   "https://eit-culture-creativity.eu/your-opportunities/calls-funding/resilience-roadmaps": {
    "first_seen": "2026-12-07T12:26:07+00:00",
-   "hash": "f1888699c33b5f8ea123",
-   "last_changed": "2026-12-18T06:50:51+00:00",
-   "last_checked": "2026-12-20T06:46:00+00:00"
+   "hash": "19397adec7e9a06f58f7",
+   "last_changed": "2026-12-22T06:55:49+00:00",
+   "last_checked": "2026-12-22T06:55:49+00:00"
   },
   "https://eit-culture-creativity.eu/your-opportunities/calls-funding/seasonal-schools-creative-entrepreneurship": {
    "first_seen": "2026-12-07T12:32:41+00:00",
@@ -14445,6 +14542,12 @@
    "last_changed": "2026-12-08T07:22:11+00:00",
    "last_checked": "2026-12-08T07:22:11+00:00"
   },
+  "https://koneensaatio.fi/en/stories/2026-kone-foundation-grantees/": {
+   "first_seen": "2026-12-22T06:59:07+00:00",
+   "hash": "93c95d41c62dd720845e",
+   "last_changed": "2026-12-22T06:59:07+00:00",
+   "last_checked": "2026-12-22T06:59:07+00:00"
+  },
   "https://kulturanova.hr/eng/news/3rd-adeste-summer-school-completed": {
    "first_seen": "2026-12-09T07:52:29+00:00",
    "hash": "f1e0947e604c5eeca807",
@@ -14509,7 +14612,7 @@
    "first_seen": "2026-12-07T12:25:08+00:00",
    "hash": "5e08d2ae03b036cc1cad",
    "last_changed": "2026-12-10T07:50:35+00:00",
-   "last_checked": "2026-12-21T07:13:29+00:00"
+   "last_checked": "2026-12-22T06:55:09+00:00"
   },
   "https://musicfinland.fi/en/news/finnish-acts-at-wtf-viva-sounds-26": {
    "first_seen": "2026-12-09T07:54:46+00:00",
@@ -14996,6 +15099,12 @@
    "hash": "f79aae8809d81f4d107b",
    "last_changed": "2026-12-08T07:16:30+00:00",
    "last_checked": "2026-12-08T07:16:30+00:00"
+  },
+  "https://prohelvetia.ch/en/whats-on/transformation-process-programme/": {
+   "first_seen": "2026-12-22T06:58:15+00:00",
+   "hash": "8804819c899b52ab30af",
+   "last_changed": "2026-12-22T06:58:15+00:00",
+   "last_checked": "2026-12-22T06:58:15+00:00"
   },
   "https://prohelvetia.ch/translateswissbooks": {
    "first_seen": "2026-12-08T07:16:23+00:00",
@@ -15745,19 +15854,19 @@
    "first_seen": "2026-12-07T12:25:50+00:00",
    "hash": "9c3e80a58d9f061f6007",
    "last_changed": "2026-12-07T12:25:50+00:00",
-   "last_checked": "2026-12-21T07:13:58+00:00"
+   "last_checked": "2026-12-22T06:55:39+00:00"
   },
   "https://sado-art.com/en/news/4499/": {
    "first_seen": "2026-12-07T12:25:30+00:00",
    "hash": "19ce3328a1ef1b0a34c0",
    "last_changed": "2026-12-18T06:50:21+00:00",
-   "last_checked": "2026-12-21T07:13:43+00:00"
+   "last_checked": "2026-12-22T06:55:24+00:00"
   },
   "https://sharpe.sk/artist-application/": {
    "first_seen": "2026-12-07T12:24:49+00:00",
    "hash": "e3dfd803da60f47207b7",
    "last_changed": "2026-12-11T07:41:36+00:00",
-   "last_checked": "2026-12-21T07:13:12+00:00"
+   "last_checked": "2026-12-22T06:54:53+00:00"
   },
   "https://traduki.eu/beschlussfassung-november-2026/": {
    "first_seen": "2026-12-09T07:56:07+00:00",
@@ -16389,6 +16498,12 @@
    "last_changed": "2026-12-07T12:31:32+00:00",
    "last_checked": "2026-12-07T12:31:32+00:00"
   },
+  "https://www.artconnect.com/opportunity/4Fyk4foqQ3XfdsD4tDoRs": {
+   "first_seen": "2026-12-22T06:56:24+00:00",
+   "hash": "338d4a97c8d09df219c9",
+   "last_changed": "2026-12-22T06:56:24+00:00",
+   "last_checked": "2026-12-22T06:56:24+00:00"
+  },
   "https://www.artconnect.com/opportunity/52vdbDXoOGhzghev5Qgg9": {
    "first_seen": "2026-12-17T06:51:58+00:00",
    "hash": "612a0f66d628fff88a87",
@@ -16412,6 +16527,12 @@
    "hash": "02cac621663cc0a314b1",
    "last_changed": "2026-12-15T07:50:06+00:00",
    "last_checked": "2026-12-15T07:50:06+00:00"
+  },
+  "https://www.artconnect.com/opportunity/6zYRdFhOvX7xvQbQSqe80": {
+   "first_seen": "2026-12-22T06:56:28+00:00",
+   "hash": "a9a5ad2ccbae495e86c5",
+   "last_changed": "2026-12-22T06:56:28+00:00",
+   "last_checked": "2026-12-22T06:56:28+00:00"
   },
   "https://www.artconnect.com/opportunity/7FXSgroTthGjOJ0WY8xvd": {
    "first_seen": "2026-12-11T07:44:14+00:00",
@@ -16448,6 +16569,12 @@
    "hash": "c3decaa21f8030ead59f",
    "last_changed": "2026-12-18T06:51:37+00:00",
    "last_checked": "2026-12-18T06:51:37+00:00"
+  },
+  "https://www.artconnect.com/opportunity/Aa9WmnpeX_jNxglIfv7R2": {
+   "first_seen": "2026-12-22T06:56:21+00:00",
+   "hash": "a058374735ba2a06b5af",
+   "last_changed": "2026-12-22T06:56:21+00:00",
+   "last_checked": "2026-12-22T06:56:21+00:00"
   },
   "https://www.artconnect.com/opportunity/BGD1-ofOvE0UpfXT7oQ_J": {
    "first_seen": "2026-12-09T07:43:28+00:00",
@@ -16861,7 +16988,7 @@
    "first_seen": "2026-12-07T12:25:22+00:00",
    "hash": "80cc06a3956a0d64a655",
    "last_changed": "2026-12-12T07:25:16+00:00",
-   "last_checked": "2026-12-21T07:13:38+00:00"
+   "last_checked": "2026-12-22T06:55:19+00:00"
   },
   "https://www.circostrada.org/en/funders-and-partners": {
    "first_seen": "2026-12-07T12:33:49+00:00",
@@ -16999,7 +17126,7 @@
    "first_seen": "2026-12-07T12:25:37+00:00",
    "hash": "a71a26eb969b98af6a79",
    "last_changed": "2026-12-07T12:25:37+00:00",
-   "last_checked": "2026-12-21T07:13:48+00:00"
+   "last_checked": "2026-12-22T06:55:28+00:00"
   },
   "https://www.dgartes.gov.pt/en/noticia/10529": {
    "first_seen": "2026-12-09T07:54:25+00:00",
@@ -17007,11 +17134,17 @@
    "last_changed": "2026-12-09T07:54:25+00:00",
    "last_checked": "2026-12-09T07:54:25+00:00"
   },
+  "https://www.dgartes.gov.pt/en/noticia/10609": {
+   "first_seen": "2026-12-22T07:00:21+00:00",
+   "hash": "45a44ea9d34e0c660acc",
+   "last_changed": "2026-12-22T07:00:21+00:00",
+   "last_checked": "2026-12-22T07:00:21+00:00"
+  },
   "https://www.ecartistresidency.com/apply": {
    "first_seen": "2026-12-07T12:25:15+00:00",
    "hash": "4aedab8cf59fd8167c13",
    "last_changed": "2026-12-07T12:25:15+00:00",
-   "last_checked": "2026-12-21T07:13:33+00:00"
+   "last_checked": "2026-12-22T06:55:13+00:00"
   },
   "https://www.egdf.eu/2024-european-video-games-industry-insight-report/": {
    "first_seen": "2026-12-10T08:01:50+00:00",
@@ -17647,7 +17780,7 @@
    "first_seen": "2026-12-07T12:25:43+00:00",
    "hash": "bc5b5e9543f3b7615784",
    "last_changed": "2026-12-09T07:41:37+00:00",
-   "last_checked": "2026-12-21T07:13:53+00:00"
+   "last_checked": "2026-12-22T06:55:34+00:00"
   },
   "https://www.ne-mo.org/news-events/article/call-for-applications-nemo-one-to-one-mentoring-programme-2027/": {
    "first_seen": "2026-12-15T07:51:40+00:00",
@@ -17702,6 +17835,12 @@
    "hash": "39a4bab8218aa2b467fe",
    "last_changed": "2026-12-09T07:48:55+00:00",
    "last_checked": "2026-12-09T07:48:55+00:00"
+  },
+  "https://www.vkkf.lv/lv/jaunums/pieskirtas-vel-10-vkkf-muza-stipendijas": {
+   "first_seen": "2026-12-22T06:59:30+00:00",
+   "hash": "8ca687d3576c4c33623f",
+   "last_changed": "2026-12-22T06:59:30+00:00",
+   "last_checked": "2026-12-22T06:59:30+00:00"
   },
   "https://www.vkkf.lv/lv/merkprogrammas": {
    "first_seen": "2026-12-09T07:48:59+00:00",
