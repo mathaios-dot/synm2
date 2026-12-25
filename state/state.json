@@ -1241,22 +1241,22 @@
    {
     "activity_type": "Residency",
     "amount_eur": 4000,
-    "amount_note": "EUR: 2,000 € fee for jurying the prize and the curatorial proposal, plus 2,000 € management and production costs of the exhibition (both subject to applicable taxes); accommodation and travel are also covered. No application fee stated. Total per selected curator is up to 4,000 € plus accommodation and travel.",
+    "amount_note": "Residency covers jurying and curatorial proposal costs of 2,000 € and exhibition management and production costs of 2,000 € (both subject to applicable taxes), plus accommodation and travel. No application fee is stated.",
     "apply_url": "",
     "change": "changed",
     "country": "Spain",
     "deadline": "2027-01-31",
     "first_seen": "2026-12-07",
-    "flags": "Proposals limited to Europe, the Mediterranean and North Africa; apply URL not captured (submission form on organizers' website)",
+    "flags": "Geographical scope limited to Europe, the Mediterranean and North Africa; direct application link not shown in text (submission form on external site); published date not stated on page",
     "keywords": "Curatorial and cross-disciplinary work; Visual arts; Contemporary art; Research",
     "location": "Barcelona, Spain",
     "opens": "",
     "organizer": "Sant Andreu Contemporani, in collaboration with Fabra i Coats – Fàbrica de Creació de Barcelona",
     "phase": "",
-    "published": "2026-11-18",
+    "published": "",
     "sector": "Visual Arts",
     "source": "SAC Curatorial Residency 2027",
-    "summary": "A residency for one international curator to sit on the jury of the 2027 Miquel Casablancas Prize for the Visual Arts and then curate a project with Catalan artists selected from the prize applicants, presented in the curator's country of residence or another international venue. The call aims to build knowledge of the local art context and future collaborations between local and foreign cultural actors.",
+    "summary": "An open call for an international curator to join the jury of the Miquel Casablancas Prize for the Visual Arts in 2027 and then develop a curatorial project with selected Catalan artists. The residency is hosted in Barcelona by Sant Andreu Contemporani and Fabra i Coats, and the resulting exhibition is presented in the curator's country of residence or another international venue.",
     "title": "SAC International Curatorial Residency Program 2027",
     "url": "https://callforcurators.com/call/sac-international-curatorial-residency-program-2027/",
     "who": "Self-employed",
@@ -1450,7 +1450,7 @@
     "amount_eur": null,
     "amount_note": "No application fee. Organisers cover accommodation and meals, travel to and from Tinos and local transport for residency activities, workspace and technical equipment access by prior arrangement, and a contribution to production costs (amount not stated). Participants pay their own insurance and daily expenses.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "Greece",
     "deadline": "2026-12-30",
     "first_seen": "2026-12-24",
@@ -2739,6 +2739,32 @@
     "url": "https://on-the-move.org/news/harvard-university-loeb-fellowship-graduate-school-design-2027-2028-usa",
     "who": "Self-employed",
     "why_money": "Skills development; Research and development"
+   }
+  ],
+  "https://on-the-move.org/news/imma-creative-europe-grant-writer-remote": [
+   {
+    "activity_type": "Invitation to tender",
+    "amount_eur": 15000,
+    "amount_note": "Maximum budget of 15,000 EUR excluding VAT, inclusive of expenses, over the full contract period; payable in up to three monthly invoices of no more than 5,000 EUR each.",
+    "apply_url": "",
+    "change": "new",
+    "country": "Ireland, Republic of (EIRE)",
+    "deadline": "2027-01-04",
+    "first_seen": "2026-12-25",
+    "flags": "Application link not given on the page; tender run under Irish public procurement guidelines",
+    "keywords": "Visual arts; Contemporary art; Curatorial and cross-disciplinary work; Research",
+    "location": "Ireland",
+    "opens": "",
+    "organizer": "IMMA (Ireland's National Cultural Institution for Modern and Contemporary Art)",
+    "phase": "Established",
+    "published": "",
+    "sector": "Visual Arts; Cultural Heritage & Museums",
+    "source": "On the Move – news and calls",
+    "summary": "IMMA is seeking an experienced grant writer to help coordinate and write a Creative Europe European Cooperation Project application with over ten European partner institutions. The successful contractor works remotely and independently, attending online check-ins, partner meetings and workshops.",
+    "title": "IMMA: Creative Europe Grant Writer (Remote)",
+    "url": "https://on-the-move.org/news/imma-creative-europe-grant-writer-remote",
+    "who": "For-profit",
+    "why_money": "Project"
    }
   ],
   "https://on-the-move.org/news/invisible-cartographies-2027-residency-neurodivergence-and-sensory-experience-space-serbia": [
@@ -8469,7 +8495,7 @@
     "amount_eur": null,
     "amount_note": "Grand Prize is $15,000 (USD) per winning artist in the annual competition; the page states over $65,000 in total cash prizes across the programme. The amount received by a monthly cycle winner is not stated. An application fee applies (shown as \"Fees: Yes\"), but its amount is not given.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-30",
     "first_seen": "2026-12-24",
@@ -9535,7 +9561,7 @@
     "amount_eur": null,
     "amount_note": "Application is free (FREE). No monetary reward is stated; the reward is a curatorial review essay published in hardcover and online, with free access and no paywall. Currency and any fees or stipends beyond the free application are not mentioned.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "All Countries",
     "deadline": "2026-12-29",
     "first_seen": "2026-12-24",
@@ -9847,7 +9873,7 @@
     "amount_eur": null,
     "amount_note": "No funding is offered: the residency is self-funded, with travel, accommodation and production costs not covered, and a donation-based curatorial contribution is expected. A fee is listed as applicable.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-30",
     "first_seen": "2026-12-24",
@@ -10437,6 +10463,32 @@
     "why_money": "Project; Skills development"
    }
   ],
+  "https://www.artconnect.com/opportunity/kmCg2PgUfouIjXqkuwqix": [
+   {
+    "activity_type": "",
+    "amount_eur": null,
+    "amount_note": "Application is free. No funding, stipend or prize amount is stated; the reward is a published essay, and the resulting publications are free to read (no paywall).",
+    "apply_url": "",
+    "change": "new",
+    "country": "",
+    "deadline": "2026-12-29",
+    "first_seen": "2026-12-25",
+    "flags": "Apply link points to the ArtConnect listing, no direct application URL given; no country or location stated; activity type not explicitly specified",
+    "keywords": "Visual arts; Contemporary art; Interdisciplinary art practices; Research; Digital media arts; Film",
+    "location": "",
+    "opens": "",
+    "organizer": "Point Pleasant Publishing",
+    "phase": "",
+    "published": "",
+    "sector": "Visual Arts; Cross-sectoral",
+    "source": "ArtConnect – opportunities",
+    "summary": "An open call from Point Pleasant Publishing inviting artists working in conceptual or experimental art, moving image, and performance to be featured in a published critical essay. Selected work is presented through free-to-read written commentary rather than a prize or stipend.",
+    "title": "Essays on Conceptual & Experimental Art (No Paywall)",
+    "url": "https://www.artconnect.com/opportunity/kmCg2PgUfouIjXqkuwqix",
+    "who": "Self-employed",
+    "why_money": ""
+   }
+  ],
   "https://www.artconnect.com/opportunity/mQeiNM4DLiXcaLgMNJbbO": [
    {
     "activity_type": "",
@@ -10703,7 +10755,7 @@
     "amount_eur": null,
     "amount_note": "Stipend of $30,000 (USD) to support transportation and living expenses in NYC for the six months; access to mentorship from studio directors and one week in the professional studio with a studio director; application fee applies (Fees: Yes, amount not stated).",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2027-02-22",
     "first_seen": "2026-12-24",
@@ -11893,6 +11945,32 @@
     "why_money": "Project; Skills development"
    }
   ],
+  "https://www.kunsten.be/en/calls/open-arts-call-for-participatory-art/": [
+   {
+    "activity_type": "Mentorship",
+    "amount_eur": null,
+    "amount_note": "Free to enter; no fee, stipend or budget stated on the page.",
+    "apply_url": "",
+    "change": "new",
+    "country": "Germany; France; Italy",
+    "deadline": "",
+    "first_seen": "2026-12-25",
+    "flags": "No deadline stated; no direct application link on the page; eligibility limited to persons aged 18+; open to individuals and collectives, unclear whether organised entities must be non-profit; No deadline found",
+    "keywords": "Visual arts; Contemporary art; Arts; Education",
+    "location": "Germany, France or Italy",
+    "opens": "",
+    "organizer": "",
+    "phase": "",
+    "published": "",
+    "sector": "All CCS",
+    "source": "Kunstenpunt / Flanders Arts Institute",
+    "summary": "An open call inviting individuals and collectives aged 18+ to submit a project idea for participatory art to be developed with mentors and realised with a community in Germany, France or Italy. No finished artwork is required, only an idea, and entry is free.",
+    "title": "Open Arts call for participatory art",
+    "url": "https://www.kunsten.be/en/calls/open-arts-call-for-participatory-art/",
+    "who": "Self-employed; Non-profit; For-profit",
+    "why_money": "Project"
+   }
+  ],
   "https://www.kunsten.be/en/calls/open-call-festival-narcisse-friends-2027-elles/": [
    {
     "activity_type": "Fair/ Exhibition/ Festival",
@@ -12854,7 +12932,7 @@
     "amount_eur": 3000,
     "amount_note": "EUR: artistic fellowship grant of €1,500, production and materials budget up to €1,000, travel cost reimbursement up to €500, plus free accommodation and office facilities at NART. No application fee mentioned.",
     "apply_url": "",
-    "change": "changed",
+    "change": "unchanged",
     "country": "Estonia",
     "deadline": "2026-12-28",
     "first_seen": "2026-12-07",
@@ -13347,7 +13425,8 @@
    "https://on-the-move.org/news/mecam-residential-fellowships-postdoctoral-and-advanced-scholars-tunisia",
    "https://on-the-move.org/news/gnrationteatro-das-figuras-performance-work-media-art-residency-and-presentation-2027-portugal",
    "https://on-the-move.org/news/kucku-residence-2027-kucku-sapiens-finland",
-   "https://on-the-move.org/news/eu-com-e-call-participatory-art-projects-germany-france-italy"
+   "https://on-the-move.org/news/eu-com-e-call-participatory-art-projects-germany-france-italy",
+   "https://on-the-move.org/news/imma-creative-europe-grant-writer-remote"
   ],
   "https://performeurope.eu/": [
    "https://performeurope.eu/perform-europes-open-call-is-closed-heres-what-happens-next/",
@@ -13715,7 +13794,8 @@
    "https://www.artconnect.com/opportunity/r6ecS1WI9hGvlpsZrPDhM",
    "https://www.artconnect.com/opportunity/UoAl7dWBRJOwzBXLmVMjq",
    "https://www.artconnect.com/opportunity/_tLZogfS5A1EHYjC12IXl",
-   "https://www.artconnect.com/opportunity/3a7OAhXT7DFl69-UCE3HG"
+   "https://www.artconnect.com/opportunity/3a7OAhXT7DFl69-UCE3HG",
+   "https://www.artconnect.com/opportunity/kmCg2PgUfouIjXqkuwqix"
   ],
   "https://www.artscouncil.ie/funding/": [
    "https://artscouncil.ie/funding-opportunities/artist-in-the-community-scheme-round-1/",
@@ -13874,7 +13954,8 @@
    "https://www.kunsten.be/en/calls/",
    "https://www.kunsten.be/en/calls/thematic-residency-program-in-finland-summer-2027/",
    "https://www.kunsten.be/en/calls/open-call-festival-narcisse-friends-2027-elles/",
-   "https://www.kunsten.be/en/calls/word-jij-onze-nieuwe-artist-in-residence/"
+   "https://www.kunsten.be/en/calls/word-jij-onze-nieuwe-artist-in-residence/",
+   "https://www.kunsten.be/en/calls/open-arts-call-for-participatory-art/"
   ],
   "https://www.lit-across-frontiers.org/": [
    "https://www.lit-across-frontiers.org/grug-muse-travels-to-prague-for-a-residency-and-international-poetry-festival/",
@@ -14233,7 +14314,7 @@
    "first_seen": "2026-12-07T12:24:55+00:00",
    "hash": "85954d002469b1a7915c",
    "last_changed": "2026-12-07T12:24:55+00:00",
-   "last_checked": "2026-12-24T06:55:33+00:00"
+   "last_checked": "2026-12-25T06:57:24+00:00"
   },
   "https://callforcurators.com/a-brief-history-of-curating-new-media-art/": {
    "first_seen": "2026-12-08T07:12:09+00:00",
@@ -14261,9 +14342,9 @@
   },
   "https://callforcurators.com/call/sac-international-curatorial-residency-program-2027/": {
    "first_seen": "2026-12-07T12:25:01+00:00",
-   "hash": "1ef8d1013ab184c108d4",
-   "last_changed": "2026-12-24T06:55:37+00:00",
-   "last_checked": "2026-12-24T06:55:37+00:00"
+   "hash": "94b95f0945d7a000fde3",
+   "last_changed": "2026-12-25T06:57:29+00:00",
+   "last_checked": "2026-12-25T06:57:29+00:00"
   },
   "https://callforcurators.com/casco-art-institute-working-for-the-commons/": {
    "first_seen": "2026-12-07T12:27:12+00:00",
@@ -14413,7 +14494,7 @@
    "first_seen": "2026-12-07T12:26:00+00:00",
    "hash": "799962bcdffd7875ab49",
    "last_changed": "2026-12-23T06:55:56+00:00",
-   "last_checked": "2026-12-24T06:56:23+00:00"
+   "last_checked": "2026-12-25T06:58:13+00:00"
   },
   "https://creativesunite.eu/article/africaeurope-call-opens-for-audio-visual-upskilling-projects": {
    "first_seen": "2026-12-19T06:44:56+00:00",
@@ -14587,7 +14668,7 @@
    "first_seen": "2026-12-07T12:32:34+00:00",
    "hash": "b427c59829645a0d9892",
    "last_changed": "2026-12-09T07:44:31+00:00",
-   "last_checked": "2026-12-24T06:57:14+00:00"
+   "last_checked": "2026-12-25T06:58:57+00:00"
   },
   "https://cultureactioneurope.org/news/200-cultural-organisations-oppose-proposed-cuts-to-creative-europe/": {
    "first_seen": "2026-12-07T12:35:15+00:00",
@@ -14725,7 +14806,7 @@
    "first_seen": "2026-12-07T12:26:07+00:00",
    "hash": "19397adec7e9a06f58f7",
    "last_changed": "2026-12-22T06:55:49+00:00",
-   "last_checked": "2026-12-24T06:56:29+00:00"
+   "last_checked": "2026-12-25T06:58:18+00:00"
   },
   "https://eit-culture-creativity.eu/your-opportunities/calls-funding/seasonal-schools-creative-entrepreneurship": {
    "first_seen": "2026-12-07T12:32:41+00:00",
@@ -14995,7 +15076,7 @@
    "first_seen": "2026-12-07T12:25:08+00:00",
    "hash": "5e08d2ae03b036cc1cad",
    "last_changed": "2026-12-10T07:50:35+00:00",
-   "last_checked": "2026-12-24T06:55:44+00:00"
+   "last_checked": "2026-12-25T06:57:37+00:00"
   },
   "https://musicfinland.fi/en/news/finnish-acts-at-wtf-viva-sounds-26": {
    "first_seen": "2026-12-09T07:54:46+00:00",
@@ -15194,6 +15275,12 @@
    "hash": "024e9dd95b0e0dd04ed0",
    "last_changed": "2026-12-14T08:12:17+00:00",
    "last_checked": "2026-12-14T08:12:17+00:00"
+  },
+  "https://on-the-move.org/news/imma-creative-europe-grant-writer-remote": {
+   "first_seen": "2026-12-25T06:58:27+00:00",
+   "hash": "9dfdaee5c5bea0ba4666",
+   "last_changed": "2026-12-25T06:58:27+00:00",
+   "last_checked": "2026-12-25T06:58:27+00:00"
   },
   "https://on-the-move.org/news/invisible-cartographies-2027-residency-neurodivergence-and-sensory-experience-space-serbia": {
    "first_seen": "2026-12-17T06:51:14+00:00",
@@ -16261,19 +16348,19 @@
    "first_seen": "2026-12-07T12:25:50+00:00",
    "hash": "9c3e80a58d9f061f6007",
    "last_changed": "2026-12-07T12:25:50+00:00",
-   "last_checked": "2026-12-24T06:56:15+00:00"
+   "last_checked": "2026-12-25T06:58:06+00:00"
   },
   "https://sado-art.com/en/news/4499/": {
    "first_seen": "2026-12-07T12:25:30+00:00",
    "hash": "19ce3328a1ef1b0a34c0",
    "last_changed": "2026-12-18T06:50:21+00:00",
-   "last_checked": "2026-12-24T06:55:58+00:00"
+   "last_checked": "2026-12-25T06:57:51+00:00"
   },
   "https://sharpe.sk/artist-application/": {
    "first_seen": "2026-12-07T12:24:49+00:00",
    "hash": "e3dfd803da60f47207b7",
    "last_changed": "2026-12-11T07:41:36+00:00",
-   "last_checked": "2026-12-24T06:55:29+00:00"
+   "last_checked": "2026-12-25T06:57:20+00:00"
   },
   "https://traduki.eu/beschlussfassung-november-2026/": {
    "first_seen": "2026-12-09T07:56:07+00:00",
@@ -17361,6 +17448,12 @@
    "last_changed": "2026-12-08T07:12:43+00:00",
    "last_checked": "2026-12-08T07:12:43+00:00"
   },
+  "https://www.artconnect.com/opportunity/kmCg2PgUfouIjXqkuwqix": {
+   "first_seen": "2026-12-25T06:58:49+00:00",
+   "hash": "a95c42e66b7e78eaabb0",
+   "last_changed": "2026-12-25T06:58:49+00:00",
+   "last_checked": "2026-12-25T06:58:49+00:00"
+  },
   "https://www.artconnect.com/opportunity/mQeiNM4DLiXcaLgMNJbbO": {
    "first_seen": "2026-12-11T07:44:22+00:00",
    "hash": "3925f87d5174c34cd18f",
@@ -17455,7 +17548,7 @@
    "first_seen": "2026-12-07T12:25:22+00:00",
    "hash": "80cc06a3956a0d64a655",
    "last_changed": "2026-12-12T07:25:16+00:00",
-   "last_checked": "2026-12-24T06:55:53+00:00"
+   "last_checked": "2026-12-25T06:57:46+00:00"
   },
   "https://www.circostrada.org/en/funders-and-partners": {
    "first_seen": "2026-12-07T12:33:49+00:00",
@@ -17593,7 +17686,7 @@
    "first_seen": "2026-12-07T12:25:37+00:00",
    "hash": "a71a26eb969b98af6a79",
    "last_changed": "2026-12-07T12:25:37+00:00",
-   "last_checked": "2026-12-24T06:56:03+00:00"
+   "last_checked": "2026-12-25T06:57:56+00:00"
   },
   "https://www.dgartes.gov.pt/en/noticia/10529": {
    "first_seen": "2026-12-09T07:54:25+00:00",
@@ -17611,7 +17704,7 @@
    "first_seen": "2026-12-07T12:25:15+00:00",
    "hash": "4aedab8cf59fd8167c13",
    "last_changed": "2026-12-07T12:25:15+00:00",
-   "last_checked": "2026-12-24T06:55:48+00:00"
+   "last_checked": "2026-12-25T06:57:41+00:00"
   },
   "https://www.egdf.eu/2024-european-video-games-industry-insight-report/": {
    "first_seen": "2026-12-10T08:01:50+00:00",
@@ -17949,6 +18042,12 @@
    "last_changed": "2026-12-08T07:19:06+00:00",
    "last_checked": "2026-12-08T07:19:06+00:00"
   },
+  "https://www.kunsten.be/en/calls/open-arts-call-for-participatory-art/": {
+   "first_seen": "2026-12-25T07:00:52+00:00",
+   "hash": "d0fd8aea62f19007b94b",
+   "last_changed": "2026-12-25T07:00:52+00:00",
+   "last_checked": "2026-12-25T07:00:52+00:00"
+  },
   "https://www.kunsten.be/en/calls/open-call-festival-narcisse-friends-2027-elles/": {
    "first_seen": "2026-12-11T07:47:19+00:00",
    "hash": "dfdffa4cd887b59a64c6",
@@ -18253,7 +18352,7 @@
    "first_seen": "2026-12-07T12:25:43+00:00",
    "hash": "ccb777f592ed4989063b",
    "last_changed": "2026-12-24T06:56:08+00:00",
-   "last_checked": "2026-12-24T06:56:08+00:00"
+   "last_checked": "2026-12-25T06:58:01+00:00"
   },
   "https://www.ne-mo.org/news-events/article/call-for-applications-nemo-one-to-one-mentoring-programme-2027/": {
    "first_seen": "2026-12-15T07:51:40+00:00",
