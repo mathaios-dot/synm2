@@ -1239,28 +1239,28 @@
   "https://callforcurators.com/beyond-the-box-diverging-curatorial-practices/": [],
   "https://callforcurators.com/call/sac-international-curatorial-residency-program-2027/": [
    {
-    "activity_type": "Residency",
+    "activity_type": "Residency; Funding scheme",
     "amount_eur": 4000,
-    "amount_note": "Residency covers jurying and curatorial proposal costs of 2,000 € and exhibition management and production costs of 2,000 € (both subject to applicable taxes), plus accommodation and travel. No application fee is stated.",
+    "amount_note": "2,000 EUR fee for jurying the prize and the curatorial proposal, plus 2,000 EUR management and production costs of the exhibition (both subject to applicable taxes); accommodation and travel also covered. No application fee stated.",
     "apply_url": "",
     "change": "changed",
     "country": "Spain",
     "deadline": "2027-01-31",
     "first_seen": "2026-12-07",
-    "flags": "Geographical scope limited to Europe, the Mediterranean and North Africa; direct application link not shown in text (submission form on external site); published date not stated on page",
-    "keywords": "Curatorial and cross-disciplinary work; Visual arts; Contemporary art; Research",
+    "flags": "Geographical scope of proposals limited to Europe, the Mediterranean and North Africa; direct application link not given on page",
+    "keywords": "Visual arts; Curatorial and cross-disciplinary work; Contemporary art; Research",
     "location": "Barcelona, Spain",
     "opens": "",
     "organizer": "Sant Andreu Contemporani, in collaboration with Fabra i Coats – Fàbrica de Creació de Barcelona",
     "phase": "",
-    "published": "",
+    "published": "2026-11-18",
     "sector": "Visual Arts",
     "source": "SAC Curatorial Residency 2027",
-    "summary": "An open call for an international curator to join the jury of the Miquel Casablancas Prize for the Visual Arts in 2027 and then develop a curatorial project with selected Catalan artists. The residency is hosted in Barcelona by Sant Andreu Contemporani and Fabra i Coats, and the resulting exhibition is presented in the curator's country of residence or another international venue.",
+    "summary": "A residency open to international curators based in Barcelona, where the selected curator joins the jury of the Miquel Casablancas Prize for the Visual Arts in 2027 and later develops a curatorial project with Catalan artists from the prize applicants. The resulting project is presented in the curator's country of residence or another international venue.",
     "title": "SAC International Curatorial Residency Program 2027",
     "url": "https://callforcurators.com/call/sac-international-curatorial-residency-program-2027/",
     "who": "Self-employed",
-    "why_money": "Project; Mobility"
+    "why_money": "Project; Research and development"
    }
   ],
   "https://callforcurators.com/casco-art-institute-working-for-the-commons/": [],
@@ -2298,6 +2298,32 @@
   "https://neon.org.gr/wp-content/uploads/2026/04/NEON-OVERVIEW-2012-2026.pdf": [],
   "https://neon.org.gr/wp-content/uploads/2026/04/PR-NEON-20-APRIL-26-EN.pdf": [],
   "https://neon.org.gr/wp-content/uploads/2026/11/PR-MRA-EN.pdf": [],
+  "https://on-the-move.org/news/421-residency-artists-west-asia-north-africa-and-south-asia-2027-uae": [
+   {
+    "activity_type": "Residency",
+    "amount_eur": null,
+    "amount_note": "Residency includes a private studio space, travel and accommodation arranged for those based outside the UAE, a stipend/per diem and a production budget; no figures or currency stated on the page.",
+    "apply_url": "",
+    "change": "new",
+    "country": "",
+    "deadline": "2027-01-03",
+    "first_seen": "2026-12-26",
+    "flags": "Outside SYNM's countries (UAE); eligibility restricted to West Asia, North Africa and South Asia regions; applicants must be over 21 and not enrolled in a degree programme; funding amounts not stated; direct application link not present on page",
+    "keywords": "Visual arts; Contemporary art; Research; Interdisciplinary art practices",
+    "location": "UAE (MiZa)",
+    "opens": "",
+    "organizer": "421 Arts Campus",
+    "phase": "",
+    "published": "",
+    "sector": "Visual Arts",
+    "source": "On the Move – news and calls",
+    "summary": "A five-month studio residency at 421 Arts Campus in MiZa, UAE, running in two cohorts during 2027 and open to creative practitioners from West Asia, North Africa and South Asia. The programme prioritises open-ended studio experimentation rather than finished outcomes, with three artists selected per cohort.",
+    "title": "421 Residency for Artists in West Asia, North Africa and South Asia 2027 (UAE)",
+    "url": "https://on-the-move.org/news/421-residency-artists-west-asia-north-africa-and-south-asia-2027-uae",
+    "who": "Self-employed",
+    "why_money": "Research and development"
+   }
+  ],
   "https://on-the-move.org/news/5th-dancing-routes-komotini-festival-greece": [
    {
     "activity_type": "Fair/ Exhibition/ Festival",
@@ -2747,7 +2773,7 @@
     "amount_eur": 15000,
     "amount_note": "Maximum budget of 15,000 EUR excluding VAT, inclusive of expenses, over the full contract period; payable in up to three monthly invoices of no more than 5,000 EUR each.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "Ireland, Republic of (EIRE)",
     "deadline": "2027-01-04",
     "first_seen": "2026-12-25",
@@ -4414,26 +4440,26 @@
    {
     "activity_type": "Fair/ Exhibition/ Festival; Residency",
     "amount_eur": null,
-    "amount_note": "Production grant of up to 2,000,000 JPY per selected project depending on scope, with the final amount set after review of the submitted budget; operational support with accommodation arrangements, field research and installation coordination. Application fee of ¥1,500 JPY per project proposal (max. two proposals per applicant), paid by credit card via Square (required for international applicants) or domestic bank transfer in Japan; bank charges and taxes/withholding for overseas applicants follow Japanese regulations.",
-    "apply_url": "",
-    "change": "unchanged",
+    "amount_note": "Production grant of up to 2,000,000 JPY per selected project, amount confirmed after review of the submitted budget estimate. Application fee of 1,500 JPY per project proposal (maximum two proposals per applicant); international applicants must pay by credit card via Square. Organizer provides accommodation arrangement, local field research and installation coordination support; artists cover their own personnel, equipment, travel, visa and insurance costs within the project budget and must submit a full revenue/expenditure plan for revenue-generating projects.",
+    "apply_url": "https://sado-art.com/en/news/4424/",
+    "change": "changed",
     "country": "",
     "deadline": "2027-01-05",
     "first_seen": "2026-12-07",
-    "flags": "Outside SYNM's countries (Japan); deadline extended from 2026-12-22 to 2027-01-05 JST; apply link not on page (Google Form via official website); applicants over 18 of any nationality; selected artists responsible for visas, insurance, personnel and equipment costs",
-    "keywords": "Contemporary art; Performing arts; Cultural Heritage; Food; Digital arts; Interdisciplinary art practices",
+    "flags": "Outside SYNM's countries (Japan); deadline extended to 2027-01-05 JST from 2026-12-22; application via Google Form and fee payment required; selection announcement from March 2027",
+    "keywords": "Visual arts; Performing arts; Cultural Heritage; Contemporary art; Digital arts",
     "location": "Sado Island, Japan",
     "opens": "",
-    "organizer": "Sado International Art Promotion Organization (General Incorporated Association); Japan Arts Council; Agency for Cultural Affairs, Government of Japan",
+    "organizer": "Sado International Art Promotion Organization (Sado Island Galaxy Art Festival Secretariat)",
     "phase": "",
     "published": "",
-    "sector": "All CCS; Visual Arts; Performing Arts; Festivals",
+    "sector": "Visual Arts; Performing Arts; Festivals; Cross-sectoral",
     "source": "Sado Island Galaxy Art Festival 2027",
-    "summary": "An open call for site-specific artworks, performances and community, food or technology projects for the Sado Island Galaxy Art Festival 2027, held from July to November 2027 across Sado Island. Around 4–5 selected projects receive a production grant and operational support.",
-    "title": "Open Call for Artworks: Sado Island Galaxy Art Festival 2027",
+    "summary": "Open call for site-specific artworks, performances, and community, food-culture, technology, or freestyle projects responding to Sado Island's environment, heritage, and communities, for presentation during the 2027 festival. Around 4–5 projects will be selected and each receives a production grant of up to 2,000,000 JPY.",
+    "title": "Sado Island Galaxy Art Festival 2027 – Open Call for Artworks and Projects",
     "url": "https://sado-art.com/en/news/4499/",
-    "who": "Self-employed; Non-profit; For-profit",
-    "why_money": "Project"
+    "who": "Self-employed; For-profit; Non-profit",
+    "why_money": "Project; Research and development"
    }
   ],
   "https://sharpe.sk/artist-application/": [
@@ -10469,7 +10495,7 @@
     "amount_eur": null,
     "amount_note": "Application is free. No funding, stipend or prize amount is stated; the reward is a published essay, and the resulting publications are free to read (no paywall).",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-29",
     "first_seen": "2026-12-25",
@@ -11951,7 +11977,7 @@
     "amount_eur": null,
     "amount_note": "Free to enter; no fee, stipend or budget stated on the page.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "Germany; France; Italy",
     "deadline": "",
     "first_seen": "2026-12-25",
@@ -13426,7 +13452,8 @@
    "https://on-the-move.org/news/gnrationteatro-das-figuras-performance-work-media-art-residency-and-presentation-2027-portugal",
    "https://on-the-move.org/news/kucku-residence-2027-kucku-sapiens-finland",
    "https://on-the-move.org/news/eu-com-e-call-participatory-art-projects-germany-france-italy",
-   "https://on-the-move.org/news/imma-creative-europe-grant-writer-remote"
+   "https://on-the-move.org/news/imma-creative-europe-grant-writer-remote",
+   "https://on-the-move.org/news/421-residency-artists-west-asia-north-africa-and-south-asia-2027-uae"
   ],
   "https://performeurope.eu/": [
    "https://performeurope.eu/perform-europes-open-call-is-closed-heres-what-happens-next/",
@@ -14314,7 +14341,7 @@
    "first_seen": "2026-12-07T12:24:55+00:00",
    "hash": "85954d002469b1a7915c",
    "last_changed": "2026-12-07T12:24:55+00:00",
-   "last_checked": "2026-12-25T06:57:24+00:00"
+   "last_checked": "2026-12-26T06:46:31+00:00"
   },
   "https://callforcurators.com/a-brief-history-of-curating-new-media-art/": {
    "first_seen": "2026-12-08T07:12:09+00:00",
@@ -14342,9 +14369,9 @@
   },
   "https://callforcurators.com/call/sac-international-curatorial-residency-program-2027/": {
    "first_seen": "2026-12-07T12:25:01+00:00",
-   "hash": "94b95f0945d7a000fde3",
-   "last_changed": "2026-12-25T06:57:29+00:00",
-   "last_checked": "2026-12-25T06:57:29+00:00"
+   "hash": "682762b9f257d405b69c",
+   "last_changed": "2026-12-26T06:46:36+00:00",
+   "last_checked": "2026-12-26T06:46:36+00:00"
   },
   "https://callforcurators.com/casco-art-institute-working-for-the-commons/": {
    "first_seen": "2026-12-07T12:27:12+00:00",
@@ -14494,7 +14521,7 @@
    "first_seen": "2026-12-07T12:26:00+00:00",
    "hash": "799962bcdffd7875ab49",
    "last_changed": "2026-12-23T06:55:56+00:00",
-   "last_checked": "2026-12-25T06:58:13+00:00"
+   "last_checked": "2026-12-26T06:47:31+00:00"
   },
   "https://creativesunite.eu/article/africaeurope-call-opens-for-audio-visual-upskilling-projects": {
    "first_seen": "2026-12-19T06:44:56+00:00",
@@ -14668,7 +14695,7 @@
    "first_seen": "2026-12-07T12:32:34+00:00",
    "hash": "b427c59829645a0d9892",
    "last_changed": "2026-12-09T07:44:31+00:00",
-   "last_checked": "2026-12-25T06:58:57+00:00"
+   "last_checked": "2026-12-26T06:48:22+00:00"
   },
   "https://cultureactioneurope.org/news/200-cultural-organisations-oppose-proposed-cuts-to-creative-europe/": {
    "first_seen": "2026-12-07T12:35:15+00:00",
@@ -14806,7 +14833,7 @@
    "first_seen": "2026-12-07T12:26:07+00:00",
    "hash": "19397adec7e9a06f58f7",
    "last_changed": "2026-12-22T06:55:49+00:00",
-   "last_checked": "2026-12-25T06:58:18+00:00"
+   "last_checked": "2026-12-26T06:47:36+00:00"
   },
   "https://eit-culture-creativity.eu/your-opportunities/calls-funding/seasonal-schools-creative-entrepreneurship": {
    "first_seen": "2026-12-07T12:32:41+00:00",
@@ -15076,7 +15103,7 @@
    "first_seen": "2026-12-07T12:25:08+00:00",
    "hash": "5e08d2ae03b036cc1cad",
    "last_changed": "2026-12-10T07:50:35+00:00",
-   "last_checked": "2026-12-25T06:57:37+00:00"
+   "last_checked": "2026-12-26T06:46:48+00:00"
   },
   "https://musicfinland.fi/en/news/finnish-acts-at-wtf-viva-sounds-26": {
    "first_seen": "2026-12-09T07:54:46+00:00",
@@ -15167,6 +15194,12 @@
    "hash": "30036a92d43a09e9e9f7",
    "last_changed": "2026-12-08T07:16:40+00:00",
    "last_checked": "2026-12-08T07:16:40+00:00"
+  },
+  "https://on-the-move.org/news/421-residency-artists-west-asia-north-africa-and-south-asia-2027-uae": {
+   "first_seen": "2026-12-26T06:47:45+00:00",
+   "hash": "8db546018cb368e9a2ba",
+   "last_changed": "2026-12-26T06:47:45+00:00",
+   "last_checked": "2026-12-26T06:47:45+00:00"
   },
   "https://on-the-move.org/news/5th-dancing-routes-komotini-festival-greece": {
    "first_seen": "2026-12-10T07:51:47+00:00",
@@ -16348,19 +16381,19 @@
    "first_seen": "2026-12-07T12:25:50+00:00",
    "hash": "9c3e80a58d9f061f6007",
    "last_changed": "2026-12-07T12:25:50+00:00",
-   "last_checked": "2026-12-25T06:58:06+00:00"
+   "last_checked": "2026-12-26T06:47:24+00:00"
   },
   "https://sado-art.com/en/news/4499/": {
    "first_seen": "2026-12-07T12:25:30+00:00",
-   "hash": "19ce3328a1ef1b0a34c0",
-   "last_changed": "2026-12-18T06:50:21+00:00",
-   "last_checked": "2026-12-25T06:57:51+00:00"
+   "hash": "eb318a2980b1c6e4825c",
+   "last_changed": "2026-12-26T06:47:02+00:00",
+   "last_checked": "2026-12-26T06:47:02+00:00"
   },
   "https://sharpe.sk/artist-application/": {
    "first_seen": "2026-12-07T12:24:49+00:00",
    "hash": "e3dfd803da60f47207b7",
    "last_changed": "2026-12-11T07:41:36+00:00",
-   "last_checked": "2026-12-25T06:57:20+00:00"
+   "last_checked": "2026-12-26T06:46:27+00:00"
   },
   "https://traduki.eu/beschlussfassung-november-2026/": {
    "first_seen": "2026-12-09T07:56:07+00:00",
@@ -17548,7 +17581,7 @@
    "first_seen": "2026-12-07T12:25:22+00:00",
    "hash": "80cc06a3956a0d64a655",
    "last_changed": "2026-12-12T07:25:16+00:00",
-   "last_checked": "2026-12-25T06:57:46+00:00"
+   "last_checked": "2026-12-26T06:46:57+00:00"
   },
   "https://www.circostrada.org/en/funders-and-partners": {
    "first_seen": "2026-12-07T12:33:49+00:00",
@@ -17686,7 +17719,7 @@
    "first_seen": "2026-12-07T12:25:37+00:00",
    "hash": "a71a26eb969b98af6a79",
    "last_changed": "2026-12-07T12:25:37+00:00",
-   "last_checked": "2026-12-25T06:57:56+00:00"
+   "last_checked": "2026-12-26T06:47:14+00:00"
   },
   "https://www.dgartes.gov.pt/en/noticia/10529": {
    "first_seen": "2026-12-09T07:54:25+00:00",
@@ -17704,7 +17737,7 @@
    "first_seen": "2026-12-07T12:25:15+00:00",
    "hash": "4aedab8cf59fd8167c13",
    "last_changed": "2026-12-07T12:25:15+00:00",
-   "last_checked": "2026-12-25T06:57:41+00:00"
+   "last_checked": "2026-12-26T06:46:52+00:00"
   },
   "https://www.egdf.eu/2024-european-video-games-industry-insight-report/": {
    "first_seen": "2026-12-10T08:01:50+00:00",
@@ -18352,7 +18385,7 @@
    "first_seen": "2026-12-07T12:25:43+00:00",
    "hash": "ccb777f592ed4989063b",
    "last_changed": "2026-12-24T06:56:08+00:00",
-   "last_checked": "2026-12-25T06:58:01+00:00"
+   "last_checked": "2026-12-26T06:47:19+00:00"
   },
   "https://www.ne-mo.org/news-events/article/call-for-applications-nemo-one-to-one-mentoring-programme-2027/": {
    "first_seen": "2026-12-15T07:51:40+00:00",
