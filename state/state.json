@@ -1239,16 +1239,16 @@
   "https://callforcurators.com/beyond-the-box-diverging-curatorial-practices/": [],
   "https://callforcurators.com/call/sac-international-curatorial-residency-program-2027/": [
    {
-    "activity_type": "Residency; Funding scheme",
+    "activity_type": "Residency",
     "amount_eur": 4000,
-    "amount_note": "2,000 EUR fee for jurying the prize and the curatorial proposal, plus 2,000 EUR management and production costs of the exhibition (both subject to applicable taxes); accommodation and travel also covered. No application fee stated.",
+    "amount_note": "2,000 EUR fee for jurying the prize and the curatorial proposal, plus 2,000 EUR for exhibition management and production costs (both subject to applicable taxes); accommodation and travel are also covered. No application fee stated.",
     "apply_url": "",
     "change": "changed",
     "country": "Spain",
     "deadline": "2027-01-31",
     "first_seen": "2026-12-07",
-    "flags": "Geographical scope of proposals limited to Europe, the Mediterranean and North Africa; direct application link not given on page",
-    "keywords": "Visual arts; Curatorial and cross-disciplinary work; Contemporary art; Research",
+    "flags": "Geographic scope limited to Europe, the Mediterranean and North Africa; direct application form link not present on this page; sector: 'Curatorial and cross-disciplinary work' is not a SYNM label",
+    "keywords": "Visual arts; Curatorial and cross-disciplinary work; Contemporary art",
     "location": "Barcelona, Spain",
     "opens": "",
     "organizer": "Sant Andreu Contemporani, in collaboration with Fabra i Coats – Fàbrica de Creació de Barcelona",
@@ -1256,11 +1256,11 @@
     "published": "2026-11-18",
     "sector": "Visual Arts",
     "source": "SAC Curatorial Residency 2027",
-    "summary": "A residency open to international curators based in Barcelona, where the selected curator joins the jury of the Miquel Casablancas Prize for the Visual Arts in 2027 and later develops a curatorial project with Catalan artists from the prize applicants. The resulting project is presented in the curator's country of residence or another international venue.",
+    "summary": "An open call for an international curator to join the jury of the Miquel Casablancas Prize for the Visual Arts in 2027 and afterwards develop a curatorial project with Catalan artists selected from prize applicants. The residency is hosted in Barcelona and the resulting exhibition is presented in the curator's country of residence or another international venue.",
     "title": "SAC International Curatorial Residency Program 2027",
     "url": "https://callforcurators.com/call/sac-international-curatorial-residency-program-2027/",
     "who": "Self-employed",
-    "why_money": "Project; Research and development"
+    "why_money": "Mobility; Project"
    }
   ],
   "https://callforcurators.com/casco-art-institute-working-for-the-commons/": [],
@@ -2304,7 +2304,7 @@
     "amount_eur": null,
     "amount_note": "Residency includes a private studio space, travel and accommodation arranged for those based outside the UAE, a stipend/per diem and a production budget; no figures or currency stated on the page.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2027-01-03",
     "first_seen": "2026-12-26",
@@ -4442,7 +4442,7 @@
     "amount_eur": null,
     "amount_note": "Production grant of up to 2,000,000 JPY per selected project, amount confirmed after review of the submitted budget estimate. Application fee of 1,500 JPY per project proposal (maximum two proposals per applicant); international applicants must pay by credit card via Square. Organizer provides accommodation arrangement, local field research and installation coordination support; artists cover their own personnel, equipment, travel, visa and insurance costs within the project budget and must submit a full revenue/expenditure plan for revenue-generating projects.",
     "apply_url": "https://sado-art.com/en/news/4424/",
-    "change": "changed",
+    "change": "unchanged",
     "country": "",
     "deadline": "2027-01-05",
     "first_seen": "2026-12-07",
@@ -9529,6 +9529,32 @@
     "why_money": "Project"
    }
   ],
+  "https://www.artconnect.com/opportunity/RWzX2zKchRdLvtENbng-A": [
+   {
+    "activity_type": "Funding scheme",
+    "amount_eur": null,
+    "amount_note": "No prize amount stated; awards cover production, travel, accommodation and meals; duos share the prize and construction budget; application is free.",
+    "apply_url": "",
+    "change": "new",
+    "country": "Greece",
+    "deadline": "2026-12-30",
+    "first_seen": "2026-12-27",
+    "flags": "No application link captured on page; prize amount not stated; no publication date",
+    "keywords": "Contemporary art; Visual arts; Sculpting; Environment; Interdisciplinary art practices",
+    "location": "Agios Nikolaos, Crete",
+    "opens": "",
+    "organizer": "G. & A. Mamidakis Foundation",
+    "phase": "",
+    "published": "",
+    "sector": "Visual Arts",
+    "source": "ArtConnect – opportunities",
+    "summary": "An international art prize inviting proposals for a large-scale, site-specific outdoor sculptural installation to be permanently displayed in Agios Nikolaos, Crete. The winning work joins the Foundation's permanent art collection.",
+    "title": "Art Prize 2027",
+    "url": "https://www.artconnect.com/opportunity/RWzX2zKchRdLvtENbng-A",
+    "who": "Self-employed",
+    "why_money": "Project"
+   }
+  ],
   "https://www.artconnect.com/opportunity/T_VrMW294VYTg-jDqvzjv": [
    {
     "activity_type": "Residency",
@@ -10799,6 +10825,32 @@
     "url": "https://www.artconnect.com/opportunity/r6ecS1WI9hGvlpsZrPDhM",
     "who": "Self-employed",
     "why_money": "Bridging a funding gap; Skills development"
+   }
+  ],
+  "https://www.artconnect.com/opportunity/rTfLZIGjKYa8yQoeES6kf": [
+   {
+    "activity_type": "Residency",
+    "amount_eur": null,
+    "amount_note": "No fee, stipend or production budget is stated; the page says the residency is free and KOINONO covers accommodation, travel to and from Tinos, local transport and meals. No artist fee is provided.",
+    "apply_url": "",
+    "change": "new",
+    "country": "Greece",
+    "deadline": "2026-12-30",
+    "first_seen": "2026-12-27",
+    "flags": "Apply link not present in page text (only 'Apply now' buttons); eligibility wording mentions individuals, creators and groups but organisational status not specified",
+    "keywords": "Arts; Architecture; Cultural Heritage; Contemporary art; Research; Interdisciplinary art practices",
+    "location": "Tinos, Greece",
+    "opens": "",
+    "organizer": "KOINONO – The Tinos Art Gathering",
+    "phase": "",
+    "published": "",
+    "sector": "All CCS",
+    "source": "ArtConnect – opportunities",
+    "summary": "An international artist residency on Tinos (Greece) inviting artists, creators, researchers and interdisciplinary groups to develop site-specific works in 12 traditional dovecotes in October 2027, ending with a public presentation. Up to 12 projects are selected; accommodation, travel to and from Tinos, local transport and meals are covered.",
+    "title": "Rebuild for Flight: Responding to Traditional Dovecotes",
+    "url": "https://www.artconnect.com/opportunity/rTfLZIGjKYa8yQoeES6kf",
+    "who": "Self-employed; Non-profit",
+    "why_money": "Project"
    }
   ],
   "https://www.artconnect.com/opportunity/sJg-ws8jzz06fciSSKF6B": [
@@ -13822,7 +13874,9 @@
    "https://www.artconnect.com/opportunity/UoAl7dWBRJOwzBXLmVMjq",
    "https://www.artconnect.com/opportunity/_tLZogfS5A1EHYjC12IXl",
    "https://www.artconnect.com/opportunity/3a7OAhXT7DFl69-UCE3HG",
-   "https://www.artconnect.com/opportunity/kmCg2PgUfouIjXqkuwqix"
+   "https://www.artconnect.com/opportunity/kmCg2PgUfouIjXqkuwqix",
+   "https://www.artconnect.com/opportunity/RWzX2zKchRdLvtENbng-A",
+   "https://www.artconnect.com/opportunity/rTfLZIGjKYa8yQoeES6kf"
   ],
   "https://www.artscouncil.ie/funding/": [
    "https://artscouncil.ie/funding-opportunities/artist-in-the-community-scheme-round-1/",
@@ -14341,7 +14395,7 @@
    "first_seen": "2026-12-07T12:24:55+00:00",
    "hash": "85954d002469b1a7915c",
    "last_changed": "2026-12-07T12:24:55+00:00",
-   "last_checked": "2026-12-26T06:46:31+00:00"
+   "last_checked": "2026-12-27T06:47:18+00:00"
   },
   "https://callforcurators.com/a-brief-history-of-curating-new-media-art/": {
    "first_seen": "2026-12-08T07:12:09+00:00",
@@ -14369,9 +14423,9 @@
   },
   "https://callforcurators.com/call/sac-international-curatorial-residency-program-2027/": {
    "first_seen": "2026-12-07T12:25:01+00:00",
-   "hash": "682762b9f257d405b69c",
-   "last_changed": "2026-12-26T06:46:36+00:00",
-   "last_checked": "2026-12-26T06:46:36+00:00"
+   "hash": "31eb2dd349cf9d272977",
+   "last_changed": "2026-12-27T06:47:22+00:00",
+   "last_checked": "2026-12-27T06:47:22+00:00"
   },
   "https://callforcurators.com/casco-art-institute-working-for-the-commons/": {
    "first_seen": "2026-12-07T12:27:12+00:00",
@@ -14521,7 +14575,7 @@
    "first_seen": "2026-12-07T12:26:00+00:00",
    "hash": "799962bcdffd7875ab49",
    "last_changed": "2026-12-23T06:55:56+00:00",
-   "last_checked": "2026-12-26T06:47:31+00:00"
+   "last_checked": "2026-12-27T06:48:04+00:00"
   },
   "https://creativesunite.eu/article/africaeurope-call-opens-for-audio-visual-upskilling-projects": {
    "first_seen": "2026-12-19T06:44:56+00:00",
@@ -14695,7 +14749,7 @@
    "first_seen": "2026-12-07T12:32:34+00:00",
    "hash": "b427c59829645a0d9892",
    "last_changed": "2026-12-09T07:44:31+00:00",
-   "last_checked": "2026-12-26T06:48:22+00:00"
+   "last_checked": "2026-12-27T06:48:47+00:00"
   },
   "https://cultureactioneurope.org/news/200-cultural-organisations-oppose-proposed-cuts-to-creative-europe/": {
    "first_seen": "2026-12-07T12:35:15+00:00",
@@ -14833,7 +14887,7 @@
    "first_seen": "2026-12-07T12:26:07+00:00",
    "hash": "19397adec7e9a06f58f7",
    "last_changed": "2026-12-22T06:55:49+00:00",
-   "last_checked": "2026-12-26T06:47:36+00:00"
+   "last_checked": "2026-12-27T06:48:10+00:00"
   },
   "https://eit-culture-creativity.eu/your-opportunities/calls-funding/seasonal-schools-creative-entrepreneurship": {
    "first_seen": "2026-12-07T12:32:41+00:00",
@@ -15103,7 +15157,7 @@
    "first_seen": "2026-12-07T12:25:08+00:00",
    "hash": "5e08d2ae03b036cc1cad",
    "last_changed": "2026-12-10T07:50:35+00:00",
-   "last_checked": "2026-12-26T06:46:48+00:00"
+   "last_checked": "2026-12-27T06:47:30+00:00"
   },
   "https://musicfinland.fi/en/news/finnish-acts-at-wtf-viva-sounds-26": {
    "first_seen": "2026-12-09T07:54:46+00:00",
@@ -16381,19 +16435,19 @@
    "first_seen": "2026-12-07T12:25:50+00:00",
    "hash": "9c3e80a58d9f061f6007",
    "last_changed": "2026-12-07T12:25:50+00:00",
-   "last_checked": "2026-12-26T06:47:24+00:00"
+   "last_checked": "2026-12-27T06:47:58+00:00"
   },
   "https://sado-art.com/en/news/4499/": {
    "first_seen": "2026-12-07T12:25:30+00:00",
    "hash": "eb318a2980b1c6e4825c",
    "last_changed": "2026-12-26T06:47:02+00:00",
-   "last_checked": "2026-12-26T06:47:02+00:00"
+   "last_checked": "2026-12-27T06:47:44+00:00"
   },
   "https://sharpe.sk/artist-application/": {
    "first_seen": "2026-12-07T12:24:49+00:00",
    "hash": "e3dfd803da60f47207b7",
    "last_changed": "2026-12-11T07:41:36+00:00",
-   "last_checked": "2026-12-26T06:46:27+00:00"
+   "last_checked": "2026-12-27T06:47:13+00:00"
   },
   "https://traduki.eu/beschlussfassung-november-2026/": {
    "first_seen": "2026-12-09T07:56:07+00:00",
@@ -17265,6 +17319,12 @@
    "last_changed": "2026-12-21T07:14:59+00:00",
    "last_checked": "2026-12-21T07:14:59+00:00"
   },
+  "https://www.artconnect.com/opportunity/RWzX2zKchRdLvtENbng-A": {
+   "first_seen": "2026-12-27T06:48:36+00:00",
+   "hash": "800acc4cf8a22a822328",
+   "last_changed": "2026-12-27T06:48:36+00:00",
+   "last_checked": "2026-12-27T06:48:36+00:00"
+  },
   "https://www.artconnect.com/opportunity/T_VrMW294VYTg-jDqvzjv": {
    "first_seen": "2026-12-09T07:44:00+00:00",
    "hash": "8630777150ad8baf8a74",
@@ -17553,6 +17613,12 @@
    "last_changed": "2026-12-24T06:56:54+00:00",
    "last_checked": "2026-12-24T06:56:54+00:00"
   },
+  "https://www.artconnect.com/opportunity/rTfLZIGjKYa8yQoeES6kf": {
+   "first_seen": "2026-12-27T06:48:40+00:00",
+   "hash": "9047b6cdc66786f3bdc7",
+   "last_changed": "2026-12-27T06:48:40+00:00",
+   "last_checked": "2026-12-27T06:48:40+00:00"
+  },
   "https://www.artconnect.com/opportunity/sJg-ws8jzz06fciSSKF6B": {
    "first_seen": "2026-12-17T06:51:46+00:00",
    "hash": "2e95630b56cfb106b4ef",
@@ -17581,7 +17647,7 @@
    "first_seen": "2026-12-07T12:25:22+00:00",
    "hash": "80cc06a3956a0d64a655",
    "last_changed": "2026-12-12T07:25:16+00:00",
-   "last_checked": "2026-12-26T06:46:57+00:00"
+   "last_checked": "2026-12-27T06:47:39+00:00"
   },
   "https://www.circostrada.org/en/funders-and-partners": {
    "first_seen": "2026-12-07T12:33:49+00:00",
@@ -17719,7 +17785,7 @@
    "first_seen": "2026-12-07T12:25:37+00:00",
    "hash": "a71a26eb969b98af6a79",
    "last_changed": "2026-12-07T12:25:37+00:00",
-   "last_checked": "2026-12-26T06:47:14+00:00"
+   "last_checked": "2026-12-27T06:47:48+00:00"
   },
   "https://www.dgartes.gov.pt/en/noticia/10529": {
    "first_seen": "2026-12-09T07:54:25+00:00",
@@ -17737,7 +17803,7 @@
    "first_seen": "2026-12-07T12:25:15+00:00",
    "hash": "4aedab8cf59fd8167c13",
    "last_changed": "2026-12-07T12:25:15+00:00",
-   "last_checked": "2026-12-26T06:46:52+00:00"
+   "last_checked": "2026-12-27T06:47:34+00:00"
   },
   "https://www.egdf.eu/2024-european-video-games-industry-insight-report/": {
    "first_seen": "2026-12-10T08:01:50+00:00",
@@ -18385,7 +18451,7 @@
    "first_seen": "2026-12-07T12:25:43+00:00",
    "hash": "ccb777f592ed4989063b",
    "last_changed": "2026-12-24T06:56:08+00:00",
-   "last_checked": "2026-12-26T06:47:19+00:00"
+   "last_checked": "2026-12-27T06:47:53+00:00"
   },
   "https://www.ne-mo.org/news-events/article/call-for-applications-nemo-one-to-one-mentoring-programme-2027/": {
    "first_seen": "2026-12-15T07:51:40+00:00",
