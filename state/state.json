@@ -1241,26 +1241,26 @@
    {
     "activity_type": "Residency",
     "amount_eur": 4000,
-    "amount_note": "Fee of 2,000 EUR and production fee of 2,000 EUR, both subject to applicable taxes; accommodation and travel also covered. No application fee mentioned.",
+    "amount_note": "2,000 EUR fee for jurying the prize and the curatorial proposal (subject to applicable taxes); 2,000 EUR management and production costs of the exhibition (subject to applicable taxes); accommodation and travel covered. No application fee mentioned.",
     "apply_url": "",
     "change": "changed",
     "country": "Spain",
     "deadline": "2027-01-31",
     "first_seen": "2026-12-07",
-    "flags": "Application restricted to curators from Europe, the Mediterranean and North Africa; no direct apply link given",
+    "flags": "Geographic scope limited to Europe, the Mediterranean and North Africa; tax treatment of fees unclear; no direct application form link on page",
     "keywords": "Visual arts; Curatorial and cross-disciplinary work; Contemporary art; Research",
     "location": "Barcelona, Spain",
     "opens": "",
     "organizer": "Sant Andreu Contemporani, in collaboration with Fabra i Coats – Fàbrica de Creació de Barcelona",
     "phase": "",
-    "published": "2026-11-18",
+    "published": "",
     "sector": "Visual Arts",
     "source": "SAC Curatorial Residency 2027",
-    "summary": "An international curatorial residency in Barcelona open to curators who will sit on the 2027 Miquel Casablancas Prize for the Visual Arts jury and then develop a curatorial project with selected Catalan artists. The residency covers jury fees, a curatorial fee, exhibition management and production costs, accommodation and travel, and the resulting project is presented abroad in the curator's country of residence or another venue.",
+    "summary": "An open call for an international curator to join the jury of the Miquel Casablancas Prize for the Visual Arts in 2027 and later develop a curatorial project with selected Catalan artists, shown in the curator's country of residence or another international venue. The residency covers jurying and curatorial proposal fees, exhibition management and production costs, accommodation and travel.",
     "title": "SAC International Curatorial Residency Program 2027",
     "url": "https://callforcurators.com/call/sac-international-curatorial-residency-program-2027/",
     "who": "Self-employed",
-    "why_money": "Project; Mobility"
+    "why_money": "Project; Skills development"
    }
   ],
   "https://callforcurators.com/casco-art-institute-working-for-the-commons/": [],
@@ -2663,6 +2663,32 @@
     "why_money": "Project"
    }
   ],
+  "https://on-the-move.org/news/gasworksupe-foundation-2027-residency-artists-baltics-uk": [
+   {
+    "activity_type": "Residency",
+    "amount_eur": null,
+    "amount_note": "Stipend of 175 GBP per week (11 weeks, approx. 1,925 GBP) plus materials budget of up to 800 GBP; return economy flights, airport transfers, visa costs, accommodation, a central London travel card, basic tools and AV equipment are covered. No application fee mentioned. Amounts given in GBP, not converted to EUR.",
+    "apply_url": "",
+    "change": "new",
+    "country": "All Countries",
+    "deadline": "2027-02-02",
+    "first_seen": "2026-12-29",
+    "flags": "Eligibility limited to artists based in Lithuania, Latvia or Estonia; amounts in GBP; no direct application link given; deadline year 2027 stated on page",
+    "keywords": "Visual arts; Contemporary art; Research; Interdisciplinary art practices; Curatorial and cross-disciplinary work",
+    "location": "London, United Kingdom",
+    "opens": "",
+    "organizer": "Gasworks; Upė Foundation",
+    "phase": "",
+    "published": "",
+    "sector": "Visual Arts",
+    "source": "On the Move – news and calls",
+    "summary": "Gasworks invites applications from artists based in Lithuania, Latvia or Estonia for an 11-week, fully funded self-led residency in London in 2027, which also carries a contribution towards a solo exhibition at Gasworks in 2028. The residency is process-based and offers studio space, accommodation, travel and a weekly stipend.",
+    "title": "Gasworks/Upė Foundation: 2027 Residency for Artists in the Baltics (UK)",
+    "url": "https://on-the-move.org/news/gasworksupe-foundation-2027-residency-artists-baltics-uk",
+    "who": "Self-employed",
+    "why_money": "Project; Research and development"
+   }
+  ],
   "https://on-the-move.org/news/gibanica-biennial-contemporary-dance-dance-criticism-workshop-2027-slovenia": [
    {
     "activity_type": "Workshop",
@@ -3085,7 +3111,7 @@
     "amount_eur": 4000,
     "amount_note": "2,000 EUR (subject to applicable taxes) for jurying the prize and the curatorial proposal, plus 2,000 EUR (subject to applicable taxes) for exhibition management and production costs, plus accommodation and travel. No application fee stated.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "Spain",
     "deadline": "2027-01-31",
     "first_seen": "2026-12-28",
@@ -8963,7 +8989,7 @@
     "amount_eur": null,
     "amount_note": "Application fee of $12 USD (not EUR). Grand prize: solo monograph published with global distribution, 50% profit share on book sales, 2 free physical copies, 800+ word essay by a professional arts writer, permanent online solo exhibition on Artwork Archive, online catalogue publication and certificate. 2nd and 3rd place: permanent online solo exhibition and certificate. No cash stipend stated.",
     "apply_url": "https://www.pointpleasantpublishing.net/post-contemporary-contest",
-    "change": "new",
+    "change": "unchanged",
     "country": "All Countries",
     "deadline": "2027-04-05",
     "first_seen": "2026-12-28",
@@ -9223,7 +9249,7 @@
     "amount_eur": null,
     "amount_note": "Award amount of $1000 (USD), paid to the recipient of the biannual grant; no application fee (listed as FREE).",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "All Countries",
     "deadline": "2026-12-30",
     "first_seen": "2026-12-28",
@@ -9997,6 +10023,32 @@
     "why_money": "Project; Skills development"
    }
   ],
+  "https://www.artconnect.com/opportunity/ZW05LHsI3CNjZyChHMLhg": [
+   {
+    "activity_type": "Residency",
+    "amount_eur": null,
+    "amount_note": "No funding amount stated; the residency fee is listed as FREE, and a private room and studio are provided. The page indicates applicants may need their own external funding or a reference letter and must carry out mandatory workshops and lectures locally.",
+    "apply_url": "",
+    "change": "new",
+    "country": "",
+    "deadline": "2027-01-17",
+    "first_seen": "2026-12-29",
+    "flags": "Outside SYNM's countries (Japan); apply link not present on page; requires funding or reference letter per page summary",
+    "keywords": "Visual arts; Interdisciplinary art practices; Cultural Heritage",
+    "location": "Yamaguchi, Japan",
+    "opens": "",
+    "organizer": "Akiyoshidai International Art Village",
+    "phase": "",
+    "published": "",
+    "sector": "All CCS",
+    "source": "ArtConnect – opportunities",
+    "summary": "A residency fellowship run by the Akiyoshidai International Art Village in Yamaguchi, Japan, for domestic and international artists across disciplines. Residents stay up to two months and are expected to engage with local people through workshops, lectures and exhibitions.",
+    "title": "Artist in Residence Fellowship Program 2027",
+    "url": "https://www.artconnect.com/opportunity/ZW05LHsI3CNjZyChHMLhg",
+    "who": "Self-employed",
+    "why_money": "Project; Mobility"
+   }
+  ],
   "https://www.artconnect.com/opportunity/_tLZogfS5A1EHYjC12IXl": [
    {
     "activity_type": "Residency",
@@ -10599,7 +10651,7 @@
     "amount_eur": null,
     "amount_note": "$50,000 USD covering six months of living and working expenses in New York City; application fee is FREE.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2026-12-30",
     "first_seen": "2026-12-28",
@@ -13212,6 +13264,32 @@
    }
   ],
   "https://www.ne-mo.org/news-events/article/nemo-contributes-to-faros-special-edition-magazine-on-cultural-heritage-funding-cuts-in-flanders/": [],
+  "https://www.ne-mo.org/news-events/article/open-call-for-funding-to-test-digital-tools-for-preserving-colour-in-cultural-heritage/": [
+   {
+    "activity_type": "Funding scheme",
+    "amount_eur": 60000,
+    "amount_note": "Up to €60,000 per institution, or up to €100,000 for eligible partnerships; between 6 and 10 pilot projects will be funded. No application fee mentioned; full funding conditions are on the COLOURS website.",
+    "apply_url": "",
+    "change": "new",
+    "country": "All Countries",
+    "deadline": "2027-01-27",
+    "first_seen": "2026-12-29",
+    "flags": "Apply link not on this page (details on the COLOURS website); eligibility limited to museums and cultural heritage institutions, including partnerships for the higher amount; no published date given; Over SYNM's €30,000 slider maximum; set the slider to max",
+    "keywords": "Cultural Heritage; Research; Digital approaches; AI; Environment",
+    "location": "Europe",
+    "opens": "",
+    "organizer": "COLOURS project (in connection with the European Collaborative Cloud for Cultural Heritage / ECHOES); shared by NEMO",
+    "phase": "",
+    "published": "",
+    "sector": "Cultural Heritage & Museums",
+    "source": "NEMO – news",
+    "summary": "The COLOURS project invites museums and other cultural heritage institutions to propose pilot projects that test digital tools for studying, preserving and presenting colour-sensitive collections, such as paintings, sculptures, textiles, manuscripts, early colour photography, films and architectural surfaces. Selected institutions run a pilot based on one of four scenarios: collaborative decision-making, predictive restoration, advanced restoration tools or public engagement.",
+    "title": "COLOURS Open Call: Pilot Projects Testing Digital Tools for Preserving Colour in Cultural Heritage",
+    "url": "https://www.ne-mo.org/news-events/article/open-call-for-funding-to-test-digital-tools-for-preserving-colour-in-cultural-heritage/",
+    "who": "Non-profit",
+    "why_money": "Project; Research and development"
+   }
+  ],
   "https://www.ne-mo.org/news-events/filter/museum-funding/": [],
   "https://www.visegradfund.org/strategic-grants-apply": [
    {
@@ -13610,7 +13688,8 @@
    "https://on-the-move.org/news/eu-com-e-call-participatory-art-projects-germany-france-italy",
    "https://on-the-move.org/news/imma-creative-europe-grant-writer-remote",
    "https://on-the-move.org/news/421-residency-artists-west-asia-north-africa-and-south-asia-2027-uae",
-   "https://on-the-move.org/news/sac-international-curatorial-residency-programme-2027-spain-remote"
+   "https://on-the-move.org/news/sac-international-curatorial-residency-programme-2027-spain-remote",
+   "https://on-the-move.org/news/gasworksupe-foundation-2027-residency-artists-baltics-uk"
   ],
   "https://performeurope.eu/": [
    "https://performeurope.eu/perform-europes-open-call-is-closed-heres-what-happens-next/",
@@ -13984,7 +14063,8 @@
    "https://www.artconnect.com/opportunity/rTfLZIGjKYa8yQoeES6kf",
    "https://www.artconnect.com/opportunity/ATOCXb7W4KVVeMDM-8lH5",
    "https://www.artconnect.com/opportunity/kkE3KVS3KplroDpfIawGb",
-   "https://www.artconnect.com/opportunity/Ge1qvk5jwEtCHYX4G1KLF"
+   "https://www.artconnect.com/opportunity/Ge1qvk5jwEtCHYX4G1KLF",
+   "https://www.artconnect.com/opportunity/ZW05LHsI3CNjZyChHMLhg"
   ],
   "https://www.artscouncil.ie/funding/": [
    "https://artscouncil.ie/funding-opportunities/artist-in-the-community-scheme-round-1/",
@@ -14197,7 +14277,8 @@
    "https://www.ne-mo.org/news-events/filter/museum-funding/",
    "https://www.ne-mo.org/news-events/article/call-for-applications-nemo-one-to-one-mentoring-programme-2027/",
    "https://www.ne-mo.org/news-events/article/join-nemo-for-free-in-2027-applications-open-for-trial-membership/",
-   "https://www.ne-mo.org/news-events/article/nemo-contributes-to-faros-special-edition-magazine-on-cultural-heritage-funding-cuts-in-flanders/"
+   "https://www.ne-mo.org/news-events/article/nemo-contributes-to-faros-special-edition-magazine-on-cultural-heritage-funding-cuts-in-flanders/",
+   "https://www.ne-mo.org/news-events/article/open-call-for-funding-to-test-digital-tools-for-preserving-colour-in-cultural-heritage/"
   ],
   "https://www.traduki.eu/": [
    "https://traduki.eu/literatur-zwischen-sprachen-ein-abend-mit-bojan-krivokapic-und-elvira-veselinovic/",
@@ -14503,7 +14584,7 @@
    "first_seen": "2026-12-07T12:24:55+00:00",
    "hash": "85954d002469b1a7915c",
    "last_changed": "2026-12-07T12:24:55+00:00",
-   "last_checked": "2026-12-28T07:15:01+00:00"
+   "last_checked": "2026-12-29T07:11:09+00:00"
   },
   "https://callforcurators.com/a-brief-history-of-curating-new-media-art/": {
    "first_seen": "2026-12-08T07:12:09+00:00",
@@ -14531,9 +14612,9 @@
   },
   "https://callforcurators.com/call/sac-international-curatorial-residency-program-2027/": {
    "first_seen": "2026-12-07T12:25:01+00:00",
-   "hash": "bc35d9fa3148ab920215",
-   "last_changed": "2026-12-28T07:15:06+00:00",
-   "last_checked": "2026-12-28T07:15:06+00:00"
+   "hash": "81a35a01f7d60a6464a5",
+   "last_changed": "2026-12-29T07:11:14+00:00",
+   "last_checked": "2026-12-29T07:11:14+00:00"
   },
   "https://callforcurators.com/casco-art-institute-working-for-the-commons/": {
    "first_seen": "2026-12-07T12:27:12+00:00",
@@ -14683,7 +14764,7 @@
    "first_seen": "2026-12-07T12:26:00+00:00",
    "hash": "799962bcdffd7875ab49",
    "last_changed": "2026-12-23T06:55:56+00:00",
-   "last_checked": "2026-12-28T07:15:49+00:00"
+   "last_checked": "2026-12-29T07:11:57+00:00"
   },
   "https://creativesunite.eu/article/africaeurope-call-opens-for-audio-visual-upskilling-projects": {
    "first_seen": "2026-12-19T06:44:56+00:00",
@@ -14857,7 +14938,7 @@
    "first_seen": "2026-12-07T12:32:34+00:00",
    "hash": "b427c59829645a0d9892",
    "last_changed": "2026-12-09T07:44:31+00:00",
-   "last_checked": "2026-12-28T07:16:43+00:00"
+   "last_checked": "2026-12-29T07:12:42+00:00"
   },
   "https://cultureactioneurope.org/news/200-cultural-organisations-oppose-proposed-cuts-to-creative-europe/": {
    "first_seen": "2026-12-07T12:35:15+00:00",
@@ -14995,7 +15076,7 @@
    "first_seen": "2026-12-07T12:26:07+00:00",
    "hash": "19397adec7e9a06f58f7",
    "last_changed": "2026-12-22T06:55:49+00:00",
-   "last_checked": "2026-12-28T07:15:55+00:00"
+   "last_checked": "2026-12-29T07:12:03+00:00"
   },
   "https://eit-culture-creativity.eu/your-opportunities/calls-funding/seasonal-schools-creative-entrepreneurship": {
    "first_seen": "2026-12-07T12:32:41+00:00",
@@ -15265,7 +15346,7 @@
    "first_seen": "2026-12-07T12:25:08+00:00",
    "hash": "5e08d2ae03b036cc1cad",
    "last_changed": "2026-12-10T07:50:35+00:00",
-   "last_checked": "2026-12-28T07:15:13+00:00"
+   "last_checked": "2026-12-29T07:11:22+00:00"
   },
   "https://musicfinland.fi/en/news/finnish-acts-at-wtf-viva-sounds-26": {
    "first_seen": "2026-12-09T07:54:46+00:00",
@@ -15446,6 +15527,12 @@
    "hash": "9d7216394f5ce3b88860",
    "last_changed": "2026-12-07T12:26:22+00:00",
    "last_checked": "2026-12-07T12:26:22+00:00"
+  },
+  "https://on-the-move.org/news/gasworksupe-foundation-2027-residency-artists-baltics-uk": {
+   "first_seen": "2026-12-29T07:12:12+00:00",
+   "hash": "14f5cf3d0ced604d8607",
+   "last_changed": "2026-12-29T07:12:12+00:00",
+   "last_checked": "2026-12-29T07:12:12+00:00"
   },
   "https://on-the-move.org/news/gibanica-biennial-contemporary-dance-dance-criticism-workshop-2027-slovenia": {
    "first_seen": "2026-12-07T12:26:38+00:00",
@@ -16549,19 +16636,19 @@
    "first_seen": "2026-12-07T12:25:50+00:00",
    "hash": "9c3e80a58d9f061f6007",
    "last_changed": "2026-12-07T12:25:50+00:00",
-   "last_checked": "2026-12-28T07:15:43+00:00"
+   "last_checked": "2026-12-29T07:11:50+00:00"
   },
   "https://sado-art.com/en/news/4499/": {
    "first_seen": "2026-12-07T12:25:30+00:00",
    "hash": "eb318a2980b1c6e4825c",
    "last_changed": "2026-12-26T06:47:02+00:00",
-   "last_checked": "2026-12-28T07:15:28+00:00"
+   "last_checked": "2026-12-29T07:11:36+00:00"
   },
   "https://sharpe.sk/artist-application/": {
    "first_seen": "2026-12-07T12:24:49+00:00",
    "hash": "e3dfd803da60f47207b7",
    "last_changed": "2026-12-11T07:41:36+00:00",
-   "last_checked": "2026-12-28T07:14:57+00:00"
+   "last_checked": "2026-12-29T07:11:04+00:00"
   },
   "https://traduki.eu/beschlussfassung-november-2026/": {
    "first_seen": "2026-12-09T07:56:07+00:00",
@@ -17535,6 +17622,12 @@
    "last_changed": "2026-12-16T06:52:54+00:00",
    "last_checked": "2026-12-16T06:52:54+00:00"
   },
+  "https://www.artconnect.com/opportunity/ZW05LHsI3CNjZyChHMLhg": {
+   "first_seen": "2026-12-29T07:12:35+00:00",
+   "hash": "d7a9dbbb604c22f3d98f",
+   "last_changed": "2026-12-29T07:12:35+00:00",
+   "last_checked": "2026-12-29T07:12:35+00:00"
+  },
   "https://www.artconnect.com/opportunity/_tLZogfS5A1EHYjC12IXl": {
    "first_seen": "2026-12-24T06:57:02+00:00",
    "hash": "5a2815cc078a10936cb3",
@@ -17779,7 +17872,7 @@
    "first_seen": "2026-12-07T12:25:22+00:00",
    "hash": "80cc06a3956a0d64a655",
    "last_changed": "2026-12-12T07:25:16+00:00",
-   "last_checked": "2026-12-28T07:15:23+00:00"
+   "last_checked": "2026-12-29T07:11:31+00:00"
   },
   "https://www.circostrada.org/en/funders-and-partners": {
    "first_seen": "2026-12-07T12:33:49+00:00",
@@ -17917,7 +18010,7 @@
    "first_seen": "2026-12-07T12:25:37+00:00",
    "hash": "a71a26eb969b98af6a79",
    "last_changed": "2026-12-07T12:25:37+00:00",
-   "last_checked": "2026-12-28T07:15:33+00:00"
+   "last_checked": "2026-12-29T07:11:41+00:00"
   },
   "https://www.dgartes.gov.pt/en/noticia/10529": {
    "first_seen": "2026-12-09T07:54:25+00:00",
@@ -17935,7 +18028,7 @@
    "first_seen": "2026-12-07T12:25:15+00:00",
    "hash": "4aedab8cf59fd8167c13",
    "last_changed": "2026-12-07T12:25:15+00:00",
-   "last_checked": "2026-12-28T07:15:18+00:00"
+   "last_checked": "2026-12-29T07:11:26+00:00"
   },
   "https://www.egdf.eu/2024-european-video-games-industry-insight-report/": {
    "first_seen": "2026-12-10T08:01:50+00:00",
@@ -18583,7 +18676,7 @@
    "first_seen": "2026-12-07T12:25:43+00:00",
    "hash": "ccb777f592ed4989063b",
    "last_changed": "2026-12-24T06:56:08+00:00",
-   "last_checked": "2026-12-28T07:15:38+00:00"
+   "last_checked": "2026-12-29T07:11:45+00:00"
   },
   "https://www.ne-mo.org/news-events/article/call-for-applications-nemo-one-to-one-mentoring-programme-2027/": {
    "first_seen": "2026-12-15T07:51:40+00:00",
@@ -18608,6 +18701,12 @@
    "hash": "4de5436e32cfd87dbcc1",
    "last_changed": "2026-12-23T06:57:46+00:00",
    "last_checked": "2026-12-23T06:57:46+00:00"
+  },
+  "https://www.ne-mo.org/news-events/article/open-call-for-funding-to-test-digital-tools-for-preserving-colour-in-cultural-heritage/": {
+   "first_seen": "2026-12-29T07:13:12+00:00",
+   "hash": "9d104608bdb460a7d129",
+   "last_changed": "2026-12-29T07:13:12+00:00",
+   "last_checked": "2026-12-29T07:13:12+00:00"
   },
   "https://www.ne-mo.org/news-events/filter/museum-funding/": {
    "first_seen": "2026-12-07T12:35:32+00:00",
