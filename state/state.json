@@ -1241,26 +1241,26 @@
    {
     "activity_type": "Residency",
     "amount_eur": 4000,
-    "amount_note": "2,000 EUR fee for jurying the prize and the curatorial proposal (subject to applicable taxes); 2,000 EUR management and production costs of the exhibition (subject to applicable taxes); accommodation and travel covered. No application fee mentioned.",
+    "amount_note": "2,000 EUR fee for jurying the prize and the curatorial proposal (subject to applicable taxes), plus 2,000 EUR management and production costs for the exhibition (subject to applicable taxes), plus accommodation and travel covered. Proposals limited to Europe, the Mediterranean and North Africa.",
     "apply_url": "",
     "change": "changed",
     "country": "Spain",
     "deadline": "2027-01-31",
     "first_seen": "2026-12-07",
-    "flags": "Geographic scope limited to Europe, the Mediterranean and North Africa; tax treatment of fees unclear; no direct application form link on page",
+    "flags": "Application submission link not visible (only 'Submissions here'); eligibility limited to curators resident in Europe, the Mediterranean and North Africa",
     "keywords": "Visual arts; Curatorial and cross-disciplinary work; Contemporary art; Research",
     "location": "Barcelona, Spain",
     "opens": "",
     "organizer": "Sant Andreu Contemporani, in collaboration with Fabra i Coats – Fàbrica de Creació de Barcelona",
     "phase": "",
-    "published": "",
+    "published": "2026-11-18",
     "sector": "Visual Arts",
     "source": "SAC Curatorial Residency 2027",
-    "summary": "An open call for an international curator to join the jury of the Miquel Casablancas Prize for the Visual Arts in 2027 and later develop a curatorial project with selected Catalan artists, shown in the curator's country of residence or another international venue. The residency covers jurying and curatorial proposal fees, exhibition management and production costs, accommodation and travel.",
+    "summary": "A residency for an international curator who joins the jury of the Miquel Casablancas Prize for the Visual Arts and then develops a curatorial project with Catalan artists selected from the prize applicants, presented abroad. The programme covers jurying and production costs plus accommodation and travel.",
     "title": "SAC International Curatorial Residency Program 2027",
     "url": "https://callforcurators.com/call/sac-international-curatorial-residency-program-2027/",
     "who": "Self-employed",
-    "why_money": "Project; Skills development"
+    "why_money": "Project; Mobility"
    }
   ],
   "https://callforcurators.com/casco-art-institute-working-for-the-commons/": [],
@@ -2291,6 +2291,8 @@
   "https://neon.org.gr/en/exhibition/what-you-leave-behind-is-not-what-is-engraved/": [],
   "https://neon.org.gr/en/neon-city-project-2025-alexandros-tzannis-2/": [],
   "https://neon.org.gr/en/video/elina-kountouri-lamassu-of-nineveh-michael-rakowitz-ancient-cultures-2025-2/": [],
+  "https://neon.org.gr/en/video/highlights-in-conversation-michael-rakowitz-will-stroebel/": [],
+  "https://neon.org.gr/en/video/opening-highlights-what-you-leave-behind-is-not-what-is-engraved/": [],
   "https://neon.org.gr/en/video/what-you-leave-behind-is-not-what-is-engraved/": [],
   "https://neon.org.gr/wp-content/uploads/2025/04/PR-NEON-Gift-Gormley-3.4.25_EN-International-Press.pdf": [],
   "https://neon.org.gr/wp-content/uploads/2025/05/PR-YPPO_NEON-Acropolis-Rakowitz-12.5.25-ENG.pdf": [],
@@ -2669,7 +2671,7 @@
     "amount_eur": null,
     "amount_note": "Stipend of 175 GBP per week (11 weeks, approx. 1,925 GBP) plus materials budget of up to 800 GBP; return economy flights, airport transfers, visa costs, accommodation, a central London travel card, basic tools and AV equipment are covered. No application fee mentioned. Amounts given in GBP, not converted to EUR.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "All Countries",
     "deadline": "2027-02-02",
     "first_seen": "2026-12-29",
@@ -3285,6 +3287,32 @@
     "url": "https://on-the-move.org/news/ukrainian-cultural-foundationcultural-vistas-artistic-mobility-ukrainian-arts-workers-2027",
     "who": "Self-employed",
     "why_money": "Mobility; Skills development"
+   }
+  ],
+  "https://on-the-move.org/news/university-saskatchewan-structurist-creative-research-fellowship-2027-2028-canada": [
+   {
+    "activity_type": "Research Fellowship",
+    "amount_eur": null,
+    "amount_note": "Project budgets of up to 20,000 CAD; travel and accommodation costs for the Saskatoon components are covered separately from that allocation. No application fee stated.",
+    "apply_url": "https://on-the-move.org/news/university-saskatchewan-structurist-creative-research-fellowship-2027-2028-canada",
+    "change": "new",
+    "country": "",
+    "deadline": "2027-01-12",
+    "first_seen": "2026-12-30",
+    "flags": "Outside SYNM's countries (Canada); amount in CAD, not EUR; eligibility open to individuals, organisations not stated",
+    "keywords": "Arts; Environment; Research; Interdisciplinary art practices; Architecture; Contemporary art",
+    "location": "Saskatoon, Canada",
+    "opens": "",
+    "organizer": "University of Saskatchewan Art Galleries and Collections",
+    "phase": "",
+    "published": "",
+    "sector": "Cross-sectoral; Cultural Heritage & Museums",
+    "source": "On the Move – news and calls",
+    "summary": "A research and creative fellowship continuing the interdisciplinary legacy of The Structurist journal, focused on the relationship between art and ecology. Applicants propose projects culminating in a public outcome, plus a seminar, symposium, or public lecture in Saskatoon.",
+    "title": "Structurist Creative Research Fellowship 2027–2028",
+    "url": "https://on-the-move.org/news/university-saskatchewan-structurist-creative-research-fellowship-2027-2028-canada",
+    "who": "Self-employed",
+    "why_money": "Research and development; Project"
    }
   ],
   "https://on-the-move.org/news/veneto-residency-centre-artist-residency-performing-arts-2027-italy": [
@@ -4466,25 +4494,25 @@
    {
     "activity_type": "Residency",
     "amount_eur": 21600,
-    "amount_note": "Stipend of €21,600 per year (stated for 2027) plus a working budget of €2,500 per year; a private studio, technical support, advice and subsidised meals are also provided. Selected residents pay an annual participation fee of €1,875, and there is a non-refundable €60 application fee (waived for artists living in DAC-list countries). Residents must also help fundraise for a fellowship of roughly €20,000 a year. Duos: both members receive a stipend and work budget.",
+    "amount_note": "Annual stipend of €21,600 (stated as 2027 rate), paid monthly, plus a €2,500 per year working budget provided by RAEF and Stichting Ammodo; private studio with utilities included; subsidy-priced meals; visa support and modest housing access for international artists. Applicants pay a non-refundable €60 application fee, waived for artists living in OECD DAC list countries. Selected residents pay an annual participation fee of €1,875 before the residency year; residents are expected to help fundraise a fellowship of roughly €20,000 per year. Duos/collectives: both members receive stipend and work budget when selected as a duo; terms for larger collectives are discussed individually.",
     "apply_url": "https://rijksakademie.nl/en/residency-apply/apply",
-    "change": "unchanged",
+    "change": "changed",
     "country": "Netherlands",
     "deadline": "2027-02-01",
     "first_seen": "2026-12-07",
-    "flags": "Amounts given as 2027 figures, not confirmed for 2028; applicants recommended to have at least 2–3 years of independent practice; max three applications since 2020; excluded if currently in or a past participant of Jan van Eyck Academie or De Ateliers; application form opens only on 2027-01-01",
-    "keywords": "Visual arts; Contemporary art; Interdisciplinary art practices; Research; CCI's",
-    "location": "Amsterdam",
+    "flags": "Stipend rate quoted for 2027, applicable 2028 amount not confirmed; applicants may apply a maximum of three times since 2020; those currently in or having completed a residency at Jan van Eyck Academie or De Ateliers are ineligible; informal recommendation of two to three years of independent practice; selection distinguishes Netherlands-based and international candidates; application is via HEIapply portal and profile should be 50% complete three days before deadline",
+    "keywords": "Visual arts; Contemporary art; Interdisciplinary art practices; Research; Arts",
+    "location": "Amsterdam, Netherlands",
     "opens": "2027-01-01",
     "organizer": "Rijksakademie van beeldende kunsten",
-    "phase": "",
+    "phase": "Growing",
     "published": "",
-    "sector": "Visual Arts",
+    "sector": "All CCS",
     "source": "Rijksakademie Residency 2028",
-    "summary": "A one-to-two-year residency in Amsterdam offering artists a private studio, technical facilities and a community of peers for research and experimentation. Applications for the 2028 programme open in early 2027.",
+    "summary": "A one- or two-year residency in Amsterdam for artists from all countries and disciplines, offering a private studio, stipend, work budget and access to technical advice and facilities. Applications run from 1 January to 1 February 2027 for the January–December 2028 period.",
     "title": "Rijksakademie Residency 2028",
     "url": "https://rijksakademie.nl/en/residency-apply/apply",
-    "who": "Self-employed; Non-profit",
+    "who": "Self-employed",
     "why_money": "Skills development; Research and development"
    }
   ],
@@ -10029,7 +10057,7 @@
     "amount_eur": null,
     "amount_note": "No funding amount stated; the residency fee is listed as FREE, and a private room and studio are provided. The page indicates applicants may need their own external funding or a reference letter and must carry out mandatory workshops and lectures locally.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2027-01-17",
     "first_seen": "2026-12-29",
@@ -11061,6 +11089,58 @@
     "why_money": "Project"
    }
   ],
+  "https://www.artconnect.com/opportunity/wqI7CLUJ2zBRRO0vhMefx": [
+   {
+    "activity_type": "Residency",
+    "amount_eur": null,
+    "amount_note": "USD: $2,500 artist stipend plus up to $500 for supplemental materials; four weeks of lodging, 24/7 studio access and equipment, access to reclaimed materials, exhibition and artist talk, workshop opportunity, headshots and artwork photography are covered; application is FREE; one artwork must remain on site for one year.",
+    "apply_url": "",
+    "change": "new",
+    "country": "",
+    "deadline": "2026-12-31",
+    "first_seen": "2026-12-30",
+    "flags": "Location outside SYNM's countries (USA); eligibility limited to artists aged 21 or older; eligibility described as professional artists; apply link not directly provided (call to action only)",
+    "keywords": "Visual arts; Contemporary art; Textiles; Sculpting; Environment; Circular economy",
+    "location": "Rochester, MN, USA",
+    "opens": "",
+    "organizer": "Transforming Trash",
+    "phase": "Established",
+    "published": "",
+    "sector": "Visual Arts; Design & Fashion; Architecture; Performing Arts",
+    "source": "ArtConnect – opportunities",
+    "summary": "A four-week paid residency in Rochester, Minnesota that invites professional artists to create new work from reclaimed materials drawn from local waste streams. Residents receive a stipend, materials budget, lodging, and studio access, and are expected to take part in community programming such as an exhibition, talk, and workshop.",
+    "title": "Transforming Trash Artist-in-Residence",
+    "url": "https://www.artconnect.com/opportunity/wqI7CLUJ2zBRRO0vhMefx",
+    "who": "Self-employed",
+    "why_money": "Project; Mobility"
+   }
+  ],
+  "https://www.artconnect.com/opportunity/y62-QBSGoX8aWOVgfcgRG": [
+   {
+    "activity_type": "",
+    "amount_eur": null,
+    "amount_note": "Main prize £2,000 supported by Leica (currency GBP, not EUR); one free entry, extra entries £8; application fee: first entry free",
+    "apply_url": "",
+    "change": "new",
+    "country": "",
+    "deadline": "2026-12-31",
+    "first_seen": "2026-12-30",
+    "flags": "Prize currency is GBP, not converted to EUR; location of award not stated; no direct apply link on page (apply via ArtConnect); eligibility open to amateurs and professionals but categories/requirements not detailed",
+    "keywords": "Photography; Visual arts; Contemporary art",
+    "location": "",
+    "opens": "",
+    "organizer": "The Photography Foundation",
+    "phase": "",
+    "published": "",
+    "sector": "Visual Arts",
+    "source": "ArtConnect – opportunities",
+    "summary": "A photography award open to both amateur and professional photographers across seven categories, with a main prize of £2,000 supported by Leica. One entry is free, with additional entries costing £8 each.",
+    "title": "The Photography Foundation Awards",
+    "url": "https://www.artconnect.com/opportunity/y62-QBSGoX8aWOVgfcgRG",
+    "who": "Self-employed; For-profit",
+    "why_money": "Project"
+   }
+  ],
   "https://www.artconnect.com/opportunity/yHViKQYweIKeb3rUSUS0j": [
    {
     "activity_type": "Fair/ Exhibition/ Festival",
@@ -11110,6 +11190,32 @@
     "title": "Textile Art Biennial BIEN 2027",
     "url": "https://www.artconnect.com/opportunity/yzy1phrWDrZW1N6U6x4af",
     "who": "Self-employed; For-profit; Non-profit",
+    "why_money": "Project"
+   }
+  ],
+  "https://www.artconnect.com/opportunity/z1p7FLoW5ntuB-Rqum6-S": [
+   {
+    "activity_type": "Fair/ Exhibition/ Festival",
+    "amount_eur": null,
+    "amount_note": "Not stated; the page only indicates that a fee applies (\"Fees: Yes\") without specifying amount or whether it is an application or participation fee.",
+    "apply_url": "",
+    "change": "new",
+    "country": "France",
+    "deadline": "2026-12-30",
+    "first_seen": "2026-12-30",
+    "flags": "Conflicting deadline: page states Dec 30 2026 23:00 UTC but the text says apply by email by 31 December 2026; no direct apply link on page (email application); fee amount not stated; no reward amount stated",
+    "keywords": "Visual arts; Contemporary art; Photography; Digital arts; Urban development",
+    "location": "Paris",
+    "opens": "",
+    "organizer": "Art Field",
+    "phase": "",
+    "published": "",
+    "sector": "Visual Arts; Audiovisual - Film, TV & Radio",
+    "source": "ArtConnect – opportunities",
+    "summary": "An open call inviting artists working in any medium to submit work on the theme of the city for a group exhibition in a gallery in Paris's 6th arrondissement, running 16–24 April 2027. Applications are made by email in English.",
+    "title": "‘Vibrations Urbaines’ from 16 to 24 April 2027",
+    "url": "https://www.artconnect.com/opportunity/z1p7FLoW5ntuB-Rqum6-S",
+    "who": "Self-employed",
     "why_money": "Project"
    }
   ],
@@ -13270,7 +13376,7 @@
     "amount_eur": 60000,
     "amount_note": "Up to €60,000 per institution, or up to €100,000 for eligible partnerships; between 6 and 10 pilot projects will be funded. No application fee mentioned; full funding conditions are on the COLOURS website.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "All Countries",
     "deadline": "2027-01-27",
     "first_seen": "2026-12-29",
@@ -13645,7 +13751,9 @@
    "https://neon.org.gr/en/event/opening-allspice-michael-rakowitz-ancient-cultures-2/",
    "https://neon.org.gr/wp-content/uploads/2025/04/PR-NEON-Gift-Gormley-3.4.25_EN-International-Press.pdf",
    "https://neon.org.gr/en/video/what-you-leave-behind-is-not-what-is-engraved/",
-   "https://neon.org.gr/wp-content/uploads/2026/04/PR-NEON-20-APRIL-26-EN.pdf"
+   "https://neon.org.gr/wp-content/uploads/2026/04/PR-NEON-20-APRIL-26-EN.pdf",
+   "https://neon.org.gr/en/video/opening-highlights-what-you-leave-behind-is-not-what-is-engraved/",
+   "https://neon.org.gr/en/video/highlights-in-conversation-michael-rakowitz-will-stroebel/"
   ],
   "https://on-the-move.org/news": [
    "https://on-the-move.org/news/transforming-trash-2027-artist-residence-usa",
@@ -13689,7 +13797,8 @@
    "https://on-the-move.org/news/imma-creative-europe-grant-writer-remote",
    "https://on-the-move.org/news/421-residency-artists-west-asia-north-africa-and-south-asia-2027-uae",
    "https://on-the-move.org/news/sac-international-curatorial-residency-programme-2027-spain-remote",
-   "https://on-the-move.org/news/gasworksupe-foundation-2027-residency-artists-baltics-uk"
+   "https://on-the-move.org/news/gasworksupe-foundation-2027-residency-artists-baltics-uk",
+   "https://on-the-move.org/news/university-saskatchewan-structurist-creative-research-fellowship-2027-2028-canada"
   ],
   "https://performeurope.eu/": [
    "https://performeurope.eu/perform-europes-open-call-is-closed-heres-what-happens-next/",
@@ -14064,7 +14173,10 @@
    "https://www.artconnect.com/opportunity/ATOCXb7W4KVVeMDM-8lH5",
    "https://www.artconnect.com/opportunity/kkE3KVS3KplroDpfIawGb",
    "https://www.artconnect.com/opportunity/Ge1qvk5jwEtCHYX4G1KLF",
-   "https://www.artconnect.com/opportunity/ZW05LHsI3CNjZyChHMLhg"
+   "https://www.artconnect.com/opportunity/ZW05LHsI3CNjZyChHMLhg",
+   "https://www.artconnect.com/opportunity/z1p7FLoW5ntuB-Rqum6-S",
+   "https://www.artconnect.com/opportunity/y62-QBSGoX8aWOVgfcgRG",
+   "https://www.artconnect.com/opportunity/wqI7CLUJ2zBRRO0vhMefx"
   ],
   "https://www.artscouncil.ie/funding/": [
    "https://artscouncil.ie/funding-opportunities/artist-in-the-community-scheme-round-1/",
@@ -14584,7 +14696,7 @@
    "first_seen": "2026-12-07T12:24:55+00:00",
    "hash": "85954d002469b1a7915c",
    "last_changed": "2026-12-07T12:24:55+00:00",
-   "last_checked": "2026-12-29T07:11:09+00:00"
+   "last_checked": "2026-12-30T06:57:19+00:00"
   },
   "https://callforcurators.com/a-brief-history-of-curating-new-media-art/": {
    "first_seen": "2026-12-08T07:12:09+00:00",
@@ -14612,9 +14724,9 @@
   },
   "https://callforcurators.com/call/sac-international-curatorial-residency-program-2027/": {
    "first_seen": "2026-12-07T12:25:01+00:00",
-   "hash": "81a35a01f7d60a6464a5",
-   "last_changed": "2026-12-29T07:11:14+00:00",
-   "last_checked": "2026-12-29T07:11:14+00:00"
+   "hash": "d17674756c7ed29e0972",
+   "last_changed": "2026-12-30T06:57:24+00:00",
+   "last_checked": "2026-12-30T06:57:24+00:00"
   },
   "https://callforcurators.com/casco-art-institute-working-for-the-commons/": {
    "first_seen": "2026-12-07T12:27:12+00:00",
@@ -14764,7 +14876,7 @@
    "first_seen": "2026-12-07T12:26:00+00:00",
    "hash": "799962bcdffd7875ab49",
    "last_changed": "2026-12-23T06:55:56+00:00",
-   "last_checked": "2026-12-29T07:11:57+00:00"
+   "last_checked": "2026-12-30T06:58:11+00:00"
   },
   "https://creativesunite.eu/article/africaeurope-call-opens-for-audio-visual-upskilling-projects": {
    "first_seen": "2026-12-19T06:44:56+00:00",
@@ -14938,7 +15050,7 @@
    "first_seen": "2026-12-07T12:32:34+00:00",
    "hash": "b427c59829645a0d9892",
    "last_changed": "2026-12-09T07:44:31+00:00",
-   "last_checked": "2026-12-29T07:12:42+00:00"
+   "last_checked": "2026-12-30T06:59:00+00:00"
   },
   "https://cultureactioneurope.org/news/200-cultural-organisations-oppose-proposed-cuts-to-creative-europe/": {
    "first_seen": "2026-12-07T12:35:15+00:00",
@@ -15076,7 +15188,7 @@
    "first_seen": "2026-12-07T12:26:07+00:00",
    "hash": "19397adec7e9a06f58f7",
    "last_changed": "2026-12-22T06:55:49+00:00",
-   "last_checked": "2026-12-29T07:12:03+00:00"
+   "last_checked": "2026-12-30T06:58:16+00:00"
   },
   "https://eit-culture-creativity.eu/your-opportunities/calls-funding/seasonal-schools-creative-entrepreneurship": {
    "first_seen": "2026-12-07T12:32:41+00:00",
@@ -15346,7 +15458,7 @@
    "first_seen": "2026-12-07T12:25:08+00:00",
    "hash": "5e08d2ae03b036cc1cad",
    "last_changed": "2026-12-10T07:50:35+00:00",
-   "last_checked": "2026-12-29T07:11:22+00:00"
+   "last_checked": "2026-12-30T06:57:32+00:00"
   },
   "https://musicfinland.fi/en/news/finnish-acts-at-wtf-viva-sounds-26": {
    "first_seen": "2026-12-09T07:54:46+00:00",
@@ -15395,6 +15507,18 @@
    "hash": "64d823619f81fad7da6b",
    "last_changed": "2026-12-08T07:16:54+00:00",
    "last_checked": "2026-12-08T07:16:54+00:00"
+  },
+  "https://neon.org.gr/en/video/highlights-in-conversation-michael-rakowitz-will-stroebel/": {
+   "first_seen": "2026-12-30T07:00:39+00:00",
+   "hash": "d8355f32ea82f6bff5fe",
+   "last_changed": "2026-12-30T07:00:39+00:00",
+   "last_checked": "2026-12-30T07:00:39+00:00"
+  },
+  "https://neon.org.gr/en/video/opening-highlights-what-you-leave-behind-is-not-what-is-engraved/": {
+   "first_seen": "2026-12-30T07:00:36+00:00",
+   "hash": "ab7a3e7e0b8c989e0130",
+   "last_changed": "2026-12-30T07:00:36+00:00",
+   "last_checked": "2026-12-30T07:00:36+00:00"
   },
   "https://neon.org.gr/en/video/what-you-leave-behind-is-not-what-is-engraved/": {
    "first_seen": "2026-12-13T07:57:21+00:00",
@@ -15671,6 +15795,12 @@
    "hash": "67e01d9a12c335a4ce57",
    "last_changed": "2026-12-07T12:26:26+00:00",
    "last_checked": "2026-12-07T12:26:26+00:00"
+  },
+  "https://on-the-move.org/news/university-saskatchewan-structurist-creative-research-fellowship-2027-2028-canada": {
+   "first_seen": "2026-12-30T06:58:25+00:00",
+   "hash": "90dd1a6ae61f9b94f689",
+   "last_changed": "2026-12-30T06:58:25+00:00",
+   "last_checked": "2026-12-30T06:58:25+00:00"
   },
   "https://on-the-move.org/news/veneto-residency-centre-artist-residency-performing-arts-2027-italy": {
    "first_seen": "2026-12-07T12:26:50+00:00",
@@ -16634,21 +16764,21 @@
   },
   "https://rijksakademie.nl/en/residency-apply/apply": {
    "first_seen": "2026-12-07T12:25:50+00:00",
-   "hash": "9c3e80a58d9f061f6007",
-   "last_changed": "2026-12-07T12:25:50+00:00",
-   "last_checked": "2026-12-29T07:11:50+00:00"
+   "hash": "c9ded7cd4d60c2d40574",
+   "last_changed": "2026-12-30T06:58:00+00:00",
+   "last_checked": "2026-12-30T06:58:00+00:00"
   },
   "https://sado-art.com/en/news/4499/": {
    "first_seen": "2026-12-07T12:25:30+00:00",
    "hash": "eb318a2980b1c6e4825c",
    "last_changed": "2026-12-26T06:47:02+00:00",
-   "last_checked": "2026-12-29T07:11:36+00:00"
+   "last_checked": "2026-12-30T06:57:46+00:00"
   },
   "https://sharpe.sk/artist-application/": {
    "first_seen": "2026-12-07T12:24:49+00:00",
    "hash": "e3dfd803da60f47207b7",
    "last_changed": "2026-12-11T07:41:36+00:00",
-   "last_checked": "2026-12-29T07:11:04+00:00"
+   "last_checked": "2026-12-30T06:57:15+00:00"
   },
   "https://traduki.eu/beschlussfassung-november-2026/": {
    "first_seen": "2026-12-09T07:56:07+00:00",
@@ -17856,6 +17986,18 @@
    "last_changed": "2026-12-08T07:12:51+00:00",
    "last_checked": "2026-12-08T07:12:51+00:00"
   },
+  "https://www.artconnect.com/opportunity/wqI7CLUJ2zBRRO0vhMefx": {
+   "first_seen": "2026-12-30T06:58:54+00:00",
+   "hash": "f9cf9ba61bf94ced645f",
+   "last_changed": "2026-12-30T06:58:54+00:00",
+   "last_checked": "2026-12-30T06:58:54+00:00"
+  },
+  "https://www.artconnect.com/opportunity/y62-QBSGoX8aWOVgfcgRG": {
+   "first_seen": "2026-12-30T06:58:50+00:00",
+   "hash": "2b23539294c0465377ff",
+   "last_changed": "2026-12-30T06:58:50+00:00",
+   "last_checked": "2026-12-30T06:58:50+00:00"
+  },
   "https://www.artconnect.com/opportunity/yHViKQYweIKeb3rUSUS0j": {
    "first_seen": "2026-12-07T12:32:24+00:00",
    "hash": "e6907e661a057037df67",
@@ -17868,11 +18010,17 @@
    "last_changed": "2026-12-19T06:44:23+00:00",
    "last_checked": "2026-12-19T06:44:23+00:00"
   },
+  "https://www.artconnect.com/opportunity/z1p7FLoW5ntuB-Rqum6-S": {
+   "first_seen": "2026-12-30T06:58:46+00:00",
+   "hash": "e323fbc393ea0bd9b7b3",
+   "last_changed": "2026-12-30T06:58:46+00:00",
+   "last_checked": "2026-12-30T06:58:46+00:00"
+  },
   "https://www.circostrada.org/en/actions/bounce-professional-development-programme-1": {
    "first_seen": "2026-12-07T12:25:22+00:00",
    "hash": "80cc06a3956a0d64a655",
    "last_changed": "2026-12-12T07:25:16+00:00",
-   "last_checked": "2026-12-29T07:11:31+00:00"
+   "last_checked": "2026-12-30T06:57:41+00:00"
   },
   "https://www.circostrada.org/en/funders-and-partners": {
    "first_seen": "2026-12-07T12:33:49+00:00",
@@ -18010,7 +18158,7 @@
    "first_seen": "2026-12-07T12:25:37+00:00",
    "hash": "a71a26eb969b98af6a79",
    "last_changed": "2026-12-07T12:25:37+00:00",
-   "last_checked": "2026-12-29T07:11:41+00:00"
+   "last_checked": "2026-12-30T06:57:50+00:00"
   },
   "https://www.dgartes.gov.pt/en/noticia/10529": {
    "first_seen": "2026-12-09T07:54:25+00:00",
@@ -18028,7 +18176,7 @@
    "first_seen": "2026-12-07T12:25:15+00:00",
    "hash": "4aedab8cf59fd8167c13",
    "last_changed": "2026-12-07T12:25:15+00:00",
-   "last_checked": "2026-12-29T07:11:26+00:00"
+   "last_checked": "2026-12-30T06:57:36+00:00"
   },
   "https://www.egdf.eu/2024-european-video-games-industry-insight-report/": {
    "first_seen": "2026-12-10T08:01:50+00:00",
@@ -18676,7 +18824,7 @@
    "first_seen": "2026-12-07T12:25:43+00:00",
    "hash": "ccb777f592ed4989063b",
    "last_changed": "2026-12-24T06:56:08+00:00",
-   "last_checked": "2026-12-29T07:11:45+00:00"
+   "last_checked": "2026-12-30T06:57:55+00:00"
   },
   "https://www.ne-mo.org/news-events/article/call-for-applications-nemo-one-to-one-mentoring-programme-2027/": {
    "first_seen": "2026-12-15T07:51:40+00:00",
