@@ -1241,14 +1241,14 @@
    {
     "activity_type": "Residency",
     "amount_eur": 4000,
-    "amount_note": "Fee 2,000 EUR (subject to applicable taxes) for jurying the prize and the curatorial proposal; production fee 2,000 EUR (subject to applicable taxes) for management and production of the exhibition; accommodation and travel covered. No application fee mentioned.",
+    "amount_note": "Fee of 2,000 EUR (subject to applicable taxes) for jurying the prize and the curatorial proposal; production fee of 2,000 EUR (subject to applicable taxes) for exhibition management and production; accommodation and travel also covered. Total cash to the curator is 4,000 EUR plus accommodation and travel, though currency of those in-kind costs is not stated. Application fees not mentioned.",
     "apply_url": "",
     "change": "changed",
     "country": "Spain",
     "deadline": "2027-01-31",
     "first_seen": "2026-12-07",
-    "flags": "Geographic scope limited to Europe, the Mediterranean and North Africa; no direct apply link visible (submission form on organiser's site)",
-    "keywords": "Curatorial and cross-disciplinary work; Visual arts; Contemporary art; Research; Interdisciplinary art practices",
+    "flags": "Eligibility limited to curators from Europe, the Mediterranean and North Africa; project must be presented in the curator's country of residence or another international venue; no direct application link on page (submission form on organizer's site)",
+    "keywords": "Visual arts; Contemporary art; Curatorial and cross-disciplinary work",
     "location": "Barcelona, Spain",
     "opens": "",
     "organizer": "Sant Andreu Contemporani, in collaboration with Fabra i Coats – Fàbrica de Creació de Barcelona",
@@ -1256,11 +1256,11 @@
     "published": "2026-11-18",
     "sector": "Visual Arts",
     "source": "SAC Curatorial Residency 2027",
-    "summary": "An open call for an international curator to join the jury of the 2027 Miquel Casablancas Prize for the Visual Arts and then develop a curatorial project with selected Catalan artists. The residency covers jury and curatorial fees, exhibition production costs, accommodation and travel.",
+    "summary": "A residency in Barcelona for an international curator who will join the jury of the Miquel Casablancas Prize for the Visual Arts in 2027 and later develop a curatorial project with selected Catalan artists. The residency covers jurying expenses, a curatorial fee and exhibition production costs, plus accommodation and travel.",
     "title": "SAC International Curatorial Residency Program 2027",
     "url": "https://callforcurators.com/call/sac-international-curatorial-residency-program-2027/",
     "who": "Self-employed",
-    "why_money": "Research and development; Project"
+    "why_money": "Project; Research and development"
    }
   ],
   "https://callforcurators.com/casco-art-institute-working-for-the-commons/": [],
@@ -4523,7 +4523,7 @@
     "amount_eur": 21600,
     "amount_note": "Annual stipend of €21,600 (in 2027) paid monthly, plus a working budget of €2,500 per year; private studio with utilities; subsidised meals; support with visa and affordable housing. Non-refundable application fee of €60, waived for artists living in DAC-list countries. Selected residents must pay an annual participation fee of €1,875. Residents commit to helping fundraise a fellowship of approximately €20,000 a year; if secured directly by the artist, funds must be transferred to the Rijksakademie. Duos both receive stipend and work budget.",
     "apply_url": "",
-    "change": "changed",
+    "change": "unchanged",
     "country": "Netherlands",
     "deadline": "2027-02-01",
     "first_seen": "2026-12-07",
@@ -8578,7 +8578,7 @@
     "amount_eur": null,
     "amount_note": "No monetary reward stated; submission requires paid packages (fees, amount not given); every submitter is featured in the magazine.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "All Countries",
     "deadline": "2027-01-03",
     "first_seen": "2027-01-01",
@@ -8604,7 +8604,7 @@
     "amount_eur": null,
     "amount_note": "A submission fee per artwork applies (amount not stated); artists pay their own shipping costs; rewards are mentioned but not specified.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "Italy",
     "deadline": "2027-01-01",
     "first_seen": "2027-01-01",
@@ -8648,6 +8648,32 @@
     "url": "https://www.artconnect.com/opportunity/1isZPIahyoPa8SVmpHBL6",
     "who": "Self-employed",
     "why_money": "Research and development"
+   }
+  ],
+  "https://www.artconnect.com/opportunity/25eTLnJaKHmwMXJep93Ku": [
+   {
+    "activity_type": "Fair/ Exhibition/ Festival",
+    "amount_eur": 1400,
+    "amount_note": "USD 1,500 stipend to the selected artist for production and participation; applicant covers production, shipping, installation and any technical needs; USD 250 handling fee if remote installation is arranged; application fee: page states 'Fees: Yes' without further detail.",
+    "apply_url": "",
+    "change": "new",
+    "country": "",
+    "deadline": "2027-01-03",
+    "first_seen": "2027-01-02",
+    "flags": "Outside SYNM's countries (United States); application fee stated but amount not specified; no direct apply link on page (only 'Apply now' button destination unknown)",
+    "keywords": "Visual arts; Contemporary art; Curatorial and cross-disciplinary work; Photography",
+    "location": "New York City, United States",
+    "opens": "",
+    "organizer": "Uncool Artist / Uncool Gallery",
+    "phase": "",
+    "published": "",
+    "sector": "Visual Arts",
+    "source": "ArtConnect – opportunities",
+    "summary": "Uncool Gallery selects one artist for a solo exhibition in New York City through this open call, with access to the gallery space and a USD 1,500 stipend for production and participation, plus two alternates and ten proposals featured for visibility via Artsy, social media and the online archive. Artists of any nationality, location or medium may apply, and the artist covers production, shipping and installation themselves.",
+    "title": "The Solo Show Open Call",
+    "url": "https://www.artconnect.com/opportunity/25eTLnJaKHmwMXJep93Ku",
+    "who": "Self-employed",
+    "why_money": "Project"
    }
   ],
   "https://www.artconnect.com/opportunity/2oaDyp2xyuuJN3EGdsO_v": [
@@ -8994,7 +9020,7 @@
     "amount_eur": 10000,
     "amount_note": "Entry is free. First prize is €10,000. Other rewards or prizes are not stated on the page.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2027-01-01",
     "first_seen": "2027-01-01",
@@ -9020,7 +9046,7 @@
     "amount_eur": null,
     "amount_note": "No fee or stipend stated; application is free; limited free housing is offered in exchange for labor. No monetary award mentioned.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2027-01-01",
     "first_seen": "2027-01-01",
@@ -9324,6 +9350,32 @@
     "url": "https://www.artconnect.com/opportunity/DDFNH0-oOraN6QlwatAAd",
     "who": "Non-profit",
     "why_money": "Project"
+   }
+  ],
+  "https://www.artconnect.com/opportunity/DsESpJ1PWrR3qeCemaju1": [
+   {
+    "activity_type": "Funding scheme",
+    "amount_eur": null,
+    "amount_note": "One-off grant of $25,000 (USD, not EUR) to be used solely for childcare expenses with a provider of the recipient's choice; no application fee (Fees: FREE).",
+    "apply_url": "",
+    "change": "new",
+    "country": "",
+    "deadline": "2027-01-04",
+    "first_seen": "2027-01-02",
+    "flags": "Outside SYNM's countries (United States); eligibility limited to NYC-based artists, US citizens or permanent residents, with a child under three; application link not present on page",
+    "keywords": "Visual arts; Contemporary art; Interdisciplinary art practices; Curatorial and cross-disciplinary work; Performing arts",
+    "location": "New York City, United States",
+    "opens": "",
+    "organizer": "Artists & Mothers",
+    "phase": "",
+    "published": "",
+    "sector": "Visual Arts",
+    "source": "ArtConnect – opportunities",
+    "summary": "A $25,000 grant for New York City-based artists who identify as mothers and have a child under three, restricted to childcare expenses with a provider of the applicant's choice. Applicants should show a committed contemporary art practice with exhibition history.",
+    "title": "Artists & Mothers Grant",
+    "url": "https://www.artconnect.com/opportunity/DsESpJ1PWrR3qeCemaju1",
+    "who": "Self-employed",
+    "why_money": "Bridging a funding gap"
    }
   ],
   "https://www.artconnect.com/opportunity/DuKoB4c3TFx6VHWFQ2oJT": [
@@ -9742,6 +9794,32 @@
     "why_money": "Skills development; Project"
    }
   ],
+  "https://www.artconnect.com/opportunity/NdOLGuBksjlIA6Twm62aC": [
+   {
+    "activity_type": "Fair/ Exhibition/ Festival",
+    "amount_eur": null,
+    "amount_note": "No reward or fee amount stated; the page lists 'Rewards' with no value. An application fee applies ('Fees: Yes') but the amount is not given. The gallery takes 30% commission on sales, and return shipping is covered for artists outside Greater London.",
+    "apply_url": "",
+    "change": "new",
+    "country": "All Countries",
+    "deadline": "2027-01-03",
+    "first_seen": "2027-01-02",
+    "flags": "Application fee amount not stated; no reward amount stated; no direct apply link found on page (application via ArtConnect)",
+    "keywords": "Visual arts; Contemporary art; Interdisciplinary art practices; Applied arts; Sculpting",
+    "location": "London, UK",
+    "opens": "",
+    "organizer": "Warbling",
+    "phase": "",
+    "published": "",
+    "sector": "Visual Arts; Cross-sectoral",
+    "source": "ArtConnect – opportunities",
+    "summary": "Warbling is inviting artists to submit work for a group exhibition in London, running 9–14 February 2027. The title is open to free interpretation and works made since 2024 are expected; the gallery takes a 30% commission on sales.",
+    "title": "A Little Winter Under the Tongue",
+    "url": "https://www.artconnect.com/opportunity/NdOLGuBksjlIA6Twm62aC",
+    "who": "Self-employed",
+    "why_money": "Project"
+   }
+  ],
   "https://www.artconnect.com/opportunity/P8JTscOxfkdQfvDIGAnS5": [
    {
     "activity_type": "Residency",
@@ -9976,13 +10054,39 @@
     "why_money": "Project; Skills development"
    }
   ],
+  "https://www.artconnect.com/opportunity/U74Ppx6-v9ZyT3DQyMBE3": [
+   {
+    "activity_type": "Residency",
+    "amount_eur": null,
+    "amount_note": "No amount stated; fees are marked FREE. The page notes the residency only partially covers production costs, but no figures or covered costs are specified.",
+    "apply_url": "",
+    "change": "new",
+    "country": "Belgium",
+    "deadline": "2027-01-04",
+    "first_seen": "2027-01-02",
+    "flags": "Eligibility limited to performing artists from the Arab world; no apply link on page; production costs only partially covered, no amount stated",
+    "keywords": "Performing arts; Interdisciplinary art practices; Arts",
+    "location": "Kortrijk, Belgium",
+    "opens": "",
+    "organizer": "Mophradat",
+    "phase": "",
+    "published": "",
+    "sector": "Performing Arts",
+    "source": "ArtConnect – opportunities",
+    "summary": "A three-week residency at Kunstencentrum BUDA in Kortrijk (October/November 2027) for a performing artist from the Arab world, allowing them to finalise a new production and premiere it at NEXT Festival. Mophradat offers this in partnership with BUDA and NEXT Festival.",
+    "title": "Residency at BUDA with a Premiere at NEXT Festival",
+    "url": "https://www.artconnect.com/opportunity/U74Ppx6-v9ZyT3DQyMBE3",
+    "who": "Self-employed",
+    "why_money": "Project"
+   }
+  ],
   "https://www.artconnect.com/opportunity/UV5XYpXi8IUaaLZ7ycp6Q": [
    {
     "activity_type": "Residency",
     "amount_eur": null,
     "amount_note": "Free to apply (Fees: FREE). A stipend covers approved travel and lodging; the amount is not stated. The stay is two to four weeks at Monson Arts, and residencies run March–December 2027.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2027-01-03",
     "first_seen": "2027-01-01",
@@ -10190,7 +10294,7 @@
     "amount_eur": null,
     "amount_note": "No salary, stipend or other payment stated; application is free (Fees: FREE). Position is described as an 18-month full-time fixed-term contract.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "Denmark",
     "deadline": "2027-01-03",
     "first_seen": "2027-01-01",
@@ -10294,7 +10398,7 @@
     "amount_eur": null,
     "amount_note": "No money awarded. Application is free; selected artists pay a £189 fee (including VAT) covering printed catalogues, posters and brochures, admin support, graphic design services, opening-event catering, photographer, hostess, security and bartender, and optional printing and framing (two frame sizes: 32x32 cm, 30x40 cm). Gallery charges no commission on sales; if it brokers a sale, 20% VAT is added on top of the artist's price.",
     "apply_url": "mailto:boomergallery@gmail.com",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2027-02-05",
     "first_seen": "2027-01-01",
@@ -10496,13 +10600,39 @@
     "why_money": "Project"
    }
   ],
+  "https://www.artconnect.com/opportunity/c-saEFXubWFaCnq6wOBcF": [
+   {
+    "activity_type": "Residency",
+    "amount_eur": null,
+    "amount_note": "The page states the residency is free to apply and that residents receive a weekly stipend plus travel and housing, but gives no figures or currency details. Residents are also encouraged to seek outside donations or sponsorships for their expenses.",
+    "apply_url": "",
+    "change": "new",
+    "country": "",
+    "deadline": "2027-01-05",
+    "first_seen": "2027-01-02",
+    "flags": "Outside SYNM's countries (USA); no direct application link on page; stipend, travel and housing amounts not stated",
+    "keywords": "Visual arts; Crafts; Design; Research; Interdisciplinary art practices",
+    "location": "Philadelphia, PA, USA",
+    "opens": "",
+    "organizer": "Museum for Art in Wood",
+    "phase": "",
+    "published": "",
+    "sector": "Visual Arts; Design & Fashion; Architecture",
+    "source": "ArtConnect – opportunities",
+    "summary": "An annual two-month summer residency in Philadelphia for artists working with wood, including several artists, one student artist, a documentary artist and a scholar. Residents work in a collaborative studio environment and the program ends with a group exhibition and public gallery talk at the Museum.",
+    "title": "Windgate Arts Residency Program in Wood (WARP)",
+    "url": "https://www.artconnect.com/opportunity/c-saEFXubWFaCnq6wOBcF",
+    "who": "Self-employed",
+    "why_money": "Mobility; Project"
+   }
+  ],
   "https://www.artconnect.com/opportunity/cH-2oj_01jIECDA4zV_CC": [
    {
     "activity_type": "",
     "amount_eur": null,
     "amount_note": "Application fee applies (\"Fees: Yes\"); amount and currency not stated. No scholarship or tuition details given.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2027-01-01",
     "first_seen": "2027-01-01",
@@ -10804,6 +10934,32 @@
     "summary": "The Royal Photographic Society invites photographers and image-makers worldwide to submit work for the 168th edition of its long-running contemporary photography exhibition. Selection is anonymous, and two £1000 awards plus RPS membership are offered.",
     "title": "International Photography Exhibition 168",
     "url": "https://www.artconnect.com/opportunity/g93RC3tKNz-EI-b9Eq4Z",
+    "who": "Self-employed",
+    "why_money": "Project"
+   }
+  ],
+  "https://www.artconnect.com/opportunity/gixW8k2omUMNPQTQ4DFyH": [
+   {
+    "activity_type": "Fair/ Exhibition/ Festival",
+    "amount_eur": null,
+    "amount_note": "No monetary reward stated on the page; entry fee is FREE. Rewards section shows no values.",
+    "apply_url": "",
+    "change": "new",
+    "country": "",
+    "deadline": "2027-01-04",
+    "first_seen": "2027-01-02",
+    "flags": "Reward amount not stated; direct apply link not found on page; eligibility limited to unpublished and uncommissioned illustrators aged 18+",
+    "keywords": "Illustration; Visual arts; Literature; Contemporary art; Arts",
+    "location": "",
+    "opens": "",
+    "organizer": "Post Wave Publishing",
+    "phase": "Vision or start-up",
+    "published": "",
+    "sector": "Literature & Books; Visual Arts",
+    "source": "ArtConnect – opportunities",
+    "summary": "An illustration prize for children's books with the theme 'A Bridge to Another World', seeking unpublished and uncommissioned illustrators whose work shows originality, heart and strong storytelling. Entry is free and applicants must be 18 or older.",
+    "title": "Post Wave Prize for Illustration 2027",
+    "url": "https://www.artconnect.com/opportunity/gixW8k2omUMNPQTQ4DFyH",
     "who": "Self-employed",
     "why_money": "Project"
    }
@@ -11124,7 +11280,7 @@
     "amount_eur": null,
     "amount_note": "Free to apply; fellows receive a weekly stipend of 300 USD plus room and board for the 12-week residency; fellows are expected to carry out campus work duties.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2027-01-03",
     "first_seen": "2027-01-01",
@@ -11618,7 +11774,7 @@
     "amount_eur": null,
     "amount_note": "USD 5,000 stipend plus a travel allowance of USD 100-1,000 for relocation to Washington, D.C.; housing is not provided; application fees are none (FREE).",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "",
     "deadline": "2027-01-01",
     "first_seen": "2027-01-01",
@@ -11644,7 +11800,7 @@
     "amount_eur": null,
     "amount_note": "No monetary reward stated; submission is free with an optional donation. The platform lists \"Fees: Yes\" (application fee), and mentions rewards without detailing them.",
     "apply_url": "",
-    "change": "new",
+    "change": "unchanged",
     "country": "All Countries",
     "deadline": "2027-01-01",
     "first_seen": "2027-01-01",
@@ -13144,6 +13300,32 @@
     "why_money": "Mobility"
    }
   ],
+  "https://www.kunsten.be/en/calls/vraag-steun-aan-bij-het-new-carlsberg-foundation-voor-het-programmeren-van-deense-kunstenaars/": [
+   {
+    "activity_type": "Funding scheme",
+    "amount_eur": null,
+    "amount_note": "Amount not stated on the page; the grant covers exhibition expenses and production costs for works by Danish artists. Only venues outside Denmark may apply.",
+    "apply_url": "",
+    "change": "new",
+    "country": "All Countries",
+    "deadline": "2027-01-25",
+    "first_seen": "2027-01-02",
+    "flags": "Eligibility limited to institutions/venues outside Denmark (no individual artists); direct apply link not given on the page; deadline is 12 noon",
+    "keywords": "Visual arts; Contemporary art",
+    "location": "",
+    "opens": "2027-01-04",
+    "organizer": "New Carlsberg Foundation",
+    "phase": "",
+    "published": "2026-10-08",
+    "sector": "Visual Arts",
+    "source": "Kunstenpunt / Flanders Arts Institute",
+    "summary": "Funding for art museums, art centres, non-commercial venues and festivals outside Denmark that present exhibitions of Danish art, with priority given to living Danish contemporary artists. Applications are open only to institutions, not individual artists, and cover one exhibition per application.",
+    "title": "New Carlsberg Foundation: Support for exhibitions of Danish art outside Denmark",
+    "url": "https://www.kunsten.be/en/calls/vraag-steun-aan-bij-het-new-carlsberg-foundation-voor-het-programmeren-van-deense-kunstenaars/",
+    "who": "",
+    "why_money": "Project"
+   }
+  ],
   "https://www.kunsten.be/en/calls/word-jij-onze-nieuwe-artist-in-residence/": [
    {
     "activity_type": "Residency",
@@ -13628,6 +13810,32 @@
     "url": "https://www.mondriaanfonds.nl/en/apply-for-a-grant/grants/?_regeling_permanent_gesloten=0",
     "who": "Self-employed",
     "why_money": "Mobility"
+   }
+  ],
+  "https://www.mondriaanfonds.nl/en/apply-for-a-grant/grants/heritage-innovation/": [
+   {
+    "activity_type": "Funding scheme",
+    "amount_eur": null,
+    "amount_note": "Contribution determined per application. Project: max 40% of variable project-related costs, project budget must be at least €25,000. Research track: max 70% of costs, up to €15,000, no minimum budget. No application fee mentioned. Not fundable: fixed costs, restoration, publications or events unless minor side programming.",
+    "apply_url": "https://www.mondriaanfonds.nl/en/apply-for-a-grant/grants/heritage-innovation/",
+    "change": "new",
+    "country": "Netherlands",
+    "deadline": "2027-03-25",
+    "first_seen": "2027-01-02",
+    "flags": "Page states \"Application closed\" while the calendar lists 25.03.2027 as the next deadline; eligibility limited to institutions in the Netherlands and the Caribbean part of the Kingdom; second 2027 deadline not stated",
+    "keywords": "Cultural Heritage; Research; Digital approaches; AI; Visual arts; Contemporary art",
+    "location": "Netherlands and the Caribbean part of the Kingdom",
+    "opens": "",
+    "organizer": "Mondriaan Fund",
+    "phase": "",
+    "published": "",
+    "sector": "Cultural Heritage & Museums",
+    "source": "Mondriaan Fonds",
+    "summary": "Dutch grant supporting projects and research tracks that bring substantive innovation to collection-holding heritage institutions or to the wider heritage sector, including new narratives, presentation formats or feasibility studies on technology such as AI or gamification. Applications come from museums, archives and non-profit heritage organisations, possibly as lead applicant in collaboration with a collection-holding institution.",
+    "title": "Heritage Innovation",
+    "url": "https://www.mondriaanfonds.nl/en/apply-for-a-grant/grants/heritage-innovation/",
+    "who": "Non-profit",
+    "why_money": "Project; Research and development"
    }
   ],
   "https://www.mondriaanfonds.nl/en/apply-for-a-grant/grants/publication-2/": [
@@ -14803,7 +15011,13 @@
    "https://www.artconnect.com/opportunity/Wu_u7qkTtgop41TMzs9qg",
    "https://www.artconnect.com/opportunity/-y2KSYVttPvlqx5DeECmp",
    "https://www.artconnect.com/opportunity/UV5XYpXi8IUaaLZ7ycp6Q",
-   "https://www.artconnect.com/opportunity/lcfYSmL1hCb09sB2AGHTU"
+   "https://www.artconnect.com/opportunity/lcfYSmL1hCb09sB2AGHTU",
+   "https://www.artconnect.com/opportunity/25eTLnJaKHmwMXJep93Ku",
+   "https://www.artconnect.com/opportunity/NdOLGuBksjlIA6Twm62aC",
+   "https://www.artconnect.com/opportunity/gixW8k2omUMNPQTQ4DFyH",
+   "https://www.artconnect.com/opportunity/U74Ppx6-v9ZyT3DQyMBE3",
+   "https://www.artconnect.com/opportunity/DsESpJ1PWrR3qeCemaju1",
+   "https://www.artconnect.com/opportunity/c-saEFXubWFaCnq6wOBcF"
   ],
   "https://www.artscouncil.ie/funding/": [
    "https://artscouncil.ie/funding-opportunities/artist-in-the-community-scheme-round-1/",
@@ -14963,7 +15177,8 @@
    "https://www.kunsten.be/en/calls/thematic-residency-program-in-finland-summer-2027/",
    "https://www.kunsten.be/en/calls/open-call-festival-narcisse-friends-2027-elles/",
    "https://www.kunsten.be/en/calls/word-jij-onze-nieuwe-artist-in-residence/",
-   "https://www.kunsten.be/en/calls/open-arts-call-for-participatory-art/"
+   "https://www.kunsten.be/en/calls/open-arts-call-for-participatory-art/",
+   "https://www.kunsten.be/en/calls/vraag-steun-aan-bij-het-new-carlsberg-foundation-voor-het-programmeren-van-deense-kunstenaars/"
   ],
   "https://www.lit-across-frontiers.org/": [
    "https://www.lit-across-frontiers.org/grug-muse-travels-to-prague-for-a-residency-and-international-poetry-festival/",
@@ -15006,7 +15221,8 @@
    "https://www.mondriaanfonds.nl/en/current/news/new-provenance-research/",
    "https://www.mondriaanfonds.nl/en/apply-for-a-grant/grants/publication-2/",
    "https://www.mondriaanfonds.nl/en/apply-for-a-grant/grants/residency/",
-   "https://www.mondriaanfonds.nl/en/current/news/new-regional-agent-east/"
+   "https://www.mondriaanfonds.nl/en/current/news/new-regional-agent-east/",
+   "https://www.mondriaanfonds.nl/en/apply-for-a-grant/grants/heritage-innovation/"
   ],
   "https://www.musicestonia.eu/": [
    "https://www.musicestonia.eu/sundmused"
@@ -15323,7 +15539,7 @@
    "first_seen": "2026-12-07T12:24:55+00:00",
    "hash": "85954d002469b1a7915c",
    "last_changed": "2026-12-07T12:24:55+00:00",
-   "last_checked": "2027-01-01T07:01:01+00:00"
+   "last_checked": "2027-01-02T06:46:38+00:00"
   },
   "https://callforcurators.com/a-brief-history-of-curating-new-media-art/": {
    "first_seen": "2026-12-08T07:12:09+00:00",
@@ -15351,9 +15567,9 @@
   },
   "https://callforcurators.com/call/sac-international-curatorial-residency-program-2027/": {
    "first_seen": "2026-12-07T12:25:01+00:00",
-   "hash": "41fa7bbfa2cef1f4f0a3",
-   "last_changed": "2027-01-01T07:01:06+00:00",
-   "last_checked": "2027-01-01T07:01:06+00:00"
+   "hash": "982f4598832614fbd68a",
+   "last_changed": "2027-01-02T06:46:42+00:00",
+   "last_checked": "2027-01-02T06:46:42+00:00"
   },
   "https://callforcurators.com/casco-art-institute-working-for-the-commons/": {
    "first_seen": "2026-12-07T12:27:12+00:00",
@@ -15503,7 +15719,7 @@
    "first_seen": "2026-12-07T12:26:00+00:00",
    "hash": "799962bcdffd7875ab49",
    "last_changed": "2026-12-23T06:55:56+00:00",
-   "last_checked": "2027-01-01T07:01:50+00:00"
+   "last_checked": "2027-01-02T06:47:26+00:00"
   },
   "https://creativesunite.eu/article/africaeurope-call-opens-for-audio-visual-upskilling-projects": {
    "first_seen": "2026-12-19T06:44:56+00:00",
@@ -15677,7 +15893,7 @@
    "first_seen": "2026-12-07T12:32:34+00:00",
    "hash": "b427c59829645a0d9892",
    "last_changed": "2026-12-09T07:44:31+00:00",
-   "last_checked": "2027-01-01T07:03:10+00:00"
+   "last_checked": "2027-01-02T06:48:24+00:00"
   },
   "https://cultureactioneurope.org/news/200-cultural-organisations-oppose-proposed-cuts-to-creative-europe/": {
    "first_seen": "2026-12-07T12:35:15+00:00",
@@ -15815,7 +16031,7 @@
    "first_seen": "2026-12-07T12:26:07+00:00",
    "hash": "19397adec7e9a06f58f7",
    "last_changed": "2026-12-22T06:55:49+00:00",
-   "last_checked": "2027-01-01T07:01:55+00:00"
+   "last_checked": "2027-01-02T06:47:31+00:00"
   },
   "https://eit-culture-creativity.eu/your-opportunities/calls-funding/seasonal-schools-creative-entrepreneurship": {
    "first_seen": "2026-12-07T12:32:41+00:00",
@@ -16085,7 +16301,7 @@
    "first_seen": "2026-12-07T12:25:08+00:00",
    "hash": "5e08d2ae03b036cc1cad",
    "last_changed": "2026-12-10T07:50:35+00:00",
-   "last_checked": "2027-01-01T07:01:13+00:00"
+   "last_checked": "2027-01-02T06:46:49+00:00"
   },
   "https://musicfinland.fi/en/news/finnish-acts-at-wtf-viva-sounds-26": {
    "first_seen": "2026-12-09T07:54:46+00:00",
@@ -17405,13 +17621,13 @@
    "first_seen": "2026-12-07T12:25:50+00:00",
    "hash": "5976c4802afb57e9b8a5",
    "last_changed": "2027-01-01T07:01:41+00:00",
-   "last_checked": "2027-01-01T07:01:41+00:00"
+   "last_checked": "2027-01-02T06:47:18+00:00"
   },
   "https://sado-art.com/en/news/4499/": {
    "first_seen": "2026-12-07T12:25:30+00:00",
    "hash": "eb318a2980b1c6e4825c",
    "last_changed": "2026-12-26T06:47:02+00:00",
-   "last_checked": "2027-01-01T07:01:27+00:00"
+   "last_checked": "2027-01-02T06:47:03+00:00"
   },
   "https://sharpe.sk/artist-application/": {
    "first_seen": "2026-12-07T12:24:49+00:00",
@@ -18073,6 +18289,12 @@
    "last_changed": "2026-12-14T08:13:52+00:00",
    "last_checked": "2026-12-14T08:13:52+00:00"
   },
+  "https://www.artconnect.com/opportunity/25eTLnJaKHmwMXJep93Ku": {
+   "first_seen": "2027-01-02T06:47:57+00:00",
+   "hash": "5bf049ba5a956674987d",
+   "last_changed": "2027-01-02T06:47:57+00:00",
+   "last_checked": "2027-01-02T06:47:57+00:00"
+  },
   "https://www.artconnect.com/opportunity/2oaDyp2xyuuJN3EGdsO_v": {
    "first_seen": "2026-12-09T07:44:04+00:00",
    "hash": "24ffdc4b1029a9a6cc23",
@@ -18229,6 +18451,12 @@
    "last_changed": "2026-12-17T06:51:42+00:00",
    "last_checked": "2026-12-17T06:51:42+00:00"
   },
+  "https://www.artconnect.com/opportunity/DsESpJ1PWrR3qeCemaju1": {
+   "first_seen": "2027-01-02T06:48:13+00:00",
+   "hash": "528bc1a8be093ccdbeaa",
+   "last_changed": "2027-01-02T06:48:13+00:00",
+   "last_checked": "2027-01-02T06:48:13+00:00"
+  },
   "https://www.artconnect.com/opportunity/DuKoB4c3TFx6VHWFQ2oJT": {
    "first_seen": "2026-12-31T07:00:51+00:00",
    "hash": "7e134e44970d395f62d1",
@@ -18325,6 +18553,12 @@
    "last_changed": "2026-12-17T06:51:50+00:00",
    "last_checked": "2026-12-17T06:51:50+00:00"
   },
+  "https://www.artconnect.com/opportunity/NdOLGuBksjlIA6Twm62aC": {
+   "first_seen": "2027-01-02T06:48:01+00:00",
+   "hash": "ddaa939972d5c42f1e92",
+   "last_changed": "2027-01-02T06:48:01+00:00",
+   "last_checked": "2027-01-02T06:48:01+00:00"
+  },
   "https://www.artconnect.com/opportunity/P8JTscOxfkdQfvDIGAnS5": {
    "first_seen": "2026-12-08T07:12:35+00:00",
    "hash": "79723672a40d96a8ad85",
@@ -18378,6 +18612,12 @@
    "hash": "7e8d123e5681630d3228",
    "last_changed": "2026-12-11T07:44:42+00:00",
    "last_checked": "2026-12-11T07:44:42+00:00"
+  },
+  "https://www.artconnect.com/opportunity/U74Ppx6-v9ZyT3DQyMBE3": {
+   "first_seen": "2027-01-02T06:48:09+00:00",
+   "hash": "7c3aee012191899b42ee",
+   "last_changed": "2027-01-02T06:48:09+00:00",
+   "last_checked": "2027-01-02T06:48:09+00:00"
   },
   "https://www.artconnect.com/opportunity/UV5XYpXi8IUaaLZ7ycp6Q": {
    "first_seen": "2027-01-01T07:03:00+00:00",
@@ -18499,6 +18739,12 @@
    "last_changed": "2026-12-16T06:52:30+00:00",
    "last_checked": "2026-12-16T06:52:30+00:00"
   },
+  "https://www.artconnect.com/opportunity/c-saEFXubWFaCnq6wOBcF": {
+   "first_seen": "2027-01-02T06:48:17+00:00",
+   "hash": "248c094116253e9fa3d4",
+   "last_changed": "2027-01-02T06:48:17+00:00",
+   "last_checked": "2027-01-02T06:48:17+00:00"
+  },
   "https://www.artconnect.com/opportunity/cH-2oj_01jIECDA4zV_CC": {
    "first_seen": "2027-01-01T07:02:32+00:00",
    "hash": "867640facf2a8f578ad3",
@@ -18570,6 +18816,12 @@
    "hash": "723a4e22938e26fe4470",
    "last_changed": "2026-12-14T08:13:56+00:00",
    "last_checked": "2026-12-14T08:13:56+00:00"
+  },
+  "https://www.artconnect.com/opportunity/gixW8k2omUMNPQTQ4DFyH": {
+   "first_seen": "2027-01-02T06:48:05+00:00",
+   "hash": "bd8ab2c6c55e735794cf",
+   "last_changed": "2027-01-02T06:48:05+00:00",
+   "last_checked": "2027-01-02T06:48:05+00:00"
   },
   "https://www.artconnect.com/opportunity/gjYzY4bMO8e0PqBoKIW_0": {
    "first_seen": "2026-12-16T06:52:42+00:00",
@@ -18803,7 +19055,7 @@
    "first_seen": "2026-12-07T12:25:22+00:00",
    "hash": "80cc06a3956a0d64a655",
    "last_changed": "2026-12-12T07:25:16+00:00",
-   "last_checked": "2027-01-01T07:01:21+00:00"
+   "last_checked": "2027-01-02T06:46:58+00:00"
   },
   "https://www.circostrada.org/en/funders-and-partners": {
    "first_seen": "2026-12-07T12:33:49+00:00",
@@ -18941,7 +19193,7 @@
    "first_seen": "2026-12-07T12:25:37+00:00",
    "hash": "a71a26eb969b98af6a79",
    "last_changed": "2026-12-07T12:25:37+00:00",
-   "last_checked": "2027-01-01T07:01:31+00:00"
+   "last_checked": "2027-01-02T06:47:08+00:00"
   },
   "https://www.dgartes.gov.pt/en/noticia/10529": {
    "first_seen": "2026-12-09T07:54:25+00:00",
@@ -18959,7 +19211,7 @@
    "first_seen": "2026-12-07T12:25:15+00:00",
    "hash": "4aedab8cf59fd8167c13",
    "last_changed": "2026-12-07T12:25:15+00:00",
-   "last_checked": "2027-01-01T07:01:17+00:00"
+   "last_checked": "2027-01-02T06:46:53+00:00"
   },
   "https://www.egdf.eu/2024-european-video-games-industry-insight-report/": {
    "first_seen": "2026-12-10T08:01:50+00:00",
@@ -19351,6 +19603,12 @@
    "last_changed": "2026-12-10T07:56:53+00:00",
    "last_checked": "2026-12-10T07:56:53+00:00"
   },
+  "https://www.kunsten.be/en/calls/vraag-steun-aan-bij-het-new-carlsberg-foundation-voor-het-programmeren-van-deense-kunstenaars/": {
+   "first_seen": "2027-01-02T06:50:19+00:00",
+   "hash": "4711b407eda046beb073",
+   "last_changed": "2027-01-02T06:50:19+00:00",
+   "last_checked": "2027-01-02T06:50:19+00:00"
+  },
   "https://www.kunsten.be/en/calls/word-jij-onze-nieuwe-artist-in-residence/": {
    "first_seen": "2026-12-21T07:17:10+00:00",
    "hash": "f0ca305f5f8ed6422fc7",
@@ -19513,6 +19771,12 @@
    "last_changed": "2026-12-08T07:17:27+00:00",
    "last_checked": "2026-12-08T07:17:27+00:00"
   },
+  "https://www.mondriaanfonds.nl/en/apply-for-a-grant/grants/heritage-innovation/": {
+   "first_seen": "2027-01-02T06:50:04+00:00",
+   "hash": "b5125cd3bbf053eab03f",
+   "last_changed": "2027-01-02T06:50:04+00:00",
+   "last_checked": "2027-01-02T06:50:04+00:00"
+  },
   "https://www.mondriaanfonds.nl/en/apply-for-a-grant/grants/publication-2/": {
    "first_seen": "2026-12-18T06:53:44+00:00",
    "hash": "436f7dca4fcfa2c9ded4",
@@ -19607,7 +19871,7 @@
    "first_seen": "2026-12-07T12:25:43+00:00",
    "hash": "ccb777f592ed4989063b",
    "last_changed": "2026-12-24T06:56:08+00:00",
-   "last_checked": "2027-01-01T07:01:36+00:00"
+   "last_checked": "2027-01-02T06:47:13+00:00"
   },
   "https://www.ne-mo.org/news-events/article/call-for-applications-nemo-one-to-one-mentoring-programme-2027/": {
    "first_seen": "2026-12-15T07:51:40+00:00",
